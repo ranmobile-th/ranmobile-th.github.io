@@ -1,5 +1,8 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.409", date:"2026-11-29", items:[
+  {t:"fix", c:{th:"การเดิน",en:"Movement"}, th:["ไม่โดนดึงตัวกลับหลังวาร์ป","ย้ายไปแมพอื่น (วาร์ป/รีคอล) จะล้างบัฟ อาการ และผลของพื้นที่เดิมเหมือน PC ตัวละครจึงวิ่งเร็วเท่าที่เซิร์ฟคิด"], en:["No pull-back after a warp","Moving to another map clears your buffs, ailments and area effects like PC, so you run at the speed the server expects."]}
+ ]},
  {v:"1.1.408", date:"2026-11-29", items:[
   {t:"fix", c:{th:"กิจกรรม",en:"Events"}, th:["อันดับ Emperium ขึ้นแล้ว","ตารางผลตอนจบ Emperium และอันดับ 10 คนแรกรอบก่อนแสดงครบ"], en:["Emperium rankings show","The Emperium result board at the end and the last round's top 10 now fill in."]}
  ]},
