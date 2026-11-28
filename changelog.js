@@ -1,5 +1,8 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.408", date:"2026-11-29", items:[
+  {t:"fix", c:{th:"กิจกรรม",en:"Events"}, th:["อันดับ Emperium ขึ้นแล้ว","ตารางผลตอนจบ Emperium และอันดับ 10 คนแรกรอบก่อนแสดงครบ"], en:["Emperium rankings show","The Emperium result board at the end and the last round's top 10 now fill in."]}
+ ]},
  {v:"1.1.407", date:"2026-11-29", items:[
   {t:"imp", c:{th:"หน้าจอ",en:"Screen"}, th:["ป้ายฉายากิลด์","ฉายากิลด์อยู่ชิดไอคอนกิลด์และยกขึ้นเล็กน้อย ไอคอนกิลด์ใหญ่เท่าตราสถาบัน"], en:["Guild title line","The guild title sits right after the guild mark, a little higher, and the guild mark is as large as the school mark."]},
   {t:"fix", c:{th:"กิจกรรม",en:"Events"}, th:["Emperium แยกฝ่ายตามกิลด์","ช่วงรบ คนต่างกิลด์ตีกันได้และชื่อเป็นสีแดง กิลด์เดียวกันตีกันไม่ได้ ชื่อจุดวาร์ปตรงกับ PC"], en:["Emperium sides by guild","During the battle other guilds can be attacked and show red names, your own guild cannot be attacked, and warp names match PC."]}
