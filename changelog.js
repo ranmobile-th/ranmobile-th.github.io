@@ -1,5 +1,8 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.411", date:"2026-11-29", items:[
+  {t:"imp", c:{th:"ระบบ",en:"System"}, th:["เครื่องมือตรวจอาวุธลอย","/lookinfo แสดงกระดูกที่อาวุธเกาะ และ /crowdtest ปิดระบบคนเยอะทีละส่วนเพื่อหาต้นเหตุ"], en:["Floating weapon tools","/lookinfo shows the bones a weapon hangs on and /crowdtest switches crowd systems off one at a time."]}
+ ]},
  {v:"1.1.410", date:"2026-11-29", items:[
   {t:"imp", c:{th:"ความลื่น",en:"Smoothness"}, th:["รบใหญ่ลื่นขึ้น","คนที่ตายแล้วกลับเข้ามาในจอใช้โมเดลเดิมซ้ำ ไม่ต้องสร้างและใส่ชุดใหม่ทุกครั้ง"], en:["Smoother big fights","Players coming back after dying reuse their model instead of being built and dressed again."]}
  ]},
