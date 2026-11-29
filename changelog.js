@@ -1,5 +1,8 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.412", date:"2026-11-29", items:[
+  {t:"imp", c:{th:"ความลื่น",en:"Smoothness"}, th:["Emperium/Tyranny ลื่นขึ้น","สกิลและเอฟเฟคของคนอื่นแสดงเฉพาะคนใกล้ ยิ่งเอฟเฟคเยอะยิ่งแสดงเฉพาะคนใกล้มาก ออร่าบัฟคนไกลไม่วาด คนไกลใช้โมเดลเบา (สกิลของเรา สกิลที่ใส่เรา และเป้าหมายยังแสดงเต็ม)"], en:["Smoother Emperium/Tyranny","Other players' skills and effects show only near you, the busier the closer; far buff auras are not drawn and far players use a lighter model (your own skills, skills on you and your target stay in full)."]}
+ ]},
  {v:"1.1.411", date:"2026-11-29", items:[
   {t:"imp", c:{th:"ระบบ",en:"System"}, th:["เครื่องมือตรวจอาวุธลอย","/lookinfo แสดงกระดูกที่อาวุธเกาะ และ /crowdtest ปิดระบบคนเยอะทีละส่วนเพื่อหาต้นเหตุ"], en:["Floating weapon tools","/lookinfo shows the bones a weapon hangs on and /crowdtest switches crowd systems off one at a time."]}
  ]},
