@@ -1,5 +1,11 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.413", date:"2026-11-30", items:[
+  {t:"fix", c:{th:"การเดิน",en:"Movement"}, th:["ไม่โดนดึงตัวกลับตอนวิ่งเร็ว","ความเร็ววิ่งจากไอเท็มนับเฉพาะชิ้นที่ใส่ผ่านเงื่อนไข (เลเวล/อาชีพ/สถาบัน) ตรงกับเซิร์ฟเวอร์"], en:["No more pull-backs when running fast","Move speed from items counts only pieces that pass the wear check (level/class/school), the same as the server."]},
+  {t:"imp", c:{th:"ความลื่น",en:"Smoothness"}, th:["Emperium/Tyranny ลื่นขึ้นอีก","ตัวเลขดาเมจแสดงเฉพาะที่เกี่ยวกับเราและเป้าหมาย ป้ายชื่อคนไกลเกิน 25m อัปเดตน้อยลง ท่าสกิลของคนไกลขยับทุก 2-3 เฟรม"], en:["Smoother Emperium/Tyranny","Damage numbers show only for you and your target, name tags beyond 25 m update less often, far players' skill animations update every 2-3 frames."]},
+  {t:"imp", c:{th:"ความลื่น",en:"Smoothness"}, th:["ย้ายแมพและแถบเควสลื่นขึ้น","ไม่ล้างแคชทุกครั้งที่ย้ายแมพ (ล้างเฉพาะตอนแรมใกล้เต็ม) แถบเควสอัปเดตเฉพาะตัวเลขที่เปลี่ยน"], en:["Smoother map changes and quest tracker","The cache is cleared on map change only when memory is high; the quest tracker updates only changed numbers."]},
+  {t:"imp", c:{th:"หน้าจอ",en:"Interface"}, th:["ตารางอันดับสวยขึ้น","ตัวเลขเล็กลงไม่ทับกรอบ คอลัมน์ตรงกัน เครื่องหมาย / ไม่กะพริบ สีเขียว/แดง/เหลืองอ่านง่ายขึ้น"], en:["Nicer ranking table","Smaller numbers inside the frame, aligned columns, a steady slash and easier-to-read green/red/yellow."]}
+ ]},
  {v:"1.1.412", date:"2026-11-29", items:[
   {t:"imp", c:{th:"ความลื่น",en:"Smoothness"}, th:["Emperium/Tyranny ลื่นขึ้น","สกิลและเอฟเฟคของคนอื่นแสดงเฉพาะคนใกล้ ยิ่งเอฟเฟคเยอะยิ่งแสดงเฉพาะคนใกล้มาก ออร่าบัฟคนไกลไม่วาด คนไกลใช้โมเดลเบา (สกิลของเรา สกิลที่ใส่เรา และเป้าหมายยังแสดงเต็ม)"], en:["Smoother Emperium/Tyranny","Other players' skills and effects show only near you, the busier the closer; far buff auras are not drawn and far players use a lighter model (your own skills, skills on you and your target stay in full)."]}
  ]},
