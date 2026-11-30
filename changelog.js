@@ -1,5 +1,8 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.416", date:"2026-12-01", items:[
+  {t:"fix", c:{th:"ตัวละคร",en:"Characters"}, th:["สีตีบวกในหน้าเลือกตัวละคร","ชุดที่ตีบวกแสดงสีและแสงตีบวกในหน้าเลือกตัวละครเหมือนในเกม"], en:["Enhancement colour on character select","Enhanced outfits show their +grade colour and glow on the character select screen, as in game."]}
+ ]},
  {v:"1.1.415", date:"2026-11-30", items:[
   {t:"fix", c:{th:"ตัวละคร",en:"Characters"}, th:["สีชุดในหน้าเลือกตัวละคร","ชุดที่ย้อมสีไว้แสดงสีเดียวกับในเกมตั้งแต่หน้าเลือกตัวละคร"], en:["Outfit colours on character select","Dyed outfits show the same colours on the character select screen as in game."]}
  ]},
