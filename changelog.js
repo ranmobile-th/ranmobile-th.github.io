@@ -1,5 +1,8 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.418", date:"2026-12-01", items:[
+  {t:"fix", c:{th:"ตัวละคร",en:"Characters"}, th:["อาวุธไม่ลอยออกจากตัว","ผู้เล่นที่ยืนพักจะเก็บอาวุธไว้ที่หลังเสมอ แก้ธนูหรืออาวุธยาวที่ค้างอยู่ในมือแล้วลอยยื่นออกข้างตัว"], en:["Weapons no longer stick out","Players standing at rest always carry their weapon on the back; bows and long weapons no longer hang out beside them."]}
+ ]},
  {v:"1.1.417", date:"2026-12-01", items:[
   {t:"fix", c:{th:"ตัวละคร",en:"Characters"}, th:["แสงตีบวกในหน้าเลือกตัวละคร","ตัวละครของเราแสดงแสงตีบวกในหน้าเลือกตัวละครเสมอ แม้ปิดแสงชุดของผู้เล่นอื่นไว้"], en:["Enhancement glow on character select","Your own characters always show their +grade glow on the select screen, even with other players' gear effects off."]}
  ]},
