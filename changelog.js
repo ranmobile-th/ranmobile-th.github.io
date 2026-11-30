@@ -1,5 +1,10 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.414", date:"2026-11-30", items:[
+  {t:"fix", c:{th:"ตัวละคร",en:"Characters"}, th:["อาวุธไม่แยกชิ้น","อาวุธที่มีหลายชิ้น (เช่น เคียวด้ามยาว) ด้ามกับหัวจะต่อกันเสมอทั้งตอนสะพายหลังและตอนถือ และซ่อนอาวุธที่ลอยอยู่โดยไม่มีตัวคน"], en:["Weapons stay in one piece","Multi-part weapons (e.g. long scythes) keep shaft and head together on the back and in hand; weapons left floating without a body are hidden."]},
+  {t:"new", c:{th:"หน้าจอ",en:"Interface"}, th:["คูลดาวน์ไอเท็มแบบ PC","ใช้บัตรวาร์ป กล่องข้าว ฯลฯ แล้วไอคอนจะมืดลงและค่อยๆ สว่างจากบนลงล่าง พอครบเวลาจะกะพริบ 2 ครั้ง (กระเป๋าและช่องลัด)"], en:["PC-style item cooldown","Used warp cards, lunch boxes etc. darken and light up again from the top; they blink twice when ready (bag and quick slots)."]},
+  {t:"fix", c:{th:"Emperium",en:"Emperium"}, th:["ชื่อคลับขึ้นครบ","ข้อความทำลายคริสตัล Emperium แสดงชื่อคลับครบทุกตัวอักษร"], en:["Full club names","Emperium crystal messages show the whole club name."]}
+ ]},
  {v:"1.1.413", date:"2026-11-30", items:[
   {t:"fix", c:{th:"การเดิน",en:"Movement"}, th:["ไม่โดนดึงตัวกลับตอนวิ่งเร็ว","ความเร็ววิ่งจากไอเท็มนับเฉพาะชิ้นที่ใส่ผ่านเงื่อนไข (เลเวล/อาชีพ/สถาบัน) ตรงกับเซิร์ฟเวอร์"], en:["No more pull-backs when running fast","Move speed from items counts only pieces that pass the wear check (level/class/school), the same as the server."]},
   {t:"imp", c:{th:"ความลื่น",en:"Smoothness"}, th:["Emperium/Tyranny ลื่นขึ้นอีก","ตัวเลขดาเมจแสดงเฉพาะที่เกี่ยวกับเราและเป้าหมาย ป้ายชื่อคนไกลเกิน 25m อัปเดตน้อยลง ท่าสกิลของคนไกลขยับทุก 2-3 เฟรม"], en:["Smoother Emperium/Tyranny","Damage numbers show only for you and your target, name tags beyond 25 m update less often, far players' skill animations update every 2-3 frames."]},
