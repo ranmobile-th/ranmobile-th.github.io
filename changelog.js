@@ -1,5 +1,8 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.417", date:"2026-12-01", items:[
+  {t:"fix", c:{th:"ตัวละคร",en:"Characters"}, th:["แสงตีบวกในหน้าเลือกตัวละคร","ตัวละครของเราแสดงแสงตีบวกในหน้าเลือกตัวละครเสมอ แม้ปิดแสงชุดของผู้เล่นอื่นไว้"], en:["Enhancement glow on character select","Your own characters always show their +grade glow on the select screen, even with other players' gear effects off."]}
+ ]},
  {v:"1.1.416", date:"2026-12-01", items:[
   {t:"fix", c:{th:"ตัวละคร",en:"Characters"}, th:["สีตีบวกในหน้าเลือกตัวละคร","ชุดที่ตีบวกแสดงสีและแสงตีบวกในหน้าเลือกตัวละครเหมือนในเกม"], en:["Enhancement colour on character select","Enhanced outfits show their +grade colour and glow on the character select screen, as in game."]}
  ]},
