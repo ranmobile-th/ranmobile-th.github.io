@@ -1,5 +1,8 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.415", date:"2026-11-30", items:[
+  {t:"fix", c:{th:"ตัวละคร",en:"Characters"}, th:["สีชุดในหน้าเลือกตัวละคร","ชุดที่ย้อมสีไว้แสดงสีเดียวกับในเกมตั้งแต่หน้าเลือกตัวละคร"], en:["Outfit colours on character select","Dyed outfits show the same colours on the character select screen as in game."]}
+ ]},
  {v:"1.1.414", date:"2026-11-30", items:[
   {t:"fix", c:{th:"ตัวละคร",en:"Characters"}, th:["อาวุธไม่แยกชิ้น","อาวุธที่มีหลายชิ้น (เช่น เคียวด้ามยาว) ด้ามกับหัวจะต่อกันเสมอทั้งตอนสะพายหลังและตอนถือ และซ่อนอาวุธที่ลอยอยู่โดยไม่มีตัวคน"], en:["Weapons stay in one piece","Multi-part weapons (e.g. long scythes) keep shaft and head together on the back and in hand; weapons left floating without a body are hidden."]},
   {t:"new", c:{th:"หน้าจอ",en:"Interface"}, th:["คูลดาวน์ไอเท็มแบบ PC","ใช้บัตรวาร์ป กล่องข้าว ฯลฯ แล้วไอคอนจะมืดลงและค่อยๆ สว่างจากบนลงล่าง พอครบเวลาจะกะพริบ 2 ครั้ง (กระเป๋าและช่องลัด)"], en:["PC-style item cooldown","Used warp cards, lunch boxes etc. darken and light up again from the top; they blink twice when ready (bag and quick slots)."]},
