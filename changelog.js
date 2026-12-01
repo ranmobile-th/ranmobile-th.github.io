@@ -1,5 +1,9 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.426", date:"2026-12-01", items:[
+  {t:"imp", c:{th:"ตีบวก",en:"Enhancing"}, th:["ตีบวกต่อเนื่องได้","หน้าต่างตีบวกค้างไว้หลังตีบวก เลือกชิ้นเดิมให้ กดตีต่อได้ทันที และปิดเองพร้อมแจ้งเมื่อแร่หมด"], en:["Enhance again quickly","The enhance window stays open with the same item selected, and closes with a notice when the gems run out."]},
+  {t:"imp", c:{th:"เสียง",en:"Sound"}, th:["เพลงไม่กลบเสียงเกม","ลดเสียงเพลงลง ให้ได้ยินเสียงเดิน เสียงเก็บของ และเสียงเอฟเฟคชัดขึ้น"], en:["Music no longer drowns the game","Music is quieter so footsteps, pickups and effects are easier to hear."]}
+ ]},
  {v:"1.1.425", date:"2026-12-01", items:[
   {t:"fix", c:{th:"ตีบวก",en:"Enhancing"}, th:["ใช้แร่จากกล่อง CBT ได้","พลอยแดง น้ำยาขัดเงา และแร่ธาตุจากกล่อง CBT ซ้อนได้ 1000 ต่อกอง ใช้ตีบวกได้ตามปกติ และถ้ากองไหนเกินจำนวนจะแจ้งเหตุให้รู้ทันที"], en:["CBT box materials work","Red gems, polish and minerals from CBT boxes now stack to 1000 and can be used for enhancing; an oversized stack now says why it cannot be used."]},
   {t:"fix", c:{th:"เสียง",en:"Sound"}, th:["เสียงตีบวกดังชัด","เสียงตีติด ตีแตก และตีพลาดแบบ PC ดังทุกครั้ง ไม่ถูกเสียงรอบตัวกลบ"], en:["Enhance sounds play","PC success, break and fail sounds now always play and are no longer cut by surrounding sounds."]},
