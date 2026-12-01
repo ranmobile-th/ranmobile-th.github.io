@@ -1,5 +1,9 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.428", date:"2026-12-02", items:[
+  {t:"new", c:{th:"GM",en:"GM"}, th:["ประกาศ GM ด้วย &","GM พิมพ์ & ตามด้วยข้อความในแชท เพื่อประกาศถึงผู้เล่นทุกคนได้เหมือน PC"], en:["GM announcements with &","GMs can type & followed by a message in chat to announce to everyone, like on PC."]},
+  {t:"imp", c:{th:"ปรับเรท",en:"Re-roll"}, th:["ปรับเรทไม่มีของหาย","ปรับเรทชุดและอาวุธไม่มีโอกาสไอเท็มหายแล้ว"], en:["Re-roll without loss","Re-rolling armor and weapons can no longer destroy the item."]}
+ ]},
  {v:"1.1.427", date:"2026-12-01", items:[
   {t:"fix", c:{th:"ตีบวก",en:"Enhancing"}, th:["เสียงและผลตีบวกกลับมาครบ","มีเสียงตีติด ตีแตก และตีพลาดแบบ PC มีหน้าจอผลลัพธ์ และหน้าต่างตีบวกไม่ปิดเองหรือแจ้งว่าแร่หมดผิดอีก"], en:["Enhance sounds and results","PC success, break and fail sounds play, the result screen shows, and the enhance window no longer closes or says the gems ran out by mistake."]},
   {t:"imp", c:{th:"ตีบวก",en:"Enhancing"}, th:["ช่องสร้อยกันหาย","หน้าต่างตีบวกโชว์ไอคอนสร้อยกันหายเมื่อใส่อยู่ ถ้าไม่ใส่ช่องจะว่าง"], en:["Anti-loss necklace slot","The enhance window shows your anti-loss necklace icon when worn; the slot stays empty otherwise."]}
