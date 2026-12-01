@@ -1,5 +1,10 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.424", date:"2026-12-01", items:[
+  {t:"fix", c:{th:"พาหนะ",en:"Vehicles"}, th:["พาหนะขึ้นครบ","แก้รถบางรุ่น (เช่น XMAX 300) ที่ขี่แล้วไม่เห็นรถ และหน้าต่างพาหนะว่างเปล่า"], en:["Vehicles show again","Fixed some bikes (e.g. XMAX 300) not showing when ridden and an empty vehicle window."]},
+  {t:"fix", c:{th:"ร้านค้า",en:"Shop"}, th:["ร้านค้าเร็วขึ้น","เปิดร้านและเลือกสินค้าเร็วขึ้นมาก ป๊อปอัปซื้อสำเร็จไม่หายเอง และหมวดไอเท็มสำหรับทดสอบแสดงสินค้าครบ"], en:["Faster shop","The shop opens and selects items much faster, the purchase popup stays, and the tester items section lists its items."]},
+  {t:"imp", c:{th:"หน้าจอ",en:"Interface"}, th:["ปุ่มขอบเดียว","ปุ่มในหน้าก่อนเข้าเกมเหลือขอบเดียว ไม่ซ้อนกัน"], en:["Single-border buttons","Buttons before entering the game have one clean border."]}
+ ]},
  {v:"1.1.423", date:"2026-12-01", items:[
   {t:"fix", c:{th:"หน้าจอ",en:"Interface"}, th:["หน้าต่างพาหนะ/สัตว์เลี้ยงไม่กะพริบ","ตัวเลขและช่องเครื่องประดับไม่กะพริบอีก หน้าต่างอัปเดตเฉพาะตอนข้อมูลเปลี่ยนจริง"], en:["No more flicker in vehicle/pet windows","Slot numbers and accessories no longer flicker; the window only rebuilds when something it shows changes."]},
   {t:"new", c:{th:"หน้าจอ",en:"Interface"}, th:["หมุนและซูมโมเดล","ลากเพื่อหมุนโมเดลพาหนะ/สัตว์เลี้ยง และถ่าง 2 นิ้วเพื่อซูม"], en:["Turn and zoom models","Drag to turn the vehicle/pet model and pinch to zoom."]}
