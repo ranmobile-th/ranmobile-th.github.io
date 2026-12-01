@@ -2,5 +2,5 @@
 window.SITE = {
   latest: "1.1.418",
   date: "2026-12-01",
-  apk: "http://157.85.96.42:7080/apk/RanMobile-1.1.418-mobile-test.apk"
+  apk: "https://github.com/ranmobile-th/ranmobile-th.github.io/releases/download/v1.1.418/RanMobile-1.1.418-mobile-test.apk"
 };
