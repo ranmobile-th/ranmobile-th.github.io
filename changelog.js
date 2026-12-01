@@ -1,5 +1,8 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.422", date:"2026-12-01", items:[
+  {t:"new", c:{th:"ร้านค้า",en:"Shop"}, th:["หมวดไอเท็มสำหรับทดสอบ","ร้านไอเทมมีหมวดใหม่ \"ไอเท็มสำหรับทดสอบ\" สำหรับผู้ทดสอบเกม"], en:["Tester items section","The item shop has a new \"items for testing\" section for testers."]}
+ ]},
  {v:"1.1.421", date:"2026-12-01", items:[
   {t:"imp", c:{th:"หน้าจอ",en:"Interface"}, th:["ปุ่มดูสะอาดขึ้น","ปุ่มในหน้าล็อกอิน เลือกเซิร์ฟ และเลือกตัวละคร เหลือขอบเดียว ไม่ดูเหมือนปุ่มซ้อนกัน"], en:["Cleaner buttons","Buttons on the login, server and character screens have a single border instead of looking doubled."]}
  ]},
