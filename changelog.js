@@ -1,5 +1,8 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.421", date:"2026-12-01", items:[
+  {t:"imp", c:{th:"หน้าจอ",en:"Interface"}, th:["ปุ่มดูสะอาดขึ้น","ปุ่มในหน้าล็อกอิน เลือกเซิร์ฟ และเลือกตัวละคร เหลือขอบเดียว ไม่ดูเหมือนปุ่มซ้อนกัน"], en:["Cleaner buttons","Buttons on the login, server and character screens have a single border instead of looking doubled."]}
+ ]},
  {v:"1.1.420", date:"2026-12-01", items:[
   {t:"fix", c:{th:"ตัวละคร",en:"Characters"}, th:["อาวุธไม่ลอยออกจากตัว (รอบ 2)","ผู้เล่นที่ถืออาวุธจะสร้างโมเดลใหม่ตอนปรากฏแทนการใช้โมเดลที่เตรียมไว้ล่วงหน้า แก้ดาบ/อาวุธยาวที่ลอยยื่นออกข้างตัว"], en:["Floating weapons (round 2)","Players holding a weapon get a freshly built model when they appear instead of a prepared one, fixing swords and long weapons sticking out."]}
  ]},
