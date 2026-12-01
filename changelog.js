@@ -1,5 +1,9 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.427", date:"2026-12-01", items:[
+  {t:"fix", c:{th:"ตีบวก",en:"Enhancing"}, th:["เสียงและผลตีบวกกลับมาครบ","มีเสียงตีติด ตีแตก และตีพลาดแบบ PC มีหน้าจอผลลัพธ์ และหน้าต่างตีบวกไม่ปิดเองหรือแจ้งว่าแร่หมดผิดอีก"], en:["Enhance sounds and results","PC success, break and fail sounds play, the result screen shows, and the enhance window no longer closes or says the gems ran out by mistake."]},
+  {t:"imp", c:{th:"ตีบวก",en:"Enhancing"}, th:["ช่องสร้อยกันหาย","หน้าต่างตีบวกโชว์ไอคอนสร้อยกันหายเมื่อใส่อยู่ ถ้าไม่ใส่ช่องจะว่าง"], en:["Anti-loss necklace slot","The enhance window shows your anti-loss necklace icon when worn; the slot stays empty otherwise."]}
+ ]},
  {v:"1.1.426", date:"2026-12-01", items:[
   {t:"imp", c:{th:"ตีบวก",en:"Enhancing"}, th:["ตีบวกต่อเนื่องได้","หน้าต่างตีบวกค้างไว้หลังตีบวก เลือกชิ้นเดิมให้ กดตีต่อได้ทันที และปิดเองพร้อมแจ้งเมื่อแร่หมด"], en:["Enhance again quickly","The enhance window stays open with the same item selected, and closes with a notice when the gems run out."]},
   {t:"imp", c:{th:"เสียง",en:"Sound"}, th:["เพลงไม่กลบเสียงเกม","ลดเสียงเพลงลง ให้ได้ยินเสียงเดิน เสียงเก็บของ และเสียงเอฟเฟคชัดขึ้น"], en:["Music no longer drowns the game","Music is quieter so footsteps, pickups and effects are easier to hear."]}
