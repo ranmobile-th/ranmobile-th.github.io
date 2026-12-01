@@ -1,5 +1,10 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.425", date:"2026-12-01", items:[
+  {t:"fix", c:{th:"ตีบวก",en:"Enhancing"}, th:["ใช้แร่จากกล่อง CBT ได้","พลอยแดง น้ำยาขัดเงา และแร่ธาตุจากกล่อง CBT ซ้อนได้ 1000 ต่อกอง ใช้ตีบวกได้ตามปกติ และถ้ากองไหนเกินจำนวนจะแจ้งเหตุให้รู้ทันที"], en:["CBT box materials work","Red gems, polish and minerals from CBT boxes now stack to 1000 and can be used for enhancing; an oversized stack now says why it cannot be used."]},
+  {t:"fix", c:{th:"เสียง",en:"Sound"}, th:["เสียงตีบวกดังชัด","เสียงตีติด ตีแตก และตีพลาดแบบ PC ดังทุกครั้ง ไม่ถูกเสียงรอบตัวกลบ"], en:["Enhance sounds play","PC success, break and fail sounds now always play and are no longer cut by surrounding sounds."]},
+  {t:"fix", c:{th:"สัตว์เลี้ยง",en:"Pets"}, th:["แก้ผมติดสัตว์เลี้ยง","สัตว์เลี้ยงบางตัวไม่มีผมคนติดมาอีกแล้ว"], en:["Pet hair fix","Some pets no longer show a stray human hairstyle."]}
+ ]},
  {v:"1.1.424", date:"2026-12-01", items:[
   {t:"fix", c:{th:"พาหนะ",en:"Vehicles"}, th:["พาหนะขึ้นครบ","แก้รถบางรุ่น (เช่น XMAX 300) ที่ขี่แล้วไม่เห็นรถ และหน้าต่างพาหนะว่างเปล่า"], en:["Vehicles show again","Fixed some bikes (e.g. XMAX 300) not showing when ridden and an empty vehicle window."]},
   {t:"fix", c:{th:"ร้านค้า",en:"Shop"}, th:["ร้านค้าเร็วขึ้น","เปิดร้านและเลือกสินค้าเร็วขึ้นมาก ป๊อปอัปซื้อสำเร็จไม่หายเอง และหมวดไอเท็มสำหรับทดสอบแสดงสินค้าครบ"], en:["Faster shop","The shop opens and selects items much faster, the purchase popup stays, and the tester items section lists its items."]},
