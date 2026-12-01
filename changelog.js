@@ -1,5 +1,10 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.419", date:"2026-12-01", items:[
+  {t:"fix", c:{th:"สกิล",en:"Skills"}, th:["เงื่อนไขใช้สกิลเหมือน PC","เช็ก SP (รวม SP ที่อาวุธต้องใช้), CP และ HP ก่อนร่ายสกิล ถ้าไม่พอจะแจ้งเตือนทันทีไม่เล่นท่าเปล่า และบัฟห้ามใช้สกิลจะบล็อกทันที"], en:["PC skill-use rules","SP (including the weapon's SP), CP and HP are checked before casting; if not enough you get the PC notice instead of an empty cast, and skill-prohibit effects block at once."]},
+  {t:"fix", c:{th:"หน้าจอ",en:"Interface"}, th:["แถบ EXP","แถบ EXP ไม่ขึ้น 0 / 0 อีก ใช้ค่าจากเซิร์ฟเมื่อจำเป็น"], en:["EXP bar","The EXP bar no longer shows 0 / 0; it uses the server's figure when needed."]},
+  {t:"new", c:{th:"NPC",en:"NPC"}, th:["ตู้กาชาปองใหม่","ตู้กาชาปอง NPC ใหม่ 7 ตู้แสดงชื่อและโมเดลถูกต้อง"], en:["New gacha machines","7 new gacha machine NPCs show their names and models."]}
+ ]},
  {v:"1.1.418", date:"2026-12-01", items:[
   {t:"fix", c:{th:"ตัวละคร",en:"Characters"}, th:["อาวุธไม่ลอยออกจากตัว","ผู้เล่นที่ยืนพักจะเก็บอาวุธไว้ที่หลังเสมอ แก้ธนูหรืออาวุธยาวที่ค้างอยู่ในมือแล้วลอยยื่นออกข้างตัว"], en:["Weapons no longer stick out","Players standing at rest always carry their weapon on the back; bows and long weapons no longer hang out beside them."]}
  ]},
