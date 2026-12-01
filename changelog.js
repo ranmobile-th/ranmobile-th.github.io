@@ -1,5 +1,9 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.423", date:"2026-12-01", items:[
+  {t:"fix", c:{th:"หน้าจอ",en:"Interface"}, th:["หน้าต่างพาหนะ/สัตว์เลี้ยงไม่กะพริบ","ตัวเลขและช่องเครื่องประดับไม่กะพริบอีก หน้าต่างอัปเดตเฉพาะตอนข้อมูลเปลี่ยนจริง"], en:["No more flicker in vehicle/pet windows","Slot numbers and accessories no longer flicker; the window only rebuilds when something it shows changes."]},
+  {t:"new", c:{th:"หน้าจอ",en:"Interface"}, th:["หมุนและซูมโมเดล","ลากเพื่อหมุนโมเดลพาหนะ/สัตว์เลี้ยง และถ่าง 2 นิ้วเพื่อซูม"], en:["Turn and zoom models","Drag to turn the vehicle/pet model and pinch to zoom."]}
+ ]},
  {v:"1.1.422", date:"2026-12-01", items:[
   {t:"new", c:{th:"ร้านค้า",en:"Shop"}, th:["หมวดไอเท็มสำหรับทดสอบ","ร้านไอเทมมีหมวดใหม่ \"ไอเท็มสำหรับทดสอบ\" สำหรับผู้ทดสอบเกม"], en:["Tester items section","The item shop has a new \"items for testing\" section for testers."]}
  ]},
