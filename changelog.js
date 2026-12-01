@@ -1,5 +1,8 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.420", date:"2026-12-01", items:[
+  {t:"fix", c:{th:"ตัวละคร",en:"Characters"}, th:["อาวุธไม่ลอยออกจากตัว (รอบ 2)","ผู้เล่นที่ถืออาวุธจะสร้างโมเดลใหม่ตอนปรากฏแทนการใช้โมเดลที่เตรียมไว้ล่วงหน้า แก้ดาบ/อาวุธยาวที่ลอยยื่นออกข้างตัว"], en:["Floating weapons (round 2)","Players holding a weapon get a freshly built model when they appear instead of a prepared one, fixing swords and long weapons sticking out."]}
+ ]},
  {v:"1.1.419", date:"2026-12-01", items:[
   {t:"fix", c:{th:"สกิล",en:"Skills"}, th:["เงื่อนไขใช้สกิลเหมือน PC","เช็ก SP (รวม SP ที่อาวุธต้องใช้), CP และ HP ก่อนร่ายสกิล ถ้าไม่พอจะแจ้งเตือนทันทีไม่เล่นท่าเปล่า และบัฟห้ามใช้สกิลจะบล็อกทันที"], en:["PC skill-use rules","SP (including the weapon's SP), CP and HP are checked before casting; if not enough you get the PC notice instead of an empty cast, and skill-prohibit effects block at once."]},
   {t:"fix", c:{th:"หน้าจอ",en:"Interface"}, th:["แถบ EXP","แถบ EXP ไม่ขึ้น 0 / 0 อีก ใช้ค่าจากเซิร์ฟเมื่อจำเป็น"], en:["EXP bar","The EXP bar no longer shows 0 / 0; it uses the server's figure when needed."]},
