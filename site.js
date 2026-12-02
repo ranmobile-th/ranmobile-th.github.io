@@ -1,6 +1,6 @@
 // Edited with every game release: the newest version and where its APK is.
 window.SITE = {
-  latest: "1.1.429",
+  latest: "1.1.430",
   date: "2026-12-02",
-  apk: "https://github.com/ranmobile-th/ranmobile-th.github.io/releases/download/v1.1.429/RanMobile-1.1.429-mobile-test.apk"
+  apk: "https://github.com/ranmobile-th/ranmobile-th.github.io/releases/download/v1.1.430/RanMobile-1.1.430-mobile-test.apk"
 };
