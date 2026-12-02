@@ -1,5 +1,8 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.434", date:"2026-12-02", items:[
+  {t:"imp", c:{th:"หน้าจอ",en:"Interface"}, th:["ตรวจตัวหนังสือกระตุก","เพิ่มตัวตรวจขนาดตัวหนังสือตอนเปิดหน้าต่าง เพื่อแก้อาการตัวหนังสือเล็กแล้วกระตุกขยาย"], en:["Text jump check","Added a check of text sizes when windows open, to fix text that grows a moment after opening."]}
+ ]},
  {v:"1.1.433", date:"2026-12-02", items:[
   {t:"fix", c:{th:"หน้าจอ",en:"Interface"}, th:["ตัวหนังสืออยู่กลางปุ่ม","ตัวหนังสือในปุ่มและหน้าต่างไม่ชิดขอบล่างแล้ว ปรับตามฟอนต์ของแต่ละเครื่อง"], en:["Text centred in buttons","Button and window text no longer sits on the bottom edge; it adjusts to each phone font."]}
  ]},
