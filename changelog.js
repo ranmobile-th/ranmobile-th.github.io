@@ -1,5 +1,8 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.432", date:"2026-12-02", items:[
+  {t:"fix", c:{th:"แชท",en:"Chat"}, th:["ปุ่มหัวแชทไม่ซ้อน","ปุ่ม Aa ตั้งค่า และปิด ในหน้าต่างแชทเหลือกรอบมนชั้นเดียว"], en:["Clean chat header buttons","The Aa, settings and close buttons in the chat window have a single rounded frame."]}
+ ]},
  {v:"1.1.431", date:"2026-12-02", items:[
   {t:"fix", c:{th:"หน้าจอ",en:"Interface"}, th:["ตัวหนังสือไม่กระตุก","เปิดหน้าต่างแล้วตัวหนังสือขนาดถูกตั้งแต่แรก ไม่เล็กแล้วกระตุกขยายใหญ่"], en:["No text size jump","Window text has its final size from the first frame instead of growing a moment later."]}
  ]},
