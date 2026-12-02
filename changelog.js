@@ -1,5 +1,10 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.436", date:"2026-12-02", items:[
+  {t:"fix", c:{th:"หน้าจอ",en:"Interface"}, th:["ปุ่มและป้ายเล็กกลับมาครบ","ไอคอนปุ่ม M, ป้าย \"ระบบ\" ในแชท, บันทึกล่าสุด และปุ่มจัดการกลับมาแสดงปกติ ตัวหนังสือไม่ชิดขอบ"], en:["Small buttons and labels are back","The M button icon, the chat \"System\" badge, last save and the manage button show again, with text no longer touching the edges."]},
+  {t:"imp", c:{th:"ปาร์ตี้",en:"Party"}, th:["ปุ่มเชิญปาร์ตี้ใหม่","ปุ่มเชิญเป็นปุ่มสี่เหลี่ยมตรงกลางใต้รายชื่อ ใหญ่ขึ้น กดง่าย"], en:["New party invite button","The invite button is now a larger centered box under the member list, easy to tap."]},
+  {t:"imp", c:{th:"หน้าล็อกอิน",en:"Login"}, th:["ปุ่มมีกรอบ","ปุ่มกลับและปุ่มจัดการมีกรอบชัดเจน"], en:["Framed buttons","The back and manage buttons now have clear frames."]}
+ ]},
  {v:"1.1.435", date:"2026-12-02", items:[
   {t:"fix", c:{th:"หน้าจอ",en:"Interface"}, th:["ตัวหนังสือไม่ทับกัน","ตัวหนังสือในหน้าต่างใช้ขนาดจริงตั้งแต่แรก ไม่กระตุกขยายและไม่ทับหัวข้อถัดไป"], en:["No overlapping text","Window text uses its real size from the start, so it no longer grows or overlaps the next heading."]},
   {t:"imp", c:{th:"กาชา",en:"Gacha"}, th:["ประกาศกาชาเห็นทุกคน","ทุกการหมุนกาชาเสี่ยงโชคประกาศให้ผู้เล่นทุกคนเห็น ทั้งป้ายด้านบนและแชท"], en:["Gacha announced to everyone","Every lucky gacha pull is announced to all players on the top banner and in chat."]}
