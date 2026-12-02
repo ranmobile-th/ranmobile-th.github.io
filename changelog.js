@@ -1,5 +1,10 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.441", date:"2026-12-03", items:[
+  {t:"new", c:{th:"ข่าวสาร",en:"News"}, th:["ป๊อปอัปประกาศตอนเข้าเกม","ทุกครั้งที่เข้าเกมมีสไลด์ประกาศและกิจกรรม เลื่อนเอง ปัดดูได้ และกด X ปิด"], en:["Announcement popup","Each time you enter the game, news and event slides appear; they turn by themselves, can be swiped, and close with the X."]},
+  {t:"imp", c:{th:"หน้าจอ",en:"Interface"}, th:["ชื่อตัวละครคมขึ้น","ป้ายชื่อเหนือหัวตัวละครคมชัดเหมือนตัวหนังสือในแชท"], en:["Sharper names","Name plates above characters are as crisp as chat text."]},
+  {t:"imp", c:{th:"แผนที่",en:"Maps"}, th:["ป้ายโฆษณาในตลาดใหม่","ป้ายในตลาดเปลี่ยนเป็นภาพกิจกรรมใหม่ คมชัดขึ้น"], en:["New market billboards","Market billboards show the new event art, sharper than before."]}
+ ]},
  {v:"1.1.440", date:"2026-12-03", items:[
   {t:"fix", c:{th:"บอส",en:"Boss"}, th:["หน้าต่างติดตามบอสลื่นขึ้น","เปิดครั้งแรกเห็นโมเดลบอส และเลือกบอสแล้วไม่กระตุก"], en:["Smoother boss tracker","The boss model shows on the first open, and picking a boss no longer hitches."]}
  ]},
