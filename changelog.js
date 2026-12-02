@@ -1,5 +1,8 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.429", date:"2026-12-02", items:[
+  {t:"fix", c:{th:"ปรับเรท",en:"Re-roll"}, th:["หน้าต่างปรับเรทตรงกับ PC","แจ้งเป็นสีเขียวว่าไอเท็มจะไม่หาย เรียงออปชันที่มีจริง และโชว์ค่าหน้าที่พิเศษ เช่น อัตราการฟื้นฟู HP เหมือน PC"], en:["Re-roll window matches PC","A green note says the item will not be lost, existing options are listed first, and special totals such as HP recovery rate show like on PC."]}
+ ]},
  {v:"1.1.428", date:"2026-12-02", items:[
   {t:"new", c:{th:"GM",en:"GM"}, th:["ประกาศ GM ด้วย &","GM พิมพ์ & ตามด้วยข้อความในแชท เพื่อประกาศถึงผู้เล่นทุกคนได้เหมือน PC"], en:["GM announcements with &","GMs can type & followed by a message in chat to announce to everyone, like on PC."]},
   {t:"imp", c:{th:"ปรับเรท",en:"Re-roll"}, th:["ปรับเรทไม่มีของหาย","ปรับเรทชุดและอาวุธไม่มีโอกาสไอเท็มหายแล้ว"], en:["Re-roll without loss","Re-rolling armor and weapons can no longer destroy the item."]}
