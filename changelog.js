@@ -1,5 +1,10 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.438", date:"2026-12-03", items:[
+  {t:"imp", c:{th:"กระเป๋า",en:"Bag"}, th:["กระเป๋าเปิดคู่หน้าต่างตัวละคร","กดกระเป๋าแล้วหน้าต่างตัวละครเปิดมาด้วย ปุ่มสลับใช้ไอคอนตัวละคร"], en:["Bag opens with the character window","The bag button opens the character window beside it; the toggle uses a character icon."]},
+  {t:"imp", c:{th:"หน้าจอ",en:"Interface"}, th:["ป้ายเลเวลสวยขึ้น","ป้ายเลเวลหน้าเลือกตัวละครกว้างขึ้น มีเงากระจกแวบๆ"], en:["Nicer level badge","The character-select level badge is wider with a glass glint."]},
+  {t:"fix", c:{th:"ปาร์ตี้",en:"Party"}, th:["ตัวหนังสือนิ่ง","แถบภารกิจไม่กระตุกตอนอยู่ในปาร์ตี้ และปุ่มมอบหมายไม่ตกบรรทัด"], en:["Steady text","The quest rail no longer blinks in a party, and the hand-over button stays on one line."]}
+ ]},
  {v:"1.1.437", date:"2026-12-02", items:[
   {t:"fix", c:{th:"หน้าจอ",en:"Interface"}, th:["ตัวหนังสือไม่กระตุก","หน้าต่างตั้งค่าและหน้าต่างที่สร้างใหม่ตอนกด แสดงตัวหนังสือขนาดจริงตั้งแต่แรก ไม่ทับกัน"], en:["Steady text","Settings and windows rebuilt on a tap show text at its real size from the start, without overlaps."]},
   {t:"imp", c:{th:"เสียง",en:"Voice"}, th:["ไมค์และโทรเสถียรขึ้น","คำแรกไม่หาย เสียงไม่ขาดเป็นช่วง หน้าต่างสายเรียกเข้าแยก และมีเสียงเมื่อปฏิเสธ/สายไม่ว่าง/วางสาย"], en:["Steadier mic and calls","No clipped first word, smoother voice, a separate incoming-call popup, and tones for declined, busy and ended calls."]},
