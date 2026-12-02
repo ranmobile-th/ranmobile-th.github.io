@@ -1,5 +1,8 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.439", date:"2026-12-03", items:[
+  {t:"fix", c:{th:"หน้าจอ",en:"Interface"}, th:["ไอคอน G อยู่กลางเหรียญ","ตัว G บนเหรียญทองอยู่กึ่งกลางพอดีทุกหน้าต่าง"], en:["Centred G coin","The G on gold coins sits exactly in the middle in every window."]}
+ ]},
  {v:"1.1.438", date:"2026-12-03", items:[
   {t:"imp", c:{th:"กระเป๋า",en:"Bag"}, th:["กระเป๋าเปิดคู่หน้าต่างตัวละคร","กดกระเป๋าแล้วหน้าต่างตัวละครเปิดมาด้วย ปุ่มสลับใช้ไอคอนตัวละคร"], en:["Bag opens with the character window","The bag button opens the character window beside it; the toggle uses a character icon."]},
   {t:"imp", c:{th:"หน้าจอ",en:"Interface"}, th:["ป้ายเลเวลสวยขึ้น","ป้ายเลเวลหน้าเลือกตัวละครกว้างขึ้น มีเงากระจกแวบๆ"], en:["Nicer level badge","The character-select level badge is wider with a glass glint."]},
