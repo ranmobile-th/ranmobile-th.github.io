@@ -1,5 +1,8 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.440", date:"2026-12-03", items:[
+  {t:"fix", c:{th:"บอส",en:"Boss"}, th:["หน้าต่างติดตามบอสลื่นขึ้น","เปิดครั้งแรกเห็นโมเดลบอส และเลือกบอสแล้วไม่กระตุก"], en:["Smoother boss tracker","The boss model shows on the first open, and picking a boss no longer hitches."]}
+ ]},
  {v:"1.1.439", date:"2026-12-03", items:[
   {t:"fix", c:{th:"หน้าจอ",en:"Interface"}, th:["ไอคอน G อยู่กลางเหรียญ","ตัว G บนเหรียญทองอยู่กึ่งกลางพอดีทุกหน้าต่าง"], en:["Centred G coin","The G on gold coins sits exactly in the middle in every window."]}
  ]},
