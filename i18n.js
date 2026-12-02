@@ -5,6 +5,7 @@ window.LANGS = [
 ];
 window.I18N = {
 th: {
+ "nav.news":"ข่าวสาร","news.kicker":"ข่าวสาร · กิจกรรม","news.title":"ประกาศและกิจกรรมล่าสุด","store.gp.s":"ดาวน์โหลด APK สำหรับ","store.as.s":"เร็วๆ นี้บน",
  "nav.fb":"แฟนเพจ","cta.fb":"แฟนเพจ Facebook",
  "cls.drag":"ลากเพื่อหมุนตัวละคร",
  "nav.download":"ดาวน์โหลด","nav.new":"มีอะไรใหม่","nav.changelog":"บันทึกอัปเดต","nav.install":"วิธีติดตั้ง","nav.guide":"คู่มือเกม","nav.faq":"คำถาม","nav.get":"เข้าเล่นเลย",
@@ -66,6 +67,7 @@ th: {
  ]
 },
 en: {
+ "nav.news":"News","news.kicker":"News · Events","news.title":"Latest news and events","store.gp.s":"Download the APK for","store.as.s":"Coming soon on",
  "nav.fb":"Fan page","cta.fb":"Facebook page",
  "cls.drag":"Drag to turn",
  "nav.download":"Download","nav.new":"What's new","nav.changelog":"Changelog","nav.install":"How to install","nav.guide":"Game guide","nav.faq":"FAQ","nav.get":"Play now",
