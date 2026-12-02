@@ -1,5 +1,10 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.437", date:"2026-12-02", items:[
+  {t:"fix", c:{th:"หน้าจอ",en:"Interface"}, th:["ตัวหนังสือไม่กระตุก","หน้าต่างตั้งค่าและหน้าต่างที่สร้างใหม่ตอนกด แสดงตัวหนังสือขนาดจริงตั้งแต่แรก ไม่ทับกัน"], en:["Steady text","Settings and windows rebuilt on a tap show text at its real size from the start, without overlaps."]},
+  {t:"imp", c:{th:"เสียง",en:"Voice"}, th:["ไมค์และโทรเสถียรขึ้น","คำแรกไม่หาย เสียงไม่ขาดเป็นช่วง หน้าต่างสายเรียกเข้าแยก และมีเสียงเมื่อปฏิเสธ/สายไม่ว่าง/วางสาย"], en:["Steadier mic and calls","No clipped first word, smoother voice, a separate incoming-call popup, and tones for declined, busy and ended calls."]},
+  {t:"fix", c:{th:"เกม",en:"Game"}, th:["แก้หลายจุด","NPC ไม่มีบทสนทนาไม่เปิดหน้าต่าง ปุ่มกระเป๋าเปิดเฉพาะกระเป๋า ปุ่มเควสต์เปิดภารกิจเสมอ ปุ่มแผนที่ไม่ซ้อน หน้าเลือกตัวละครใช้พื้นหลังเดิม"], en:["Several fixes","NPCs without dialogue open nothing, the bag opens alone, the quest button always opens quests, map buttons fixed, original character-select background."]}
+ ]},
  {v:"1.1.436", date:"2026-12-02", items:[
   {t:"fix", c:{th:"หน้าจอ",en:"Interface"}, th:["ปุ่มและป้ายเล็กกลับมาครบ","ไอคอนปุ่ม M, ป้าย \"ระบบ\" ในแชท, บันทึกล่าสุด และปุ่มจัดการกลับมาแสดงปกติ ตัวหนังสือไม่ชิดขอบ"], en:["Small buttons and labels are back","The M button icon, the chat \"System\" badge, last save and the manage button show again, with text no longer touching the edges."]},
   {t:"imp", c:{th:"ปาร์ตี้",en:"Party"}, th:["ปุ่มเชิญปาร์ตี้ใหม่","ปุ่มเชิญเป็นปุ่มสี่เหลี่ยมตรงกลางใต้รายชื่อ ใหญ่ขึ้น กดง่าย"], en:["New party invite button","The invite button is now a larger centered box under the member list, easy to tap."]},
