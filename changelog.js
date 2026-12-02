@@ -1,5 +1,8 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.431", date:"2026-12-02", items:[
+  {t:"fix", c:{th:"หน้าจอ",en:"Interface"}, th:["ตัวหนังสือไม่กระตุก","เปิดหน้าต่างแล้วตัวหนังสือขนาดถูกตั้งแต่แรก ไม่เล็กแล้วกระตุกขยายใหญ่"], en:["No text size jump","Window text has its final size from the first frame instead of growing a moment later."]}
+ ]},
  {v:"1.1.430", date:"2026-12-02", items:[
   {t:"imp", c:{th:"ประสิทธิภาพ",en:"Performance"}, th:["ตัวละครขึ้นครบทันที","เข้าเกมและเข้าแมพแล้วเห็นผู้เล่นรอบตัวครบตั้งแต่จอแรก ไม่ค่อยๆ โผล่ทีละคน"], en:["Everyone appears at once","After entering the game or a map, players nearby are all there from the first frame instead of popping in."]},
   {t:"imp", c:{th:"หน้าจอ",en:"Interface"}, th:["แชทและหน้าต่างใหม่","หน้าต่างแชทมีป้ายช่องสีกรอบมน ข้อความผู้เล่นอยู่บนการ์ด และขอบบนหน้าต่างทุกบานนุ่มนวลขึ้น"], en:["New chat and window look","The chat window has rounded colour channel badges and cards for player messages, and window tops are softer."]}
