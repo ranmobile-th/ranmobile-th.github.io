@@ -1,5 +1,9 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.435", date:"2026-12-02", items:[
+  {t:"fix", c:{th:"หน้าจอ",en:"Interface"}, th:["ตัวหนังสือไม่ทับกัน","ตัวหนังสือในหน้าต่างใช้ขนาดจริงตั้งแต่แรก ไม่กระตุกขยายและไม่ทับหัวข้อถัดไป"], en:["No overlapping text","Window text uses its real size from the start, so it no longer grows or overlaps the next heading."]},
+  {t:"imp", c:{th:"กาชา",en:"Gacha"}, th:["ประกาศกาชาเห็นทุกคน","ทุกการหมุนกาชาเสี่ยงโชคประกาศให้ผู้เล่นทุกคนเห็น ทั้งป้ายด้านบนและแชท"], en:["Gacha announced to everyone","Every lucky gacha pull is announced to all players on the top banner and in chat."]}
+ ]},
  {v:"1.1.434", date:"2026-12-02", items:[
   {t:"imp", c:{th:"หน้าจอ",en:"Interface"}, th:["ตรวจตัวหนังสือกระตุก","เพิ่มตัวตรวจขนาดตัวหนังสือตอนเปิดหน้าต่าง เพื่อแก้อาการตัวหนังสือเล็กแล้วกระตุกขยาย"], en:["Text jump check","Added a check of text sizes when windows open, to fix text that grows a moment after opening."]}
  ]},
