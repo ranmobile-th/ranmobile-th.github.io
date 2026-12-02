@@ -1,5 +1,8 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.442", date:"2026-12-03", items:[
+  {t:"fix", c:{th:"ข่าวสาร",en:"News"}, th:["ป๊อปอัปเด้งแค่ตอนล็อกอิน","ป๊อปอัปประกาศขึ้นครั้งเดียวตอนเข้าเกม ไม่เด้งตอนวาร์ปไปแผนที่อื่น"], en:["Popup only at login","The announcement popup shows once when you enter the game, not on every map change."]}
+ ]},
  {v:"1.1.441", date:"2026-12-03", items:[
   {t:"new", c:{th:"ข่าวสาร",en:"News"}, th:["ป๊อปอัปประกาศตอนเข้าเกม","ทุกครั้งที่เข้าเกมมีสไลด์ประกาศและกิจกรรม เลื่อนเอง ปัดดูได้ และกด X ปิด"], en:["Announcement popup","Each time you enter the game, news and event slides appear; they turn by themselves, can be swiped, and close with the X."]},
   {t:"imp", c:{th:"หน้าจอ",en:"Interface"}, th:["ชื่อตัวละครคมขึ้น","ป้ายชื่อเหนือหัวตัวละครคมชัดเหมือนตัวหนังสือในแชท"], en:["Sharper names","Name plates above characters are as crisp as chat text."]},
