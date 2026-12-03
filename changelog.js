@@ -1,5 +1,8 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.444", date:"2026-12-03", items:[
+  {t:"imp", c:{th:"แชท",en:"Chat"}, th:["ป้ายแชทใหม่","ป้ายช่องแชทเล็กลงพอดีบรรทัด แยกป้าย ประกาศ (ทอง) กับ ระบบ (ฟ้า) และไม่มีคำซ้ำหน้าข้อความ"], en:["New chat tags","Smaller channel tags that fit the line, a gold Announcement tag separate from the blue System tag, and no repeated word before the text."]}
+ ]},
  {v:"1.1.443", date:"2026-12-03", items:[
   {t:"fix", c:{th:"ชุดแฟชั่น",en:"Fashion"}, th:["เสื้อชุดแฟชั่นขึ้นครบ","เสื้อที่เคยหาย (นินจา XOBEAR ETERNITY naruto ฯลฯ) แสดงครบพร้อมลายเสื้อ และเอฟเฟคที่ติดกับเสื้อกลับมา"], en:["Fashion tops fixed","Tops that were missing (ninja, XOBEAR, ETERNITY, naruto and more) now show with their prints, and their effects are back."]},
   {t:"fix", c:{th:"บอส",en:"Boss"}, th:["โมเดลบอสในหน้าติดตามบอส","ปรับการตั้งกล้องพรีวิวบอสให้เห็นโมเดลบนมือถือ"], en:["Boss model in the tracker","The boss preview camera is placed so the model shows on phones."]},
