@@ -1,5 +1,10 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.446", date:"2026-12-03", items:[
+  {t:"imp", c:{th:"หน้าจอ",en:"Interface"}, th:["ฟอนต์ไทยในตัวเกม","เกมใช้ฟอนต์ไทยของตัวเอง ตัวหนังสือหน้าตาเหมือนกันทุกเครื่อง"], en:["Built-in Thai font","The game carries its own Thai font, so text looks the same on every device."]},
+  {t:"fix", c:{th:"เติมเงิน",en:"Top-up"}, th:["กรอบไอดีพอดีชื่อ","กรอบไอดีในประวัติเติมเงินยืดตามความยาวชื่อ"], en:["ID box fits the name","The ID box in the top-up history grows with the name."]},
+  {t:"imp", c:{th:"ระบบ",en:"System"}, th:["เตรียมรองรับ iPhone","ปรับไฟล์ภาพและระบบภายในเพื่อเตรียมเปิดเล่นบน iPhone"], en:["Getting ready for iPhone","Images and internals updated in preparation for iPhone."]}
+ ]},
  {v:"1.1.445", date:"2026-12-03", items:[
   {t:"imp", c:{th:"ข่าวสาร",en:"News"}, th:["ป๊อปอัปประกาศมีแถบหัว","ป๊อปอัปประกาศมีแถบหัวพร้อมปุ่มปิด และขึ้นพร้อมหน้าจอเกมทันที"], en:["News popup header","The news popup has a title bar with its close button and opens together with the game screen."]},
   {t:"fix", c:{th:"ออโต้",en:"Auto"}, th:["เห็น [AUTO BOT] ครบ","ผู้เล่นที่เปิดออโต้ไว้ก่อนเราเข้ามาก็ขึ้นป้าย [AUTO BOT]"], en:["[AUTO BOT] for everyone","Players already on AUTO when you arrive now show the [AUTO BOT] tag."]},
