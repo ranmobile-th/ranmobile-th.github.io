@@ -1,5 +1,10 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.445", date:"2026-12-03", items:[
+  {t:"imp", c:{th:"ข่าวสาร",en:"News"}, th:["ป๊อปอัปประกาศมีแถบหัว","ป๊อปอัปประกาศมีแถบหัวพร้อมปุ่มปิด และขึ้นพร้อมหน้าจอเกมทันที"], en:["News popup header","The news popup has a title bar with its close button and opens together with the game screen."]},
+  {t:"fix", c:{th:"ออโต้",en:"Auto"}, th:["เห็น [AUTO BOT] ครบ","ผู้เล่นที่เปิดออโต้ไว้ก่อนเราเข้ามาก็ขึ้นป้าย [AUTO BOT]"], en:["[AUTO BOT] for everyone","Players already on AUTO when you arrive now show the [AUTO BOT] tag."]},
+  {t:"imp", c:{th:"หน้าจอ",en:"Interface"}, th:["ไอคอนนาฬิกาใหม่","ไอคอนนาฬิกาที่แถบล่างเป็นนาฬิกาสีสวยงาม"], en:["New clock icon","The bottom bar clock has a new coloured watch icon."]}
+ ]},
  {v:"1.1.444", date:"2026-12-03", items:[
   {t:"imp", c:{th:"แชท",en:"Chat"}, th:["ป้ายแชทใหม่","ป้ายช่องแชทเล็กลงพอดีบรรทัด แยกป้าย ประกาศ (ทอง) กับ ระบบ (ฟ้า) และไม่มีคำซ้ำหน้าข้อความ"], en:["New chat tags","Smaller channel tags that fit the line, a gold Announcement tag separate from the blue System tag, and no repeated word before the text."]}
  ]},
