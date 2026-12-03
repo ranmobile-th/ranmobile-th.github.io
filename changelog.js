@@ -1,5 +1,15 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.447", date:"2026-12-03", items:[
+  {t:"new", c:{th:"ระบบ",en:"System"}, th:["เปิดทดสอบบน iPhone","ทดสอบเกมบน iPhone ผ่าน TestFlight ได้แล้ว"], en:["iPhone testing","The game can now be tested on iPhone through TestFlight."]},
+  {t:"fix", c:{th:"หน้าจอ",en:"Interface"}, th:["ตัวเลขและชื่อขึ้นครบบน iPhone","ค่าสเตตัส แต้ม ราคาในร้านค้า และชื่อคลับในหน้าอันดับแสดงครบ"], en:["Numbers and names on iPhone","Stats, points, shop prices and club names in the rankings all show."]},
+  {t:"fix", c:{th:"หน้าจอ",en:"Interface"}, th:["จอ iPhone เต็มขอบ","หน้าเกมเต็มลงถึงขอบล่าง และ Dynamic Island ไม่บังแถบด้านซ้าย"], en:["Full iPhone screen","Pages reach the bottom edge and the Dynamic Island no longer covers the left bar."]},
+  {t:"fix", c:{th:"ออโต้",en:"Auto"}, th:["ช่องติ๊กบอทออโต้","ช่องติ๊กในตั้งค่าบอทออโต้แสดงชัดทุกเครื่อง"], en:["Auto-bot ticks","The tick boxes in the auto-bot settings show on every device."]},
+  {t:"fix", c:{th:"ระบบ",en:"System"}, th:["จำรหัสผ่านบน iPhone","ติ๊กจดจำบัญชีแล้ว ครั้งต่อไปแตะการ์ดบัญชีเข้าเกมได้ทันที รหัสเก็บใน Keychain ของเครื่อง"], en:["Saved password on iPhone","Tick remember account and next time tap the account card to sign in; the password is kept in the iPhone Keychain."]},
+  {t:"fix", c:{th:"หน้าจอ",en:"Interface"}, th:["ไอคอนและสัญลักษณ์ครบ","ฟอนต์ของเกมมีสัญลักษณ์ในตัว ไอคอนอย่าง ✓ ✕ ★ ▶ แสดงเหมือนกันทุกเครื่อง"], en:["Icons and symbols","The game font now carries its own symbols, so icons such as ✓ ✕ ★ ▶ look the same on every device."]},
+  {t:"fix", c:{th:"หน้าจอ",en:"Interface"}, th:["ตัวเลขหลอดเลือดอยู่กลางหลอด","ตัวเลข HP MP SP อยู่กลางหลอด หน้าตั้งค่าและหน้าเลือกภาษามีหัวข้อครบ"], en:["Bar numbers centred","HP, MP and SP numbers sit in the middle of their bars, and the settings and language pages show all their titles."]},
+  {t:"fix", c:{th:"ร้านค้า",en:"Shop"}, th:["ร้านค้าและเติมเงิน","จำนวนคงเหลือไม่โดนแถบทับ ป้าย แลกกันเอง อยู่บรรทัดเดียว และปุ่มปิดหน้าต่างเติมเงินกลับมา"], en:["Shop and top-up","The stock count is no longer covered, the trade tag stays on one line, and the top-up close button is back."]}
+ ]},
  {v:"1.1.446", date:"2026-12-03", items:[
   {t:"imp", c:{th:"หน้าจอ",en:"Interface"}, th:["ฟอนต์ไทยในตัวเกม","เกมใช้ฟอนต์ไทยของตัวเอง ตัวหนังสือหน้าตาเหมือนกันทุกเครื่อง"], en:["Built-in Thai font","The game carries its own Thai font, so text looks the same on every device."]},
   {t:"fix", c:{th:"เติมเงิน",en:"Top-up"}, th:["กรอบไอดีพอดีชื่อ","กรอบไอดีในประวัติเติมเงินยืดตามความยาวชื่อ"], en:["ID box fits the name","The ID box in the top-up history grows with the name."]},
