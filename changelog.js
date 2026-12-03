@@ -1,5 +1,10 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.443", date:"2026-12-03", items:[
+  {t:"fix", c:{th:"ชุดแฟชั่น",en:"Fashion"}, th:["เสื้อชุดแฟชั่นขึ้นครบ","เสื้อที่เคยหาย (นินจา XOBEAR ETERNITY naruto ฯลฯ) แสดงครบพร้อมลายเสื้อ และเอฟเฟคที่ติดกับเสื้อกลับมา"], en:["Fashion tops fixed","Tops that were missing (ninja, XOBEAR, ETERNITY, naruto and more) now show with their prints, and their effects are back."]},
+  {t:"fix", c:{th:"บอส",en:"Boss"}, th:["โมเดลบอสในหน้าติดตามบอส","ปรับการตั้งกล้องพรีวิวบอสให้เห็นโมเดลบนมือถือ"], en:["Boss model in the tracker","The boss preview camera is placed so the model shows on phones."]},
+  {t:"fix", c:{th:"หน้าจอ",en:"Interface"}, th:["แชทและป้ายต่างๆ","แชทใหญ่เริ่มจากด้านล่าง Bonus Time Gauge อยู่บรรทัดเดียว ไอคอนกิลด์ไม่ทับชื่อแผนที่"], en:["Chat and labels","The big chat fills from the bottom, the Bonus Time Gauge stays on one line, and the guild mark no longer covers the map name."]}
+ ]},
  {v:"1.1.442", date:"2026-12-03", items:[
   {t:"fix", c:{th:"ข่าวสาร",en:"News"}, th:["ป๊อปอัปเด้งแค่ตอนล็อกอิน","ป๊อปอัปประกาศขึ้นครั้งเดียวตอนเข้าเกม ไม่เด้งตอนวาร์ปไปแผนที่อื่น"], en:["Popup only at login","The announcement popup shows once when you enter the game, not on every map change."]}
  ]},
