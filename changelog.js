@@ -1,5 +1,10 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.448", date:"2026-12-03", items:[
+  {t:"fix", c:{th:"ระบบ",en:"System"}, th:["iPhone ไม่หลุดเมื่อพับจอ","พับจอหรือสลับไปแอปอื่น ตัวละครยังออนไลน์อยู่เหมือน Android กลับมาเล่นต่อได้ทันที"], en:["iPhone stays connected","Locking the screen or switching apps no longer drops you; like Android, you carry on when you come back."]},
+  {t:"imp", c:{th:"ประสิทธิภาพ",en:"Performance"}, th:["FPS นิ่งขึ้นบน iPhone","เครื่องเริ่มร้อนหรือฉากหนัก เกมลดไป 60 ที่นิ่งแทนการตกไป 30 แล้วกลับ 120 เมื่อเครื่องเย็นลง"], en:["Steadier FPS on iPhone","When the phone warms up or a scene gets heavy, the game holds a steady 60 instead of dropping to 30, and returns to 120 once it cools."]},
+  {t:"imp", c:{th:"ระบบ",en:"System"}, th:["ปุ่มอัปเดตบน iPhone","มีเกมรุ่นใหม่ กดอัปเดตแล้วเปิดแอป TestFlight ให้ทันที"], en:["Update button on iPhone","When a new version is out, the update button opens TestFlight for you."]},
+ ]},
  {v:"1.1.447", date:"2026-12-03", items:[
   {t:"new", c:{th:"ระบบ",en:"System"}, th:["เปิดทดสอบบน iPhone","ทดสอบเกมบน iPhone ผ่าน TestFlight ได้แล้ว"], en:["iPhone testing","The game can now be tested on iPhone through TestFlight."]},
   {t:"fix", c:{th:"หน้าจอ",en:"Interface"}, th:["ตัวเลขและชื่อขึ้นครบบน iPhone","ค่าสเตตัส แต้ม ราคาในร้านค้า และชื่อคลับในหน้าอันดับแสดงครบ"], en:["Numbers and names on iPhone","Stats, points, shop prices and club names in the rankings all show."]},
