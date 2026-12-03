@@ -1,5 +1,11 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.450", date:"2026-12-03", items:[
+  {t:"new", c:{th:"ตั้งค่า",en:"Settings"}, th:["ปิดป้ายประกาศกลางจอได้","ตั้งค่า > เกม > การแสดงผล > ป้ายประกาศกลางจอ ปิดแล้วประกาศยังดูได้ในแชท"], en:["Turn off centre-screen notices","Settings > Game > Display > Centre notices; when off, notices still show in chat."]},
+  {t:"fix", c:{th:"ระบบ",en:"System"}, th:["ตัวหนังสือหน้าเติมเงินบน iPhone","สระและวรรณยุกต์ไม่เป็นวงกลมจุดอีกต่อไป"], en:["Top-up text on iPhone","Thai vowels and tone marks no longer show on dotted circles."]},
+  {t:"fix", c:{th:"ระบบ",en:"System"}, th:["ขอบจอ iPhone ตามการหมุน","หมุนจอไปทางไหน ช่องว่างหลบกล้องจะย้ายไปฝั่งกล้องเสมอ"], en:["iPhone screen edge follows rotation","Whichever way you turn the phone, the gap for the camera moves to the camera side."]},
+  {t:"imp", c:{th:"ระบบ",en:"System"}, th:["ปุ่มอัปเดตเปิดหน้า RanMobile ใน TestFlight","กดอัปเดตแล้วไปที่หน้าเกมใน TestFlight ทันที"], en:["Update button opens RanMobile in TestFlight","Tapping update takes you straight to the game page in TestFlight."]},
+ ]},
  {v:"1.1.449", date:"2026-12-03", items:[
   {t:"fix", c:{th:"สัตว์เลี้ยง",en:"Pet"}, th:["สกิลสัตว์เลี้ยงฟื้นฟู HP/MP/SP ทำงานแล้ว","หลังเรียกสัตว์เลี้ยง เปลี่ยนแมพ หรือล็อกอินใหม่ สกิลที่เลือกไว้จะเปิดผลให้เองเหมือน PC ไม่ต้องกดใหม่"], en:["Pet HP/MP/SP regen skills work","After summoning, changing map or logging in, the chosen pet skills switch back on by themselves, like on PC."]},
   {t:"fix", c:{th:"กราฟิก",en:"Graphics"}, th:["รั้วสีขาวบน iPhone","รั้วและฉากบางชิ้นใน 10 แมพ (เช่นสถาบัน SacredGate) แสดงสีจริงแล้ว ไม่เป็นสีขาวล้วน"], en:["White fences on iPhone","Fences and some scenery on 10 maps (such as SacredGate) now show their real colours instead of plain white."]},
