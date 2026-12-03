@@ -1,5 +1,9 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.449", date:"2026-12-03", items:[
+  {t:"fix", c:{th:"สัตว์เลี้ยง",en:"Pet"}, th:["สกิลสัตว์เลี้ยงฟื้นฟู HP/MP/SP ทำงานแล้ว","หลังเรียกสัตว์เลี้ยง เปลี่ยนแมพ หรือล็อกอินใหม่ สกิลที่เลือกไว้จะเปิดผลให้เองเหมือน PC ไม่ต้องกดใหม่"], en:["Pet HP/MP/SP regen skills work","After summoning, changing map or logging in, the chosen pet skills switch back on by themselves, like on PC."]},
+  {t:"fix", c:{th:"กราฟิก",en:"Graphics"}, th:["รั้วสีขาวบน iPhone","รั้วและฉากบางชิ้นใน 10 แมพ (เช่นสถาบัน SacredGate) แสดงสีจริงแล้ว ไม่เป็นสีขาวล้วน"], en:["White fences on iPhone","Fences and some scenery on 10 maps (such as SacredGate) now show their real colours instead of plain white."]},
+ ]},
  {v:"1.1.448", date:"2026-12-03", items:[
   {t:"fix", c:{th:"ระบบ",en:"System"}, th:["iPhone ไม่หลุดเมื่อพับจอ","พับจอหรือสลับไปแอปอื่น ตัวละครยังออนไลน์อยู่เหมือน Android กลับมาเล่นต่อได้ทันที"], en:["iPhone stays connected","Locking the screen or switching apps no longer drops you; like Android, you carry on when you come back."]},
   {t:"imp", c:{th:"ประสิทธิภาพ",en:"Performance"}, th:["FPS นิ่งขึ้นบน iPhone","เครื่องเริ่มร้อนหรือฉากหนัก เกมลดไป 60 ที่นิ่งแทนการตกไป 30 แล้วกลับ 120 เมื่อเครื่องเย็นลง"], en:["Steadier FPS on iPhone","When the phone warms up or a scene gets heavy, the game holds a steady 60 instead of dropping to 30, and returns to 120 once it cools."]},
