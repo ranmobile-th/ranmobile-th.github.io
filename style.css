@@ -322,3 +322,10 @@ html:not([lang=en]):not([lang=vi]):not([lang=id]):not([lang=ms]) :is(.kicker,.bt
 .store:hover{border-color:var(--gold)}
 .store.soon{opacity:.55;cursor:default}
 @media (max-width:640px){.news-arrow{width:40px;height:40px;font-size:26px;line-height:36px}.store{min-width:0;flex:1}}
+
+/* 2026-12-04 (owner): iPhone buttons in raised black; Android and iPhone install guides side by side, specs below */
+.btn-black{background:linear-gradient(#4a4d53,#1c1e22 52%,#0a0b0d);color:#fff;text-shadow:0 1px 0 #000;clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px);box-shadow:inset 0 2px 0 rgba(255,255,255,.30),inset 0 -3px 0 rgba(0,0,0,.65),inset 0 0 0 1px rgba(255,255,255,.14),inset 0 10px 14px -8px rgba(255,255,255,.12)}
+.btn-black:hover{filter:brightness(1.18);transform:translateY(-1px);color:#fff}
+.btn-black:active{transform:translateY(1px);box-shadow:inset 0 2px 4px rgba(0,0,0,.7),inset 0 0 0 1px rgba(255,255,255,.12)}
+.howto.ios li:before{color:#fff;background:linear-gradient(#4a4d53,#14161a)}
+@media (min-width:1021px){.install-grid{grid-template-columns:1fr 1fr}.install-grid .req{grid-column:1/-1}.install-grid .req dl{grid-template-columns:1fr 1fr;column-gap:32px}}
