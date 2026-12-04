@@ -1,5 +1,8 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.454", date:"2026-12-04", items:[
+  {t:"new", c:{th:"บัญชี",en:"Account"}, th:["เข้าเกมด้วย Google บน iPhone","หน้าเข้าสู่ระบบบน iPhone มีปุ่ม เข้าด้วย Google คู่กับ Apple ใช้บัญชี Google เดียวกับที่ผูกไว้บน Android แล้วเข้าไอดีเดิมได้เลย (เฉพาะ iPhone ผ่าน TestFlight)"], en:["Google sign-in on iPhone","The iPhone sign-in page now has a Sign in with Google button next to Apple. Use the same Google account you linked on Android to open the same game ID (iPhone, TestFlight)."]},
+ ]},
  {v:"1.1.453", date:"2026-12-04", items:[
   {t:"new", c:{th:"บัญชี",en:"Account"}, th:["เข้าเกมด้วย Apple บน iPhone","หน้าเข้าสู่ระบบบน iPhone มีปุ่ม เข้าด้วย Apple ยืนยันด้วย Face ID แล้วเข้าเกมได้เลย ครั้งแรกสร้างไอดีให้อัตโนมัติ ผูกกับไอดีเดิมได้ที่ ตั้งค่า > บัญชี"], en:["Sign in with Apple on iPhone","The iPhone sign-in page has a Sign in with Apple button: confirm with Face ID and play. The first time creates a game ID for you; link an existing ID in Settings > Account."]},
   {t:"new", c:{th:"เสียง",en:"Sound"}, th:["ปุ่มเปิด/ปิดเพลงหน้าก่อนเข้าเกม","ปุ่มลำโพงมุมขวาบนทุกหน้าก่อนเข้าเกม ปิดแล้วเพลงในเกมก็ปิดด้วย เปิดคืนได้ที่ ตั้งค่า > เสียง > เพลง"], en:["Music switch on the start pages","A speaker button in the top-right corner of every start page. Turning it off also mutes music in the game; turn it back on in Settings > Sound > Music."]},
