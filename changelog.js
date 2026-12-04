@@ -1,6 +1,10 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
- {v:"1.1.456", date:"2026-12-04", items:[
+ {v:"1.1.457", date:"2026-12-04", items:[
+ {t:"fix", c:{th:"ออโต้",en:"Auto"}, th:["ออโต้เควสต์ไม่กระตุกระหว่างฆ่ามอน","ฆ่ามอนเควสต์ตายแล้ว ตัวละครเดินไปหาตัวต่อไปทันที ไม่ยืนรอแวบหนึ่งก่อน"], en:["Smoother quest AUTO between kills","After a quest monster dies, the character heads for the next one straight away instead of pausing."]},
+ {t:"fix", c:{th:"เอฟเฟกต์",en:"Effects"}, th:["หางเอฟเฟกต์ไม่ยืดยาวข้ามแมพ","หางเอฟเฟกต์ของมอนและบัฟไม่ลากเป็นเส้นยาวตอนตำแหน่งถูกปรับ และยังแสดงหางปกติตลอด"], en:["Effect trails no longer stretch across the map","Monster and buff effect trails no longer streak across the map when a position is corrected, and keep showing normally."]},
+]},
+{v:"1.1.456", date:"2026-12-04", items:[
  {t:"fix", c:{th:"ภาพ",en:"Graphics"}, th:["ภาพไม่ซ่ากระพริบตอนตั้งค่าอัลตร้า","เปิดภาพสูงสุดแล้วเดินไปสักพัก จะไม่เห็นภาพซ่าแวบขึ้นมาอีก ภาพคมตลอด"], en:["No more noise flashes on Ultra","With graphics at Ultra, the picture no longer flashes with noise after walking for a while and stays sharp."]},
 ]},
 {v:"1.1.455", date:"2026-12-04", items:[
