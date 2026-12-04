@@ -1,5 +1,8 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.452", date:"2026-12-04", items:[
+  {t:"fix", c:{th:"iPhone",en:"iPhone"}, th:["ติ่งกล้องไม่บังปุ่มฝั่งซ้าย","หมุนเครื่องให้กล้องอยู่ซ้าย รูปโปรไฟล์ แถบภารกิจ และปุ่มซ้ายจะเลื่อนพ้นติ่งกล้อง (เฉพาะ iPhone ผ่าน TestFlight)"], en:["Camera no longer covers the left HUD","With the camera on the left, the portrait, quest rail and left buttons now move clear of it (iPhone, TestFlight)."]},
+ ]},
  {v:"1.1.451", date:"2026-12-03", items:[
   {t:"fix", c:{th:"ต่อสู้",en:"Combat"}, th:["เห็นท่าออกสกิลของผู้เล่นอื่น","ผู้เล่นที่อยู่ใกล้กดสกิล จะเห็นท่าทางตั้งแต่ครั้งแรก ไม่ใช่แค่เอฟเฟกต์กับดาเมจ"], en:["See other players skill poses","When a nearby player uses a skill you now see the body move from the first cast, not just the effects and damage."]},
   {t:"fix", c:{th:"ระบบ",en:"System"}, th:["ตัวเลข EXP ไม่ตกขอบ","ตัวเลข EXP แถบล่างอยู่บรรทัดเดียวเสมอ ย่อขนาดเองเมื่อยาว"], en:["EXP number stays on screen","The EXP number in the bottom bar always stays on one line and shrinks when long."]},
