@@ -1,6 +1,9 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
- {v:"1.1.455", date:"2026-12-04", items:[
+ {v:"1.1.456", date:"2026-12-04", items:[
+ {t:"fix", c:{th:"ภาพ",en:"Graphics"}, th:["ภาพไม่ซ่ากระพริบตอนตั้งค่าอัลตร้า","เปิดภาพสูงสุดแล้วเดินไปสักพัก จะไม่เห็นภาพซ่าแวบขึ้นมาอีก ภาพคมตลอด"], en:["No more noise flashes on Ultra","With graphics at Ultra, the picture no longer flashes with noise after walking for a while and stays sharp."]},
+]},
+{v:"1.1.455", date:"2026-12-04", items:[
  {t:"fix", c:{th:"ภาษา",en:"Language"}, th:["ธงหน้าชื่อไม่หายหลังพับจอ","พับแอปไว้นานแล้วกลับเข้ามา ธงภาษาหน้าชื่อผู้เล่นจะกลับมาเอง ไม่ต้องออกเข้าเกมใหม่"], en:["Name flags come back after the app was in the background","After leaving the app in the background for a while, the language flags before player names come back on their own; no relog needed."]},
  {t:"fix", c:{th:"ดวล",en:"Duel"}, th:["หลอดเลือดคู่ดวลไม่ค้างที่ 0","จบการท้าดวลแล้ว หลอดเลือดบนป้ายชื่อของอีกฝ่ายกลับมาเต็มตามปกติ"], en:["Duel HP bar no longer stuck at 0","After a duel ends, the other player's HP bar above their name refills as it should."]},
  {t:"fix", c:{th:"กล้อง",en:"Camera"}, th:["ซูมออกสุดแล้วท่าทางคนอื่นปกติ","ซูมกล้องออกไกลแล้ว ผู้เล่นที่อยู่ใกล้ตัวละครเรายังเห็นท่าออกสกิลและท่าวิ่งปกติ ไม่ซอยขาเร็วผิดปกติ"], en:["Normal animation when zoomed out","With the camera zoomed all the way out, players near your character still show skill and run animations normally."]},
