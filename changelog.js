@@ -1,6 +1,9 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
- {v:"1.1.457", date:"2026-12-04", items:[
+ {v:"1.1.458", date:"2026-12-04", items:[
+ {t:"fix", c:{th:"iPhone",en:"iPhone"}, th:["iPhone แรม 4GB ไม่หลุดออกจากเกมเอง","iPhone 11 / 12 / 13 ที่เกมปิดเองทุกไม่กี่นาที เกมจะคอยดูหน่วยความจำที่เหลือ แล้วคืนหน่วยความจำก่อนระบบจะปิดเกม (เฉพาะ iPhone ผ่าน TestFlight)"], en:["4 GB iPhones no longer get closed","On iPhone 11 / 12 / 13, where the game closed itself every few minutes, the game now watches the memory left and frees some before iOS closes it (iPhone, TestFlight)."]},
+]},
+{v:"1.1.457", date:"2026-12-04", items:[
  {t:"fix", c:{th:"ออโต้",en:"Auto"}, th:["ออโต้เควสต์ไม่กระตุกระหว่างฆ่ามอน","ฆ่ามอนเควสต์ตายแล้ว ตัวละครเดินไปหาตัวต่อไปทันที ไม่ยืนรอแวบหนึ่งก่อน"], en:["Smoother quest AUTO between kills","After a quest monster dies, the character heads for the next one straight away instead of pausing."]},
  {t:"fix", c:{th:"เอฟเฟกต์",en:"Effects"}, th:["หางเอฟเฟกต์ไม่ยืดยาวข้ามแมพ","หางเอฟเฟกต์ของมอนและบัฟไม่ลากเป็นเส้นยาวตอนตำแหน่งถูกปรับ และยังแสดงหางปกติตลอด"], en:["Effect trails no longer stretch across the map","Monster and buff effect trails no longer streak across the map when a position is corrected, and keep showing normally."]},
 ]},
