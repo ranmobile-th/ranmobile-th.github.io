@@ -1,6 +1,10 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
- {v:"1.1.454", date:"2026-12-04", items:[
+ {v:"1.1.455", date:"2026-12-04", items:[
+ {t:"fix", c:{th:"ภาษา",en:"Language"}, th:["ธงหน้าชื่อไม่หายหลังพับจอ","พับแอปไว้นานแล้วกลับเข้ามา ธงภาษาหน้าชื่อผู้เล่นจะกลับมาเอง ไม่ต้องออกเข้าเกมใหม่"], en:["Name flags come back after the app was in the background","After leaving the app in the background for a while, the language flags before player names come back on their own; no relog needed."]},
+ {t:"fix", c:{th:"ดวล",en:"Duel"}, th:["หลอดเลือดคู่ดวลไม่ค้างที่ 0","จบการท้าดวลแล้ว หลอดเลือดบนป้ายชื่อของอีกฝ่ายกลับมาเต็มตามปกติ"], en:["Duel HP bar no longer stuck at 0","After a duel ends, the other player's HP bar above their name refills as it should."]},
+ {t:"fix", c:{th:"กล้อง",en:"Camera"}, th:["ซูมออกสุดแล้วท่าทางคนอื่นปกติ","ซูมกล้องออกไกลแล้ว ผู้เล่นที่อยู่ใกล้ตัวละครเรายังเห็นท่าออกสกิลและท่าวิ่งปกติ ไม่ซอยขาเร็วผิดปกติ"], en:["Normal animation when zoomed out","With the camera zoomed all the way out, players near your character still show skill and run animations normally."]},
+]},{v:"1.1.454", date:"2026-12-04", items:[
   {t:"new", c:{th:"บัญชี",en:"Account"}, th:["เข้าเกมด้วย Google บน iPhone","หน้าเข้าสู่ระบบบน iPhone มีปุ่ม เข้าด้วย Google คู่กับ Apple ใช้บัญชี Google เดียวกับที่ผูกไว้บน Android แล้วเข้าไอดีเดิมได้เลย (เฉพาะ iPhone ผ่าน TestFlight)"], en:["Google sign-in on iPhone","The iPhone sign-in page now has a Sign in with Google button next to Apple. Use the same Google account you linked on Android to open the same game ID (iPhone, TestFlight)."]},
  ]},
  {v:"1.1.453", date:"2026-12-04", items:[
