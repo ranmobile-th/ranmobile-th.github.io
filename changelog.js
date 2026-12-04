@@ -1,5 +1,10 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.453", date:"2026-12-04", items:[
+  {t:"new", c:{th:"บัญชี",en:"Account"}, th:["เข้าเกมด้วย Apple บน iPhone","หน้าเข้าสู่ระบบบน iPhone มีปุ่ม เข้าด้วย Apple ยืนยันด้วย Face ID แล้วเข้าเกมได้เลย ครั้งแรกสร้างไอดีให้อัตโนมัติ ผูกกับไอดีเดิมได้ที่ ตั้งค่า > บัญชี"], en:["Sign in with Apple on iPhone","The iPhone sign-in page has a Sign in with Apple button: confirm with Face ID and play. The first time creates a game ID for you; link an existing ID in Settings > Account."]},
+  {t:"new", c:{th:"เสียง",en:"Sound"}, th:["ปุ่มเปิด/ปิดเพลงหน้าก่อนเข้าเกม","ปุ่มลำโพงมุมขวาบนทุกหน้าก่อนเข้าเกม ปิดแล้วเพลงในเกมก็ปิดด้วย เปิดคืนได้ที่ ตั้งค่า > เสียง > เพลง"], en:["Music switch on the start pages","A speaker button in the top-right corner of every start page. Turning it off also mutes music in the game; turn it back on in Settings > Sound > Music."]},
+  {t:"fix", c:{th:"iPhone",en:"iPhone"}, th:["ติ่งกล้องไม่บังปุ่มฝั่งซ้าย","หมุนเครื่องให้กล้องอยู่ซ้าย รูปโปรไฟล์ แถบภารกิจ และปุ่มซ้ายจะเลื่อนพ้นติ่งกล้อง"], en:["Camera no longer covers the left HUD","With the camera on the left, the portrait, quest rail and left buttons move clear of it."]},
+ ]},
  {v:"1.1.452", date:"2026-12-04", items:[
   {t:"fix", c:{th:"iPhone",en:"iPhone"}, th:["ติ่งกล้องไม่บังปุ่มฝั่งซ้าย","หมุนเครื่องให้กล้องอยู่ซ้าย รูปโปรไฟล์ แถบภารกิจ และปุ่มซ้ายจะเลื่อนพ้นติ่งกล้อง (เฉพาะ iPhone ผ่าน TestFlight)"], en:["Camera no longer covers the left HUD","With the camera on the left, the portrait, quest rail and left buttons now move clear of it (iPhone, TestFlight)."]},
  ]},
