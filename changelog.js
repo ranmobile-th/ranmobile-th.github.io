@@ -1,5 +1,8 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.459", date:"2026-12-05", items:[
+ {t:"fix", c:{th:"ออโต้",en:"Auto"}, th:["ป้าย [AUTO BOT] ไม่ค้างบนตัวผู้เล่นที่ยืนเฉยๆ","เปลี่ยนจาก AUTO ไปทำภารกิจอัตโนมัติแล้ว คนรอบข้างจะไม่เห็นป้าย [AUTO BOT] ค้างอยู่อีก"], en:["[AUTO BOT] tag no longer sticks on idle players","Switching from AUTO to quest auto now clears the [AUTO BOT] tag that other players saw."]},
+]},
  {v:"1.1.458", date:"2026-12-04", items:[
  {t:"fix", c:{th:"iPhone",en:"iPhone"}, th:["iPhone แรม 4GB ไม่หลุดออกจากเกมเอง","iPhone 11 / 12 / 13 ที่เกมปิดเองทุกไม่กี่นาที เกมจะคอยดูหน่วยความจำที่เหลือ แล้วคืนหน่วยความจำก่อนระบบจะปิดเกม (เฉพาะ iPhone ผ่าน TestFlight)"], en:["4 GB iPhones no longer get closed","On iPhone 11 / 12 / 13, where the game closed itself every few minutes, the game now watches the memory left and frees some before iOS closes it (iPhone, TestFlight)."]},
 ]},
