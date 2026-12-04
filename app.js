@@ -193,3 +193,10 @@
     if (!/nopop/.test(location.search) && localStorage.getItem("rm.poster") !== day) { document.getElementById("poster").classList.add("open"); localStorage.setItem("rm.poster", day); }
   } catch (e) {}
 })();
+
+// 2026-12-04 (owner): on an iPhone / iPad the iPhone install guide comes first
+(function () {
+  var ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  var card = document.querySelector(".install-grid .howto.ios");
+  if (ios && card) card.parentNode.insertBefore(card, card.parentNode.firstElementChild);
+})();
