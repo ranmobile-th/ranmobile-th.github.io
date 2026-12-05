@@ -1,5 +1,9 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.465", date:"2026-12-05", items:[
+ {t:"new", c:{th:"ตั้งค่า",en:"Options"}, th:["ตั้งค่า > อินเตอร์เฟซ: ปรับขนาดปุ่มโจมตีและปุ่มสกิลได้ 70-120%"], en:["Options > Interface: attack and skill button size 70-120%"]},
+ {t:"fix", c:{th:"แฟชั่น",en:"Fashion"}, th:["แฟชั่นดาบใส่บนอาวุธดาบโค้ง (Blade) ได้แล้ว"], en:["Sword costumes now fit blade weapons"]}
+ ]},
  {v:"1.1.464", date:"2026-12-05", items:[
  {t:"imp", c:{th:"ออโต้",en:"AUTO"}, th:["ออโต้บัพใหม่ตอนบัพใกล้หมด ไม่บัพซ้ำถี่จนสกิลโจมตีไม่ออก"], en:["AUTO re-casts a buff only when it is nearly over, so attack skills go out"]},
  {t:"imp", c:{th:"ภารกิจ",en:"Quests"}, th:["แถบภารกิจบนจอแสดงเฉพาะเควสที่กด \"โชว์บนจอ\" (สูงสุด 5) และจำไว้แยกตามตัวละคร"], en:["The on-screen quest list shows only quests chosen with \"show on screen\" (up to 5), kept per character"]}
