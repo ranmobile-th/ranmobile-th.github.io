@@ -1,5 +1,11 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.461", date:"2026-12-05", items:[
+ {t:"imp", c:{th:"กิลด์",en:"Guild"}, th:["รูปอาชีพสมาชิกกิลด์ขึ้นครบทุกคน","สมาชิกที่ยังไม่เคยเห็นตัวในเกม ก็แสดงรูปอาชีพแทนตัวอักษรแล้ว"], en:["Class portraits for every guild member","Members you have not met in game now show their class portrait instead of a letter."]},
+ {t:"new", c:{th:"กิลด์",en:"Guild"}, th:["ตารางเวลากิลด์มี Tyranny และ Emperium","แท็บตารางเวลาแสดงรอบถัดไปของศึกชิงหอคอยและศึกชิงคริสตัล พร้อมนับถอยหลังกิจกรรมที่จะเริ่มก่อน"], en:["Tyranny and Emperium in the guild timetable","The timetable tab shows the next Tyranny and Emperium rounds and counts down to whichever comes first."]},
+ {t:"new", c:{th:"ตีบวก",en:"Enhance"}, th:["ติ๊กตีบวกทันทีไม่ต้องยืนยัน","ติ๊กไว้แล้วกดตีบวกได้เลยไม่มีป็อปอัป (ยังเตือนเมื่อของอาจหายและไม่ได้ใส่สร้อยกันหาย)"], en:["Enhance without the confirm popup","A tick lets you enhance straight away (it still asks when the item could be lost without a guard necklace)."]},
+ {t:"fix", c:{th:"กิลด์",en:"Guild"}, th:["ปุ่มบันทึกเท่ากับปุ่มยกเลิก","หน้าต่างฉายา ประกาศ และสิทธิ์กิลด์ ปุ่มบันทึกขนาดเดียวกับปุ่มยกเลิก"], en:["Save button matches Cancel","Guild title, notice and rights dialogs have Save the same size as Cancel."]},
+]},
  {v:"1.1.460", date:"2026-12-05", items:[
  {t:"fix", c:{th:"ออโต้",en:"Auto"}, th:["ป้าย [AUTO BOT] ขึ้นเฉพาะคนที่กำลังออโต้อยู่จริง","ผู้เล่นที่ยืนนิ่งเกิน 90 วินาที ป้าย [AUTO BOT] จะหายเอง ไม่ว่าอีกฝ่ายจะใช้แอปเวอร์ชันไหน"], en:["[AUTO BOT] only over players really on AUTO","A player who stands still for over 90 seconds loses the [AUTO BOT] tag, whatever app version they use."]},
  {t:"fix", c:{th:"แผนที่",en:"Map"}, th:["แผนที่ใหญ่แสดงตำแหน่งปาร์ตี้หลังย้ายแมพ","เปิดแผนที่ใหญ่หลังวาร์ปแล้วไม่เกิดข้อผิดพลาด และเห็นตำแหน่งเพื่อนในปาร์ตี้ครบ"], en:["Big map shows the party after a map change","Opening the big map after a warp no longer fails, and party members show up."]},
