@@ -1,5 +1,9 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.460", date:"2026-12-05", items:[
+ {t:"fix", c:{th:"ออโต้",en:"Auto"}, th:["ป้าย [AUTO BOT] ขึ้นเฉพาะคนที่กำลังออโต้อยู่จริง","ผู้เล่นที่ยืนนิ่งเกิน 90 วินาที ป้าย [AUTO BOT] จะหายเอง ไม่ว่าอีกฝ่ายจะใช้แอปเวอร์ชันไหน"], en:["[AUTO BOT] only over players really on AUTO","A player who stands still for over 90 seconds loses the [AUTO BOT] tag, whatever app version they use."]},
+ {t:"fix", c:{th:"แผนที่",en:"Map"}, th:["แผนที่ใหญ่แสดงตำแหน่งปาร์ตี้หลังย้ายแมพ","เปิดแผนที่ใหญ่หลังวาร์ปแล้วไม่เกิดข้อผิดพลาด และเห็นตำแหน่งเพื่อนในปาร์ตี้ครบ"], en:["Big map shows the party after a map change","Opening the big map after a warp no longer fails, and party members show up."]},
+]},
  {v:"1.1.459", date:"2026-12-05", items:[
  {t:"fix", c:{th:"ออโต้",en:"Auto"}, th:["ป้าย [AUTO BOT] ไม่ค้างบนตัวผู้เล่นที่ยืนเฉยๆ","เปลี่ยนจาก AUTO ไปทำภารกิจอัตโนมัติแล้ว คนรอบข้างจะไม่เห็นป้าย [AUTO BOT] ค้างอยู่อีก"], en:["[AUTO BOT] tag no longer sticks on idle players","Switching from AUTO to quest auto now clears the [AUTO BOT] tag that other players saw."]},
 ]},
