@@ -1,5 +1,11 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.471", date:"2026-12-06", items:[
+ {t:"new", c:{th:"สกิล",en:"Skills"}, th:["ลากสกิลเล็งเป้าแบบ RoV: กดค้างปุ่มสกิลแล้วลากไปทับตัวบนจอหรือลากไปทางทิศเป้า ปล่อยมือ = ใช้สกิล มีหอกน้ำแข็งนอนราบบนพื้นชี้เป้า หยุดที่ขอบวงระยะสกิล","ลากไปปุ่มยกเลิกสีแดงแล้วปล่อย = ไม่ใช้สกิล เปิด/ปิดได้ในตั้งค่า"], en:["RoV-style drag aim: hold a skill and drag onto a character on screen or toward it, release to cast; an ice spear on the ground points at the target and stops at the skill's reach","Release on the red cancel button to cast nothing; can be turned off in Settings"]},
+ {t:"new", c:{th:"อินเตอร์เฟซ",en:"Interface"}, th:["จัดตำแหน่งปุ่มเองได้: ตั้งค่า > อินเตอร์เฟซ > จัดตำแหน่งปุ่ม ลากย้ายจอยสติ๊ก ปุ่มโจมตี สกิล เมนู แชท และปุ่มอื่นๆ แล้วกดตกลง"], en:["Move the on-screen buttons yourself: Settings > Interface > Arrange buttons; drag the joystick, attack, skills, menus, chat and more, then press OK"]},
+ {t:"fix", c:{th:"กระเป๋า",en:"Bag"}, th:["ของที่หยิบค้างในมือตอนกระเป๋าเต็ม: แตะช่องในกระเป๋าเพื่อวางหรือสลับได้เหมือน PC และปุ่มเก็บของแสดงไอคอนของที่ถืออยู่"], en:["An item held while the bag is full: tap a bag cell to drop or swap it like on PC; the stow button shows the held item"]},
+ {t:"imp", c:{th:"เสียง",en:"Sound"}, th:["เพลงใหม่หน้าก่อนเข้าเกม และเพลงใหม่ในตลาดปลอดภาษี"], en:["New music on the pre-game screens and in the Duty-Free Market"]}
+ ]},
  {v:"1.1.470", date:"2026-12-05", items:[
  {t:"imp", c:{th:"ตัวละคร",en:"Characters"}, th:["หน้าเลือกตัวละครแสดงเฉพาะช่องที่ไอดีมีจริง (เริ่มต้น 2 ช่อง) ใช้บัตรสร้างตัวละครเพิ่มช่องได้ทีละ 1 สูงสุด 4 ตัวต่อไอดี","ใช้บัตรสร้างตัวละครแล้วมีข้อความแจ้งผล"], en:["Character select shows only the slots the account owns (2 to start); each character card adds one, up to 4 per account","Using a character card now shows the result"]}
  ]},
