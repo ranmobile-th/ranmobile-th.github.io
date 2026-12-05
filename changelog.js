@@ -1,5 +1,9 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.466", date:"2026-12-05", items:[
+ {t:"fix", c:{th:"กราฟิก",en:"Graphics"}, th:["แก้แสงขาวเป็นวงใหญ่รอบโคมไฟเมื่อเปิดเรืองแสง/อัลตร้า (เห็นชัดบน PC)"], en:["Fixed large white glow balls around lamps with Glow / Ultra (most visible on PC)"]},
+ {t:"fix", c:{th:"วาร์ป",en:"Warp"}, th:["วาร์ปไปจุดที่ไม่มีพื้นเดิน ตัวละครจะไปยืนบนพื้นที่ใกล้ที่สุด ไม่ตกแมพ"], en:["Warping to a spot off the walkable ground places you on the nearest ground instead of under the map"]}
+ ]},
  {v:"1.1.465", date:"2026-12-05", items:[
  {t:"new", c:{th:"ตั้งค่า",en:"Options"}, th:["ตั้งค่า > อินเตอร์เฟซ: ปรับขนาดปุ่มโจมตีและปุ่มสกิลได้ 70-120%"], en:["Options > Interface: attack and skill button size 70-120%"]},
  {t:"fix", c:{th:"แฟชั่น",en:"Fashion"}, th:["แฟชั่นดาบใส่บนอาวุธดาบโค้ง (Blade) ได้แล้ว"], en:["Sword costumes now fit blade weapons"]}
