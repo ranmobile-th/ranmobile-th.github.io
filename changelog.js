@@ -1,5 +1,12 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.463", date:"2026-12-05", items:[
+ {t:"fix", c:{th:"กระเป๋า",en:"Bag"}, th:["กระเป๋าเต็มแล้วจะถอดของไม่ได้ (เดิมของค้างอยู่บนมือ กดอะไรไม่ได้)","ของที่ค้างบนมือตอนกระเป๋าเต็ม กด \"เก็บของที่ถือ\" จะสวมกลับเข้าช่องเดิมให้"], en:["Taking off gear with a full bag is now refused (the item used to stay stuck in hand)","A held item with a full bag goes back on with \"put held item away\""]},
+ {t:"imp", c:{th:"PC",en:"PC"}, th:["ชื่อบนหัวตัวละครบน PC เป็นตัวหนา คมชัดขึ้น"], en:["Sharper bold name tags on PC"]}
+ ]},
+ {v:"1.1.462", date:"2026-12-05", items:[
+ {t:"fix", c:{th:"ความเสถียร",en:"Stability"}, th:["มือถือแอนดรอยด์แรม 4GB ไม่หลุดออกจากเกมบ่อยแล้ว","เกมคอยดูแรมว่างของเครื่อง ถ้าใกล้เต็มจะคืนหน่วยความจำและลดขนาดพื้นผิวให้อัตโนมัติ"], en:["4 GB Android phones no longer get closed every few minutes","The game watches free memory and frees memory / halves textures before Android closes it"]}
+ ]},
  {v:"1.1.461", date:"2026-12-05", items:[
  {t:"imp", c:{th:"กิลด์",en:"Guild"}, th:["รูปอาชีพสมาชิกกิลด์ขึ้นครบทุกคน","สมาชิกที่ยังไม่เคยเห็นตัวในเกม ก็แสดงรูปอาชีพแทนตัวอักษรแล้ว"], en:["Class portraits for every guild member","Members you have not met in game now show their class portrait instead of a letter."]},
  {t:"new", c:{th:"กิลด์",en:"Guild"}, th:["ตารางเวลากิลด์มี Tyranny และ Emperium","แท็บตารางเวลาแสดงรอบถัดไปของศึกชิงหอคอยและศึกชิงคริสตัล พร้อมนับถอยหลังกิจกรรมที่จะเริ่มก่อน"], en:["Tyranny and Emperium in the guild timetable","The timetable tab shows the next Tyranny and Emperium rounds and counts down to whichever comes first."]},
