@@ -1,5 +1,8 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.470", date:"2026-12-05", items:[
+ {t:"imp", c:{th:"ตัวละคร",en:"Characters"}, th:["หน้าเลือกตัวละครแสดงเฉพาะช่องที่ไอดีมีจริง (เริ่มต้น 2 ช่อง) ใช้บัตรสร้างตัวละครเพิ่มช่องได้ทีละ 1 สูงสุด 4 ตัวต่อไอดี","ใช้บัตรสร้างตัวละครแล้วมีข้อความแจ้งผล"], en:["Character select shows only the slots the account owns (2 to start); each character card adds one, up to 4 per account","Using a character card now shows the result"]}
+ ]},
  {v:"1.1.469", date:"2026-12-05", items:[
  {t:"imp", c:{th:"สงคราม",en:"Wars"}, th:["บัพวิ่งเร็วใน Tyranny ปรับเป็น +10% ทุกเลเวล วิ่งไม่โดนดึงกลับ"], en:["The Tyranny run-speed buff is now +10% at every level, no more pull-backs while running"]},
  {t:"imp", c:{th:"แผนที่",en:"Maps"}, th:["แผนที่ที่เคยต้องทำเควสต์ก่อน (Tiger, Hangout, คุกเอกชน, ลานจอดรถใต้ดิน) เลเวลถึงก็เข้าได้เลย (หลังรีเซิฟเซิร์ฟ)"], en:["Maps that needed a quest first (Tiger, Hangout, private prison, underground car park) now only need the level (after the server restart)"]}
