@@ -1,5 +1,12 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.468", date:"2026-12-05", items:[
+ {t:"fix", c:{th:"ยา",en:"Potions"}, th:["ออโต้ยาทำงานต่อเองหลังตายหรือวาร์ป ไม่ต้องเปิดใหม่"], en:["Auto-potion keeps running after death or a warp"]},
+ {t:"fix", c:{th:"สกิล",en:"Skills"}, th:["บัพ Frenzy Attack / MP Boost ลงผู้เล่นที่เลือกไว้ ถ้าไม่ได้เลือกผู้เล่นจะลงตัวเอง และไม่วิ่งเข้าหามอน"], en:["Frenzy Attack / MP Boost go on the selected player, otherwise on yourself, without running at monsters"]},
+ {t:"imp", c:{th:"ประสิทธิภาพ",en:"Performance"}, th:["ลดอาการกระตุก: แชท หน้าต่างปาร์ตี้ เควสต์ และกระเป๋าไม่วาดใหม่ถี่เกินไป เครื่องสเปคต่ำลื่นขึ้น","ในแมพวอร์ (วอร์กิลด์ ห้องคอม Tyranny เอ็มเพอเรี่ยม) และตอนเครื่องร้อน ลดการลบรอยหยักลงครึ่งหนึ่ง แล้วกลับค่าเดิมเอง"], en:["Less stutter: chat, party, quest and bag windows redraw less often; smoother on low-end phones","In war maps (club war, computer room, Tyranny, Emperium) and while the phone is hot, anti-aliasing is halved, then restored"]},
+ {t:"imp", c:{th:"หน้าจอ",en:"Interface"}, th:["ตัวเลขดาเมจใหญ่ขึ้น","เวลา PK สีแดงขยับเข้ามา ตัวเลขไม่หลุดขอบจอ","ฉายากิลไม่ทะลุกรอบชื่อของคนที่ยืนอยู่ด้านหน้า","ผ่านประตูไม่ได้จะบอกเหตุผลเป็นภาษาไทย"], en:["Bigger damage numbers","The red PK timer moved in so its digits stay on screen","Guild titles no longer show through the name plate of a nearer player","Gates that refuse you now say why"]},
+ {t:"fix", c:{th:"แพตช์",en:"Patching"}, th:["ตรวจสอบแพตช์รอนานขึ้นและลองใหม่เองก่อนแจ้งว่าไม่สำเร็จ"], en:["The patch check waits longer and retries by itself before reporting a failure"]}
+ ]},
  {v:"1.1.467", date:"2026-12-05", items:[
  {t:"fix", c:{th:"ประกาศ",en:"Notices"}, th:["ปิด \"ป้ายประกาศกลางจอ\" แล้วแถบเลื่อนประกาศกาชาหายทันที ไม่วิ่งค้างต่อ"], en:["Turning off centre notices now also stops the scrolling gacha bar at once"]},
  {t:"fix", c:{th:"ออโต้",en:"AUTO"}, th:["ออโต้ไม่เดินๆ หยุดๆ เมื่อเซิร์ฟเวอร์ส่งตำแหน่งซ้ำ"], en:["AUTO no longer stops and starts when the server repeats a position"]},
