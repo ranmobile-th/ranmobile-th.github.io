@@ -1,5 +1,11 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.467", date:"2026-12-05", items:[
+ {t:"fix", c:{th:"ประกาศ",en:"Notices"}, th:["ปิด \"ป้ายประกาศกลางจอ\" แล้วแถบเลื่อนประกาศกาชาหายทันที ไม่วิ่งค้างต่อ"], en:["Turning off centre notices now also stops the scrolling gacha bar at once"]},
+ {t:"fix", c:{th:"ออโต้",en:"AUTO"}, th:["ออโต้ไม่เดินๆ หยุดๆ เมื่อเซิร์ฟเวอร์ส่งตำแหน่งซ้ำ"], en:["AUTO no longer stops and starts when the server repeats a position"]},
+ {t:"imp", c:{th:"ประสิทธิภาพ",en:"Performance"}, th:["เครื่องเริ่มหนักหรือร้อน ซ่อนเอฟเฟคชุดของผู้เล่นที่อยู่ไกลอัตโนมัติ"], en:["Far players' gear effects are hidden automatically when the phone is under load or hot"]},
+ {t:"fix", c:{th:"กาชา",en:"Gacha"}, th:["หน้าต่างกาชา NPC ไม่ผิดพลาดเมื่อเปลี่ยนแมพ"], en:["The NPC gacha window no longer breaks on a map change"]}
+ ]},
  {v:"1.1.466", date:"2026-12-05", items:[
  {t:"fix", c:{th:"กราฟิก",en:"Graphics"}, th:["แก้แสงขาวเป็นวงใหญ่รอบโคมไฟเมื่อเปิดเรืองแสง/อัลตร้า (เห็นชัดบน PC)"], en:["Fixed large white glow balls around lamps with Glow / Ultra (most visible on PC)"]},
  {t:"fix", c:{th:"วาร์ป",en:"Warp"}, th:["วาร์ปไปจุดที่ไม่มีพื้นเดิน ตัวละครจะไปยืนบนพื้นที่ใกล้ที่สุด ไม่ตกแมพ"], en:["Warping to a spot off the walkable ground places you on the nearest ground instead of under the map"]}
