@@ -1,5 +1,9 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.464", date:"2026-12-05", items:[
+ {t:"imp", c:{th:"ออโต้",en:"AUTO"}, th:["ออโต้บัพใหม่ตอนบัพใกล้หมด ไม่บัพซ้ำถี่จนสกิลโจมตีไม่ออก"], en:["AUTO re-casts a buff only when it is nearly over, so attack skills go out"]},
+ {t:"imp", c:{th:"ภารกิจ",en:"Quests"}, th:["แถบภารกิจบนจอแสดงเฉพาะเควสที่กด \"โชว์บนจอ\" (สูงสุด 5) และจำไว้แยกตามตัวละคร"], en:["The on-screen quest list shows only quests chosen with \"show on screen\" (up to 5), kept per character"]}
+ ]},
  {v:"1.1.463", date:"2026-12-05", items:[
  {t:"fix", c:{th:"กระเป๋า",en:"Bag"}, th:["กระเป๋าเต็มแล้วจะถอดของไม่ได้ (เดิมของค้างอยู่บนมือ กดอะไรไม่ได้)","ของที่ค้างบนมือตอนกระเป๋าเต็ม กด \"เก็บของที่ถือ\" จะสวมกลับเข้าช่องเดิมให้"], en:["Taking off gear with a full bag is now refused (the item used to stay stuck in hand)","A held item with a full bag goes back on with \"put held item away\""]},
  {t:"imp", c:{th:"PC",en:"PC"}, th:["ชื่อบนหัวตัวละครบน PC เป็นตัวหนา คมชัดขึ้น"], en:["Sharper bold name tags on PC"]}
