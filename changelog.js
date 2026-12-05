@@ -1,5 +1,9 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.469", date:"2026-12-05", items:[
+ {t:"imp", c:{th:"สงคราม",en:"Wars"}, th:["บัพวิ่งเร็วใน Tyranny ปรับเป็น +10% ทุกเลเวล วิ่งไม่โดนดึงกลับ"], en:["The Tyranny run-speed buff is now +10% at every level, no more pull-backs while running"]},
+ {t:"imp", c:{th:"แผนที่",en:"Maps"}, th:["แผนที่ที่เคยต้องทำเควสต์ก่อน (Tiger, Hangout, คุกเอกชน, ลานจอดรถใต้ดิน) เลเวลถึงก็เข้าได้เลย (หลังรีเซิฟเซิร์ฟ)"], en:["Maps that needed a quest first (Tiger, Hangout, private prison, underground car park) now only need the level (after the server restart)"]}
+ ]},
  {v:"1.1.468", date:"2026-12-05", items:[
  {t:"fix", c:{th:"ยา",en:"Potions"}, th:["ออโต้ยาทำงานต่อเองหลังตายหรือวาร์ป ไม่ต้องเปิดใหม่"], en:["Auto-potion keeps running after death or a warp"]},
  {t:"fix", c:{th:"สกิล",en:"Skills"}, th:["บัพ Frenzy Attack / MP Boost ลงผู้เล่นที่เลือกไว้ ถ้าไม่ได้เลือกผู้เล่นจะลงตัวเอง และไม่วิ่งเข้าหามอน"], en:["Frenzy Attack / MP Boost go on the selected player, otherwise on yourself, without running at monsters"]},
