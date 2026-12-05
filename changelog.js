@@ -1,5 +1,10 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.472", date:"2026-12-06", items:[
+ {t:"imp", c:{th:"สกิล",en:"Skills"}, th:["ลูกศรเล็งสกิลลื่นขึ้นแบบ RoV: ลูกศรยาวถึงขอบวงระยะพอดี หมุนตามนิ้วนุ่มๆ ไม่กระตุก เปลี่ยนเป้าแล้วเครื่องหมายเลื่อนตาม","ยังไม่มีเป้า ลูกศรก็ชี้ตามทิศที่ลาก"], en:["Smoother RoV-style aim arrow: it always ends on the reach ring, turns smoothly with the finger and glides to a new target","With no target the arrow follows the drag direction"]},
+ {t:"imp", c:{th:"ดวล",en:"Duel"}, th:["กดออโต้ตอนดวล จะล็อกคู่ดวลอัตโนมัติ ไม่ไปตีมอนสเตอร์"], en:["AUTO in a duel locks the duel opponent instead of monsters"]},
+ {t:"fix", c:{th:"การต่อสู้",en:"Combat"}, th:["แก้ผู้เล่นอื่นที่ฟื้นแล้วแต่เรายังเห็นนอนตายค้าง (ตีกลับไม่ได้)"], en:["Fixed revived players still showing as lying dead (could not be hit back)"]}
+ ]},
  {v:"1.1.471", date:"2026-12-06", items:[
  {t:"new", c:{th:"สกิล",en:"Skills"}, th:["ลากสกิลเล็งเป้าแบบ RoV: กดค้างปุ่มสกิลแล้วลากไปทับตัวบนจอหรือลากไปทางทิศเป้า ปล่อยมือ = ใช้สกิล มีหอกน้ำแข็งนอนราบบนพื้นชี้เป้า หยุดที่ขอบวงระยะสกิล","ลากไปปุ่มยกเลิกสีแดงแล้วปล่อย = ไม่ใช้สกิล เปิด/ปิดได้ในตั้งค่า"], en:["RoV-style drag aim: hold a skill and drag onto a character on screen or toward it, release to cast; an ice spear on the ground points at the target and stops at the skill's reach","Release on the red cancel button to cast nothing; can be turned off in Settings"]},
  {t:"new", c:{th:"อินเตอร์เฟซ",en:"Interface"}, th:["จัดตำแหน่งปุ่มเองได้: ตั้งค่า > อินเตอร์เฟซ > จัดตำแหน่งปุ่ม ลากย้ายจอยสติ๊ก ปุ่มโจมตี สกิล เมนู แชท และปุ่มอื่นๆ แล้วกดตกลง"], en:["Move the on-screen buttons yourself: Settings > Interface > Arrange buttons; drag the joystick, attack, skills, menus, chat and more, then press OK"]},
