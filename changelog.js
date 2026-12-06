@@ -1,5 +1,15 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.474", date:"2026-12-06", items:[
+ {t:"new", c:{th:"กาชา",en:"Gacha"}, th:["การันตีกาชา: หมุนครบ 100 ครั้งได้รางวัลใหญ่ (ไอเทมเรทต่ำสุดของตู้) แน่นอน นับแยกตัวละครและแยกตู้ มีตัวเลขบอกในหน้าตู้ เช่น 0/100"], en:["Gacha guarantee: the 100th pull always gives the rarest prize of that gacha, counted per character and gacha, with a counter in the window"]},
+ {t:"imp", c:{th:"สกิล",en:"Skills"}, th:["ลากสกิลแบบ RoV ไม่หลุดออกจากช่องอีก เล็งได้อิสระตามทิศที่ลาก ปล่อยตรงที่ไม่มีเป้าจะไม่ร่ายเปล่า"], en:["RoV-style skill drag no longer pulls the skill out of its slot; aiming follows the finger freely"]},
+ {t:"imp", c:{th:"ประกาศ",en:"Notices"}, th:["ประกาศจาก GM ขึ้นกลางจอเสมอ แม้ปิดป้ายประกาศไว้"], en:["GM announcements always show, even with the notice card turned off"]},
+ {t:"fix", c:{th:"GM",en:"GM"}, th:["GM ล่องหนแล้วผู้เล่นอื่นไม่เห็นตัวอีก","ช่องพิมพ์ประกาศของ GM แสดงข้อความที่พิมพ์แล้ว"], en:["A hidden GM is now hidden from other players","The GM announcement box shows what was typed"]}
+ ]},
+ {v:"1.1.473", date:"2026-12-06", items:[
+ {t:"imp", c:{th:"ตีบวก",en:"Enhance"}, th:["ตีบวกทันทีข้ามการถามได้ทุกขั้น"], en:["Enhance-at-once skips the question at every grade"]},
+ {t:"imp", c:{th:"พิมพ์",en:"Typing"}, th:["แถบพิมพ์มีปุ่มวางข้อความ"], en:["The typing strip has a paste button"]}
+ ]},
  {v:"1.1.472", date:"2026-12-06", items:[
  {t:"imp", c:{th:"สกิล",en:"Skills"}, th:["ลูกศรเล็งสกิลลื่นขึ้นแบบ RoV: ลูกศรยาวถึงขอบวงระยะพอดี หมุนตามนิ้วนุ่มๆ ไม่กระตุก เปลี่ยนเป้าแล้วเครื่องหมายเลื่อนตาม","ยังไม่มีเป้า ลูกศรก็ชี้ตามทิศที่ลาก"], en:["Smoother RoV-style aim arrow: it always ends on the reach ring, turns smoothly with the finger and glides to a new target","With no target the arrow follows the drag direction"]},
  {t:"imp", c:{th:"ดวล",en:"Duel"}, th:["กดออโต้ตอนดวล จะล็อกคู่ดวลอัตโนมัติ ไม่ไปตีมอนสเตอร์"], en:["AUTO in a duel locks the duel opponent instead of monsters"]},
