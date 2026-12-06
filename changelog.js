@@ -1,6 +1,13 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
- {v:"1.1.475", date:"2026-12-06", items:[
+ {v:"1.1.483", date:"2026-12-07", items:[
+ {t:"new", c:{th:"ตั้งค่า",en:"Settings"}, th:["เพิ่มตัวเลือกล็อกเฟรม 80 FPS (เลือกได้ 30 / 45 / 60 / 80 / แม็กซ์) ล็อก 60 หรือ 80 แล้วจอจะสลับโหมด Hz ให้ตรงกัน ภาพนิ่งไม่สั่น"], en:["New 80 FPS frame lock (30 / 45 / 60 / 80 / Max); the 60 and 80 locks also switch the screen to the matching refresh rate"]},
+ {t:"new", c:{th:"Tyranny",en:"Tyranny"}, th:["หลอดดาเมจสามโรงเรียนเหนือเสาโชว์ทันทีที่เลือกเสา ไม่ต้องรอโดนตีครั้งแรก"], en:["The three school bars over a tower show as soon as it is selected, before the first hit"]},
+ {t:"imp", c:{th:"หน้าจอ",en:"HUD"}, th:["ปุ่มโจมตีธรรมดาเล็กลง 20%"], en:["The basic attack button is 20% smaller"]},
+ {t:"imp", c:{th:"สกิล",en:"Skills"}, th:["ปรับค่าสกิลที่เพี้ยนระหว่างขั้นให้ไล่ตามขั้นถูกต้อง (ดาเมจ ระยะ มุม จำนวนเป้า คูลดาวน์)"], en:["Skill levels with out-of-order values were corrected (damage, range, angle, targets, cooldown)"]},
+ {t:"fix", c:{th:"ความลื่น",en:"Performance"}, th:["ภาพสั่นตอนเดินเจอผู้เล่นเยอะ: ถ้าเครื่องทำ 80 FPS ไม่ไหวจะลดเป็น 60 นิ่งๆ ให้เอง","มือถือ Android แรม 4GB ลงไปใช้โหมดประหยัดแรมอัตโนมัติ ลดการเด้งออก","แก้แอปเด้งตอนโหลดท่าทางตัวละครบางเครื่อง"], en:["Less judder in crowds: a phone that cannot hold 80 FPS settles at a steady 60","Android phones with 4 GB RAM or less use a memory saver automatically","Fixed a crash while preparing character animations on some phones"]},
+ {t:"fix", c:{th:"แชท",en:"Chat"}, th:["แก้ตัวหนังสือในช่องแชททับกัน"], en:["Fixed overlapping letters in the chat box"]}
+ ]}, {v:"1.1.475", date:"2026-12-06", items:[
  {t:"imp", c:{th:"พาหนะ",en:"Vehicles"}, th:["ขึ้น/ลงพาหนะแล้วบัพฝั่งเราหายเหมือนเวอร์ชัน PC","ขี่พาหนะเข้าวาป ถึงแผนที่ใหม่จะขึ้นพาหนะให้อัตโนมัติ"], en:["Mounting or dismounting clears your own buffs, like the PC version","Riding through a warp remounts you automatically on the next map"]},
  {t:"imp", c:{th:"ประหยัดพลังงาน",en:"Power save"}, th:["หน้าจอประหยัดพลังงานค่อยๆ มืดลงหลัง 5 วินาที แตะทีเดียวสว่างกลับ แล้วเลื่อนแถบเพื่อกลับเข้าเกม"], en:["The power-save screen fades to dark after 5 s; one tap lights it again, then slide to return"]},
  {t:"fix", c:{th:"ความลื่น",en:"Performance"}, th:["ลดอาการกระตุกตอนผู้เล่นใส่ชุดเดินเข้ามาหรือเปลี่ยนชุด","มือถือแรม 4GB คืนหน่วยความจำเร็วขึ้น ลดการเด้งออก"], en:["Less stutter when geared players appear or change gear","4 GB phones free memory sooner to avoid being closed"]}
