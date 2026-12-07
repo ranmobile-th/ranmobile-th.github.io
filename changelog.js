@@ -1,5 +1,9 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.488", date:"2026-12-07", items:[
+ {t:"imp", c:{th:"ลดความร้อน",en:"Cooler phone"}, th:["เครื่องร้อนช้าลง แบตอยู่นานขึ้น โดยภาพคมชัดเท่าเดิม: เปิดหน้าต่างเต็มจอ (ร้านค้า กระเป๋า กาชา เติมเงิน) หรือไม่ได้แตะจอสักพัก เกมจะวาดภาพถี่น้อยลง แตะจอแล้วกลับมาลื่นเต็มที่ทันที"], en:["Phones run cooler and the battery lasts longer with the same sharp picture: full-screen windows and a while without touching the screen draw fewer frames; the next touch brings the full frame rate back"]},
+ {t:"fix", c:{th:"กระเป๋า",en:"Bag"}, th:["แก้ error ที่อาจเกิดตอนกระเป๋ารีเฟรช"], en:["Fixed a rare error when the bag refreshed"]}
+ ]},
  {v:"1.1.487", date:"2026-12-07", items:[
  {t:"imp", c:{th:"ประสิทธิภาพ",en:"Performance"}, th:["ลื่นขึ้นตอนกิจกรรมและที่คนเยอะ โดยภาพคมชัดเท่าเดิม: ไม่สร้างเอฟเฟคสกิลและเลขดาเมจที่อยู่นอกจอ ท่าสกิลของคนที่อยู่ไกลมากใช้แรงเครื่องน้อยลง เลขดาเมจใช้ซ้ำไม่สร้างใหม่ทุกครั้ง","เปิดร้านไอเทมค้างไว้ไม่กระตุกเวลาคนอื่นซื้อของ"], en:["Smoother events and crowds with the same sharp picture: off-screen skill effects and damage numbers are skipped, far players' skill poses cost less, damage numbers are reused","An open item shop no longer stutters when other players buy"]}
  ]},
