@@ -1,5 +1,8 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.487", date:"2026-12-07", items:[
+ {t:"imp", c:{th:"ประสิทธิภาพ",en:"Performance"}, th:["ลื่นขึ้นตอนกิจกรรมและที่คนเยอะ โดยภาพคมชัดเท่าเดิม: ไม่สร้างเอฟเฟคสกิลและเลขดาเมจที่อยู่นอกจอ ท่าสกิลของคนที่อยู่ไกลมากใช้แรงเครื่องน้อยลง เลขดาเมจใช้ซ้ำไม่สร้างใหม่ทุกครั้ง","เปิดร้านไอเทมค้างไว้ไม่กระตุกเวลาคนอื่นซื้อของ"], en:["Smoother events and crowds with the same sharp picture: off-screen skill effects and damage numbers are skipped, far players' skill poses cost less, damage numbers are reused","An open item shop no longer stutters when other players buy"]}
+ ]},
  {v:"1.1.486", date:"2026-12-07", items:[
  {t:"fix", c:{th:"ออร่า",en:"Aura"}, th:["แก้ออร่าโลกันตร์ (ต่างหู) ที่ขึ้นเป็นแผ่นสีขาวเพี้ยน ตอนนี้วงแหวนหมุนรอบตัวละครเหมือน PC ทุกสี ทั้งในเกมและหน้าตัวอย่างกาชา"], en:["Fixed the Lokan aura earring drawing as a distorted white sheet; the ring now spins around the character like on PC, in all colours, in game and in the gacha preview"]},
  {t:"imp", c:{th:"เติมเงิน",en:"Top-up"}, th:["พ้อยเข้าแล้วมีป็อปอัปกลางจอบอกยอดที่ได้ ยอดคงเหลือ และบัตรโปรสะสมที่ได้รับ","เติมสำเร็จแล้วกล่อง QR กลับไปหน้าแรก","วันที่ในประวัติเติมเงินแสดงเป็น พ.ศ. ถูกต้อง"], en:["A popup shows the points received, your balance and any promo cards when a top-up lands","The QR box returns to its first page after a successful top-up","Top-up history dates now show correctly"]},
