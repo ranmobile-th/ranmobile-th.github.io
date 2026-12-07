@@ -1,5 +1,10 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.484", date:"2026-12-07", items:[
+ {t:"new", c:{th:"กาชา",en:"Gacha"}, th:["หมวดใหม่ \"ออร่า\" ในหน้ากาชา รวมตู้ต่างหูออร่า วิญญาณ / วงเวทนิรันดร์ / โลกันตร์ แยกตู้ละ 1 ชุด การันตีหมุนครบ 100 ได้กล่องต่างหูแน่นอน"], en:["New \"Aura\" gacha group: Spirit, Eternal Magic Circle and Lokan aura earring gachas, each guaranteeing its earring box on the 100th pull"]},
+ {t:"imp", c:{th:"ออโต้",en:"Auto"}, th:["ออโต้และออโต้เควส เดินเข้าระยะสกิลครั้งเดียวแล้วยืนตี ไม่เดินชิดมอนทุกครั้ง"], en:["Auto and quest auto walk into skill range once and attack from there instead of closing in every time"]},
+ {t:"fix", c:{th:"ความลื่น",en:"Performance"}, th:["ลดอาการกระตุกตอนเจอผู้เล่นใหม่: โหลดลายชุดล่วงหน้า เตรียมตัวละครในเฟรมที่ว่าง และแยกป้ายชื่อเป็นกลุ่มย่อย","iPhone แรม 3GB ประหยัดแรมเพิ่ม และ Android ทุกเครื่องคืนหน่วยความจำเร็วขึ้น ลดการเด้งออก","ร้านไอเทมไม่กระพริบวาดใหม่ตอนสินค้าไม่เปลี่ยน"], en:["Less stutter when new players appear: outfit textures load ahead, characters are prepared in quiet frames and name tags are split into small groups","3 GB iPhones save more memory and every Android phone frees memory sooner, so the game is closed less often","The item shop no longer redraws when nothing changed"]}
+ ]},
  {v:"1.1.483", date:"2026-12-07", items:[
  {t:"new", c:{th:"ตั้งค่า",en:"Settings"}, th:["เพิ่มตัวเลือกล็อกเฟรม 80 FPS (เลือกได้ 30 / 45 / 60 / 80 / แม็กซ์) ล็อก 60 หรือ 80 แล้วจอจะสลับโหมด Hz ให้ตรงกัน ภาพนิ่งไม่สั่น"], en:["New 80 FPS frame lock (30 / 45 / 60 / 80 / Max); the 60 and 80 locks also switch the screen to the matching refresh rate"]},
  {t:"new", c:{th:"Tyranny",en:"Tyranny"}, th:["หลอดดาเมจสามโรงเรียนเหนือเสาโชว์ทันทีที่เลือกเสา ไม่ต้องรอโดนตีครั้งแรก"], en:["The three school bars over a tower show as soon as it is selected, before the first hit"]},
