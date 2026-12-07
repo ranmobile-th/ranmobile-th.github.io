@@ -1,5 +1,10 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.486", date:"2026-12-07", items:[
+ {t:"fix", c:{th:"ออร่า",en:"Aura"}, th:["แก้ออร่าโลกันตร์ (ต่างหู) ที่ขึ้นเป็นแผ่นสีขาวเพี้ยน ตอนนี้วงแหวนหมุนรอบตัวละครเหมือน PC ทุกสี ทั้งในเกมและหน้าตัวอย่างกาชา"], en:["Fixed the Lokan aura earring drawing as a distorted white sheet; the ring now spins around the character like on PC, in all colours, in game and in the gacha preview"]},
+ {t:"imp", c:{th:"เติมเงิน",en:"Top-up"}, th:["พ้อยเข้าแล้วมีป็อปอัปกลางจอบอกยอดที่ได้ ยอดคงเหลือ และบัตรโปรสะสมที่ได้รับ","เติมสำเร็จแล้วกล่อง QR กลับไปหน้าแรก","วันที่ในประวัติเติมเงินแสดงเป็น พ.ศ. ถูกต้อง"], en:["A popup shows the points received, your balance and any promo cards when a top-up lands","The QR box returns to its first page after a successful top-up","Top-up history dates now show correctly"]},
+ {t:"imp", c:{th:"ประสิทธิภาพ",en:"Performance"}, th:["ป้าย MMR และตราชมรมบนหัวตัวละครเบาลง ลดอาการกระตุกในที่คนเยอะ"], en:["Lighter MMR badges and club marks over characters, less stutter in crowds"]}
+ ]},
  {v:"1.1.485", date:"2026-12-07", items:[
  {t:"new", c:{th:"เติมเงิน",en:"Top-up"}, th:["เติมพ้อยในเกมด้วย QR พร้อมเพย์ตามแพ็กที่เลือก โอนแล้วกด \"แนบสลิป\" เลือกรูปจากอัลบั้ม ระบบตรวจสลิปและเติมพ้อยให้อัตโนมัติ (1 บาท = 1 พ้อย + โบนัส 10%)","หน้าประวัติเติมเงินแสดงรายการเติมจริงจากเซิร์ฟเวอร์"], en:["Top up points in game with a PromptPay QR for the chosen pack; after paying, tap \"Attach slip\" and pick it from the album, and the slip is checked and points are added automatically (1 baht = 1 point + 10% bonus)","Top-up history shows your real top-ups from the server"]},
  {t:"new", c:{th:"โปรสะสม",en:"Top-up promo"}, th:["โปรเติมสะสม: ทุกรอบ 6,000 บาท ถึง 1,000 / 3,000 / 4,000 / 6,000 ได้บัตรโปรโมชั่นสะสม 1K / 3K / 4K / 6K เข้าคลังไอเทมอัตโนมัติ ครบรอบแล้ววนรอบใหม่ ยอดเกินยกไปรอบถัดไป"], en:["Cumulative top-up promo: every 6,000 baht round gives the 1K / 3K / 4K / 6K promo cards at 1,000 / 3,000 / 4,000 / 6,000 baht, straight to the item storage; rounds repeat and extra baht carries over"]}
