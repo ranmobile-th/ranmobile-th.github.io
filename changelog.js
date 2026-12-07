@@ -1,5 +1,9 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.485", date:"2026-12-07", items:[
+ {t:"new", c:{th:"เติมเงิน",en:"Top-up"}, th:["เติมพ้อยในเกมด้วย QR พร้อมเพย์ตามแพ็กที่เลือก โอนแล้วกด \"แนบสลิป\" เลือกรูปจากอัลบั้ม ระบบตรวจสลิปและเติมพ้อยให้อัตโนมัติ (1 บาท = 1 พ้อย + โบนัส 10%)","หน้าประวัติเติมเงินแสดงรายการเติมจริงจากเซิร์ฟเวอร์"], en:["Top up points in game with a PromptPay QR for the chosen pack; after paying, tap \"Attach slip\" and pick it from the album, and the slip is checked and points are added automatically (1 baht = 1 point + 10% bonus)","Top-up history shows your real top-ups from the server"]},
+ {t:"new", c:{th:"โปรสะสม",en:"Top-up promo"}, th:["โปรเติมสะสม: ทุกรอบ 6,000 บาท ถึง 1,000 / 3,000 / 4,000 / 6,000 ได้บัตรโปรโมชั่นสะสม 1K / 3K / 4K / 6K เข้าคลังไอเทมอัตโนมัติ ครบรอบแล้ววนรอบใหม่ ยอดเกินยกไปรอบถัดไป"], en:["Cumulative top-up promo: every 6,000 baht round gives the 1K / 3K / 4K / 6K promo cards at 1,000 / 3,000 / 4,000 / 6,000 baht, straight to the item storage; rounds repeat and extra baht carries over"]}
+ ]},
  {v:"1.1.484", date:"2026-12-07", items:[
  {t:"new", c:{th:"กาชา",en:"Gacha"}, th:["หมวดใหม่ \"ออร่า\" ในหน้ากาชา รวมตู้ต่างหูออร่า วิญญาณ / วงเวทนิรันดร์ / โลกันตร์ แยกตู้ละ 1 ชุด การันตีหมุนครบ 100 ได้กล่องต่างหูแน่นอน"], en:["New \"Aura\" gacha group: Spirit, Eternal Magic Circle and Lokan aura earring gachas, each guaranteeing its earring box on the 100th pull"]},
  {t:"imp", c:{th:"ออโต้",en:"Auto"}, th:["ออโต้และออโต้เควส เดินเข้าระยะสกิลครั้งเดียวแล้วยืนตี ไม่เดินชิดมอนทุกครั้ง"], en:["Auto and quest auto walk into skill range once and attack from there instead of closing in every time"]},
