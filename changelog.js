@@ -1,5 +1,8 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+{v:"1.1.497", date:"2026-12-08", items:[
+ {t:"fix", c:{th:"เอฟเฟค",en:"Effects"}, th:["สายฟ้าของชุดอาวุธอัคคีพิพากษาทุกอาชีพ (หมัด ดาบ ธนู ไม้เท้า) ติดไปกับอาวุธตลอด ไม่ทิ้งเป็นเส้นยาวบนพื้นตอนวิ่งหรือออโต้"], en:["The lightning of every thunder weapon costume (fist, sword, bow, staff) stays on the weapon and is no longer left as long lines on the ground while running or on auto"]}
+ ]},
  {v:"1.1.496", date:"2026-12-08", items:[
  {t:"new", c:{th:"ออโต้",en:"Auto"}, th:["ตั้งค่าออโต้เพิ่ม \"เมื่อตายให้ใช้สร้อยคืนชีพแล้วออโต้ต่อ\": ตายแล้วใช้สร้อยทันทีที่เซิร์ฟเวอร์อนุญาต แล้วล่าต่อที่จุดเดิม (แมพกิจกรรมใช้การฟื้นแบบเดิม)"], en:["New auto setting \"revive with the necklace and keep hunting\": after death the necklace is used as soon as the server allows and auto hunts on at the same spot (event maps keep their own revive)"]},
  {t:"fix", c:{th:"อัปเดต",en:"Updates"}, th:["iPhone: แถบแจ้งเวอร์ชันใหม่จะขึ้นเมื่อ TestFlight มีตัวให้ติดตั้งจริงแล้วเท่านั้น"], en:["iPhone: the new-version notice only appears once TestFlight really offers that version"]},
