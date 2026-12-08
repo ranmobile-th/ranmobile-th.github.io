@@ -32,7 +32,37 @@ window.CHANGELOG = [
  {t:"imp", c:{th:"สกิล",en:"Skills"}, th:["ปรับค่าสกิลที่เพี้ยนระหว่างขั้นให้ไล่ตามขั้นถูกต้อง (ดาเมจ ระยะ มุม จำนวนเป้า คูลดาวน์)"], en:["Skill levels with out-of-order values were corrected (damage, range, angle, targets, cooldown)"]},
  {t:"fix", c:{th:"ความลื่น",en:"Performance"}, th:["ภาพสั่นตอนเดินเจอผู้เล่นเยอะ: ถ้าเครื่องทำ 80 FPS ไม่ไหวจะลดเป็น 60 นิ่งๆ ให้เอง","มือถือ Android แรม 4GB ลงไปใช้โหมดประหยัดแรมอัตโนมัติ ลดการเด้งออก","แก้แอปเด้งตอนโหลดท่าทางตัวละครบางเครื่อง"], en:["Less judder in crowds: a phone that cannot hold 80 FPS settles at a steady 60","Android phones with 4 GB RAM or less use a memory saver automatically","Fixed a crash while preparing character animations on some phones"]},
  {t:"fix", c:{th:"แชท",en:"Chat"}, th:["แก้ตัวหนังสือในช่องแชททับกัน"], en:["Fixed overlapping letters in the chat box"]}
- ]}, {v:"1.1.475", date:"2026-12-06", items:[
+ ]},
+ {v:"1.1.482", date:"2026-12-07", items:[
+ {t:"new", c:{th:"เสียง",en:"Voice"}, th:["ตัดเสียงสะท้อน (เสียงตัวเองย้อนกลับ) ด้วยตัวกรองของเครื่องทั้ง Android และ iPhone คุยเสียงชัดขึ้น"], en:["Echo cancelling built into the phone (Android and iPhone): your own voice no longer comes back to you"]},
+ {t:"imp", c:{th:"ความลื่น",en:"Performance"}, th:["หน้าจอ HUD วาดใหม่เฉพาะส่วนที่เปลี่ยน (ช่องกระเป๋า หน้าตัวละคร สกิล เควส ร้านค้า)","เอฟเฟคที่อยู่นอกจอไม่ถูกคำนวณ และแต่งตัวผู้เล่นใหม่ทีละขั้นไม่ให้กระตุก"], en:["The HUD only redraws the parts that change (bag cells, character page, skills, quests, shop)","Effects off screen are skipped, and new players are dressed in steps to avoid hitches"]},
+ {t:"fix", c:{th:"iPhone",en:"iPhone"}, th:["iPhone แรม 3–4GB คืนหน่วยความจำทีละน้อยและใช้แคชเล็กลง ลดอาการเด้งออกระหว่างเล่น"], en:["iPhones with 3–4 GB RAM free memory a little at a time and use smaller caches, so the game closes far less often"]}
+ ]},
+ {v:"1.1.481", date:"2026-12-06", items:[
+ {t:"imp", c:{th:"เสียง",en:"Voice"}, th:["ห้องเสียงกิล ห้องเสียงปาร์ตี้ และโทร 1-1 คุยกันได้แม้อยู่คนละแมพ/คนละแชนแนล"], en:["Guild voice, party voice and 1-1 calls now work across different maps and channels"]},
+ {t:"fix", c:{th:"ความลื่น",en:"Performance"}, th:["iPhone คุมจังหวะเฟรมนิ่งขึ้น ไม่ติดเพดาน 90","Android แรม 4GB ลงไปคืนหน่วยความจำตอนเปลี่ยนแมพ ลดการเด้งออก"], en:["Steadier frame pacing on iPhone without a 90 FPS cap","Android phones with 4 GB RAM or less free memory on map change, so the game closes less often"]}
+ ]},
+ {v:"1.1.480", date:"2026-12-06", items:[
+ {t:"fix", c:{th:"กระเป๋า",en:"Bag"}, th:["เปิดกระเป๋าค้างไว้ตอนเก็บของไม่กระตุก วาดใหม่เฉพาะช่องที่เปลี่ยน"], en:["No more hitch when looting with the bag open: only changed cells are redrawn"]}
+ ]},
+ {v:"1.1.479", date:"2026-12-06", items:[
+ {t:"new", c:{th:"กิจกรรม",en:"Events"}, th:["เข้ากิจกรรมสงครามที่เริ่มไปแล้วได้ และถ้าหลุดออกมีปุ่มถามให้กลับเข้าไปใหม่"], en:["You can join a war event that has already started, and you are asked to rejoin if you drop out"]},
+ {t:"fix", c:{th:"ความลื่น",en:"Performance"}, th:["เปิดร้านค้าหรือกระเป๋าค้างไว้ไม่ทำให้เกมค้าง","ผู้เล่นที่อยู่ไกลในฝูงชนเดินไหลลื่น ไม่กระโดดเป็นช่วงๆ","ป้ายชื่อตอนสงครามขยับตามตัวทุกเฟรม (เครื่องกลาง-แรง)"], en:["Keeping the shop or bag open no longer freezes the game","Far players in crowds glide smoothly instead of jumping","War name tags follow players every frame (mid and strong phones)"]}
+ ]},
+ {v:"1.1.478", date:"2026-12-06", items:[
+ {t:"fix", c:{th:"ความลื่น",en:"Performance"}, th:["ลดกระตุกตอนเจอผู้เล่นใหม่: เตรียมชุด อาวุธ ผม หน้า และท่าโจมตีล่วงหน้า แล้วใส่ตัวละครเข้าโลกทีละคนต่อเฟรม","ร้านค้าไอเท็มไม่วาดใหม่บ่อยเกินไป"], en:["Fewer hitches when new players appear: clothes, weapons, hair, face and first attacks are prepared ahead, and players are added one per frame","The item shop no longer redraws too often"]}
+ ]},
+ {v:"1.1.477", date:"2026-12-06", items:[
+ {t:"imp", c:{th:"กิล",en:"Guild"}, th:["ปุ่มห้องเสียงกิลขนาดพอดี มีชื่อคนบนที่นั่ง และหน้าต่างห้องไม่ถูกบัง"], en:["Guild voice room: right-sized button, names on seats, and the room window is no longer covered"]},
+ {t:"fix", c:{th:"ตัวละคร",en:"Characters"}, th:["สร้างตัวละครไม่สำเร็จแล้วลองใหม่ได้ทันที"], en:["Character creation can be retried right away if it fails"]},
+ {t:"imp", c:{th:"GM",en:"GM"}, th:["เครื่องมือ GM ดูรายละเอียดผู้เล่น ประวัติการลงโทษ ชื่อไอเท็ม และตู้เก็บของ"], en:["GM tools show player details, punishment history, item names and the locker"]}
+ ]},
+ {v:"1.1.476", date:"2026-12-06", items:[
+ {t:"new", c:{th:"กิล",en:"Guild"}, th:["ห้องเสียงกิล: มีหัวห้อง ปิดไมค์สมาชิกได้"], en:["Guild voice room with hosts who can mute members"]},
+ {t:"imp", c:{th:"กิล",en:"Guild"}, th:["อัปโหลดตรากิลบน iPhone ได้ พร้อมคำแนะนำขนาดภาพ"], en:["Guild marks can be uploaded on iPhone, with size tips"]},
+ {t:"fix", c:{th:"การเชื่อมต่อ",en:"Connection"}, th:["การเชื่อมต่อใหม่ (reconnect) เสถียรขึ้น และแก้กรอบหน้าต่างซ้อนสองชั้น"], en:["Steadier reconnecting, and fixed double window borders"]}
+ ]},
+ {v:"1.1.475", date:"2026-12-06", items:[
  {t:"imp", c:{th:"พาหนะ",en:"Vehicles"}, th:["ขึ้น/ลงพาหนะแล้วบัพฝั่งเราหายเหมือนเวอร์ชัน PC","ขี่พาหนะเข้าวาป ถึงแผนที่ใหม่จะขึ้นพาหนะให้อัตโนมัติ"], en:["Mounting or dismounting clears your own buffs, like the PC version","Riding through a warp remounts you automatically on the next map"]},
  {t:"imp", c:{th:"ประหยัดพลังงาน",en:"Power save"}, th:["หน้าจอประหยัดพลังงานค่อยๆ มืดลงหลัง 5 วินาที แตะทีเดียวสว่างกลับ แล้วเลื่อนแถบเพื่อกลับเข้าเกม"], en:["The power-save screen fades to dark after 5 s; one tap lights it again, then slide to return"]},
  {t:"fix", c:{th:"ความลื่น",en:"Performance"}, th:["ลดอาการกระตุกตอนผู้เล่นใส่ชุดเดินเข้ามาหรือเปลี่ยนชุด","มือถือแรม 4GB คืนหน่วยความจำเร็วขึ้น ลดการเด้งออก"], en:["Less stutter when geared players appear or change gear","4 GB phones free memory sooner to avoid being closed"]}
