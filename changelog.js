@@ -1,5 +1,11 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+{v:"1.1.504", date:"2026-12-08", items:[
+ {t:"imp", c:{th:"ป้ายชื่อ",en:"Name plates"}, th:["คนเยอะแค่ไหนก็เห็นป้ายชื่อทุกคนในระยะ 45 เมตร และป้ายชื่อไม่กระพริบรัวๆ อีก"], en:["Every name plate within 45 m now shows however crowded it is, and plates no longer blink rapidly"]},
+ {t:"fix", c:{th:"ช่องลัด",en:"Quick slots"}, th:["แตะช่องลัดตอนเกมกระตุก จะไม่เด้งหน้าต่างตั้งค่าช่องลัดขึ้นมาเองอีก (กดค้างตั้งใจยังใช้ได้)"], en:["Tapping a quick slot during a stutter no longer opens the quick slot settings by itself (a deliberate hold still does)"]},
+ {t:"fix", c:{th:"ไอเทม",en:"Items"}, th:["ระดับตีบวกโชว์ตรงกับ PC ไอเทมที่มีออปชั่นตีบวกเพิ่ม จะไม่ขึ้นเกิน +9 อีก (พลังจริงไม่เปลี่ยน)"], en:["Enhancement grades now match PC: items with an extra enhancement option no longer show above +9 (actual stats unchanged)"]},
+ {t:"fix", c:{th:"GM",en:"GM"}, th:["หน้า GM ค้นหาไอเทมด้วยรหัสแบบ PC ได้ เช่น 77 7, 77_7 หรือ IN_077_007"], en:["GM panel item search accepts PC-style codes such as 77 7, 77_7 or IN_077_007"]}
+ ]},
 {v:"1.1.502", date:"2026-12-08", items:[
  {t:"fix", c:{th:"ตัวละคร",en:"Characters"}, th:["ผู้เล่นที่โจมตีเราหรือเป้าของเรา จะโผล่บนจอก่อนคนอื่นทันที ไม่โดนดาเมจจากคนที่ยังมองไม่เห็นอีก"], en:["Players who attack you or your target now appear on screen first, so you are no longer hit by someone you cannot see yet"]},
  {t:"fix", c:{th:"ดาเมจ",en:"Damage"}, th:["ตอนคนเยอะ ตัวเลขดาเมจของเราไม่โดนดาเมจคนอื่นเบียดหายอีก"], en:["In crowds, your own damage numbers are no longer pushed off screen by other players' numbers"]},
