@@ -1,5 +1,9 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+{v:"1.1.501", date:"2026-12-08", items:[
+ {t:"fix", c:{th:"ท่าวิ่ง",en:"Running"}, th:["ขาของผู้เล่นคนอื่นก้าวตามความเร็วจริงของตัว เท้าไม่ไถล เหมือนบน PC แม้ตอนวิ่งเร็วในกิจกรรมที่คนเยอะ"], en:["Other players' legs now keep pace with how fast they really move, so feet no longer slide, like on PC, even when running fast in crowded events"]},
+ {t:"fix", c:{th:"ท่าวิ่ง",en:"Running"}, th:["คนที่วิ่งเร็วกว่าปกติขยับท่าทุกเฟรม ไม่กระตุกเป็นจังหวะ และขาตัวเราเองก้าวพอดีกับความเร็วตัวตลอด"], en:["Fast runners animate every frame instead of in steps, and your own legs always match your speed"]}
+ ]},
 {v:"1.1.500", date:"2026-12-08", items:[
  {t:"fix", c:{th:"เสียง",en:"Voice"}, th:["ไมค์ห้องกิลด์ (iPhone): กดพูดและปล่อยไมค์ไม่ทำให้เกมค้างอีก และไมค์เปิดเตรียมไว้ 1 นาทีหลังพูด เสียงสะท้อนลดลง"], en:["Guild room mic (iPhone): pressing and releasing the mic no longer freezes the game, and the mic stays warm for a minute after talking so echo is much lower"]},
  {t:"fix", c:{th:"เสียง",en:"Voice"}, th:["ระหว่างกดพูด เสียงเพลงและเอฟเฟคในเกมเงียบลง ไมค์จะส่งเฉพาะเสียงเรา"], en:["While you talk, game music and effects fade out so only your voice goes through the mic"]},
