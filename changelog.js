@@ -1,5 +1,8 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+{v:"1.1.499", date:"2026-12-08", items:[
+ {t:"fix", c:{th:"อัปเดต",en:"Updates"}, th:["แถบแจ้งเวอร์ชันใหม่: ข้อความสั้นลงและย่อให้พอดี ไม่ทับปุ่มอัปเดตอีก"], en:["New-version notice: shorter text that always fits and no longer runs under the update button"]}
+ ]},
 {v:"1.1.498", date:"2026-12-08", items:[
  {t:"fix", c:{th:"กิจกรรม",en:"Events"}, th:["หลอดไอคอนสถาบันของเสาโรงไฟฟ้ากลับมาอยู่กลางเสา และหลอดคริสตัล Emperium อยู่กลางตัวคริสตัล (ไม่หลุดขอบจอ)"], en:["The school bar of the power-station towers sits on the middle of the tower again, and the Emperium crystal bar on the middle of the crystal (kept on screen)"]},
  {t:"fix", c:{th:"เควส",en:"Quests"}, th:["เควสทำความสะอาดหอพัก: ถือไม้กวาดไปหา ผ.อ. แล้วเริ่มเควสและส่งขยะได้ ไม่ต้องโยนไม้กวาดแล้วเก็บใหม่ และปุ่มส่งเควสที่ NPC ขึ้นเสมอเมื่อเควสรอส่ง"], en:["Dorm-cleaning quest: bring the broom to the principal to start it and hand in the trash, no need to drop and pick the broom up again; a quest waiting at an NPC always shows its hand-in button"]},
