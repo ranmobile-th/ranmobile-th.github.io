@@ -1,5 +1,11 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+{v:"1.1.505", date:"2026-12-09", items:[
+ {t:"imp", c:{th:"การต่อสู้",en:"Combat"}, th:["เห็นเลขดาเมจของผู้เล่นอื่นที่ตีกันในระยะ 30 เมตรบนจอ (จำกัดจำนวนพร้อมกันเพื่อไม่ให้กระตุก)"], en:["See damage numbers of other players fighting within 30 m on screen (capped so it never stutters)"]},
+ {t:"imp", c:{th:"แผนที่กิจกรรม",en:"Event maps"}, th:["ออโต้สกิลใช้ไม่ได้ในแผนที่ Tyranny, Club War และ Emperium (ถ้าเปิดค้างไว้ จะปิดให้เองเมื่อเข้าแผนที่)"], en:["Auto skill is disabled in Tyranny, Club War and Emperium (it switches off by itself on entering)"]},
+ {t:"fix", c:{th:"สงครามสถาบัน",en:"School war"}, th:["แถบเลือดเสาสถาบันอยู่กลางตัวเสาเหมือนกันทุกเครื่อง"], en:["School pillar health bars sit mid-pillar on every device"]},
+ {t:"fix", c:{th:"GM",en:"GM"}, th:["หน้า GM ค้นหาไอเทมเจอครบทุกชิ้นตามไฟล์ PC และเปลี่ยนชื่อผู้เล่นที่ออนไลน์อยู่ได้"], en:["GM item search lists every item from the PC data, and renaming an online player works"]},
+]},
 {v:"1.1.504", date:"2026-12-08", items:[
  {t:"imp", c:{th:"ป้ายชื่อ",en:"Name plates"}, th:["คนเยอะแค่ไหนก็เห็นป้ายชื่อทุกคนในระยะ 45 เมตร และป้ายชื่อไม่กระพริบรัวๆ อีก"], en:["Every name plate within 45 m now shows however crowded it is, and plates no longer blink rapidly"]},
  {t:"fix", c:{th:"ช่องลัด",en:"Quick slots"}, th:["แตะช่องลัดตอนเกมกระตุก จะไม่เด้งหน้าต่างตั้งค่าช่องลัดขึ้นมาเองอีก (กดค้างตั้งใจยังใช้ได้)"], en:["Tapping a quick slot during a stutter no longer opens the quick slot settings by itself (a deliberate hold still does)"]},
