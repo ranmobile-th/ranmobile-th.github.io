@@ -1,5 +1,10 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+{v:"1.1.498", date:"2026-12-08", items:[
+ {t:"fix", c:{th:"กิจกรรม",en:"Events"}, th:["หลอดไอคอนสถาบันของเสาโรงไฟฟ้ากลับมาอยู่กลางเสา และหลอดคริสตัล Emperium อยู่กลางตัวคริสตัล (ไม่หลุดขอบจอ)"], en:["The school bar of the power-station towers sits on the middle of the tower again, and the Emperium crystal bar on the middle of the crystal (kept on screen)"]},
+ {t:"fix", c:{th:"เควส",en:"Quests"}, th:["เควสทำความสะอาดหอพัก: ถือไม้กวาดไปหา ผ.อ. แล้วเริ่มเควสและส่งขยะได้ ไม่ต้องโยนไม้กวาดแล้วเก็บใหม่ และปุ่มส่งเควสที่ NPC ขึ้นเสมอเมื่อเควสรอส่ง"], en:["Dorm-cleaning quest: bring the broom to the principal to start it and hand in the trash, no need to drop and pick the broom up again; a quest waiting at an NPC always shows its hand-in button"]},
+ {t:"fix", c:{th:"ความลื่น",en:"Performance"}, th:["ป้ายหลอดเลือดของผู้เล่นที่เลือกเบาลง ไม่ทำให้หน้าจอ UI ทั้งหมดวาดใหม่ตอนตีกัน"], en:["The selected player's HP plate is lighter and no longer makes the whole HUD redraw during fights"]}
+ ]},
 {v:"1.1.497", date:"2026-12-08", items:[
  {t:"fix", c:{th:"เอฟเฟค",en:"Effects"}, th:["สายฟ้าของชุดอาวุธอัคคีพิพากษาทุกอาชีพ (หมัด ดาบ ธนู ไม้เท้า) ติดไปกับอาวุธตลอด ไม่ทิ้งเป็นเส้นยาวบนพื้นตอนวิ่งหรือออโต้"], en:["The lightning of every thunder weapon costume (fist, sword, bow, staff) stays on the weapon and is no longer left as long lines on the ground while running or on auto"]}
  ]},
