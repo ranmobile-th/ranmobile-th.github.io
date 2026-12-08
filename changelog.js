@@ -1,5 +1,8 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.494", date:"2026-12-08", items:[
+ {t:"fix", c:{th:"ควบคุม",en:"Controls"}, th:["ลากเล็งสกิล: ลูกศรชี้ตามทิศที่ลากออกจากปุ่มสกิลตลอด ลากไกลแล้วไม่เด้งกลับมาทางนิ้ว และไม่หมุนตามตัวละครหรือกล้องที่กำลังตามตัว"], en:["Skill drag aim: the arrow always follows the drag from the skill button, no longer swings back toward the thumb on long drags, and does not turn with the character or the following camera"]}
+ ]},
  {v:"1.1.493", date:"2026-12-08", items:[
  {t:"imp", c:{th:"ความลื่น",en:"Performance"}, th:["รายการเชเดอร์ที่เครื่องเคยใช้ถูกเก็บข้ามแพชแล้ว (เดิมเริ่มใหม่ทุกเวอร์ชั่น) เกมอุ่นไว้หลังจอโหลด ลดกระตุกครั้งแรกที่เห็นเอฟเฟค/ชุดใหม่","ท่าสกิลของแต่ละอาชีพทยอยเตรียมไว้ล่วงหน้าเมื่อเจอผู้เล่นอาชีพนั้น ไม่กระตุกตอนคนข้าง ๆ กดสกิลครั้งแรก"], en:["The list of shaders this phone has used is now kept across patches (it used to start over every version) and is prepared behind the loading screen, so new effects and outfits no longer hitch the first time","Each class's skill animations are prepared in the background when a player of that class appears, so a nearby player's first skill no longer hitches"]},
  {t:"fix", c:{th:"เอฟเฟค",en:"Effects"}, th:["แก้หางเอฟเฟค (เช่นปีก ryg_stl) ที่ลากเส้นยาวผิดปกติเมื่อกลับมาโชว์หรือเมื่อตัวละครถูกย้ายตำแหน่ง"], en:["Fixed effect trails (such as the ryg_stl wings) drawing a long streak when shown again or when a character was moved"]}
