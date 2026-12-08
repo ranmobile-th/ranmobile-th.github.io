@@ -1,5 +1,11 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+{v:"1.1.500", date:"2026-12-08", items:[
+ {t:"fix", c:{th:"เสียง",en:"Voice"}, th:["ไมค์ห้องกิลด์ (iPhone): กดพูดและปล่อยไมค์ไม่ทำให้เกมค้างอีก และไมค์เปิดเตรียมไว้ 1 นาทีหลังพูด เสียงสะท้อนลดลง"], en:["Guild room mic (iPhone): pressing and releasing the mic no longer freezes the game, and the mic stays warm for a minute after talking so echo is much lower"]},
+ {t:"fix", c:{th:"เสียง",en:"Voice"}, th:["ระหว่างกดพูด เสียงเพลงและเอฟเฟคในเกมเงียบลง ไมค์จะส่งเฉพาะเสียงเรา"], en:["While you talk, game music and effects fade out so only your voice goes through the mic"]},
+ {t:"fix", c:{th:"แชท",en:"Chat"}, th:["แชทคลับ พันธมิตร และแชทพื้นที่ ไม่ขึ้นซ้ำสองบรรทัดในเครื่องคนส่ง"], en:["Club, alliance and regional chat no longer shows twice for the sender"]},
+ {t:"fix", c:{th:"ตัวละคร",en:"Characters"}, th:["ผู้เล่นคนอื่นไม่ยืนค้างเป็นหุ่นแล้ววาปในที่คนเยอะ และร่างของคนที่ออกเกมไปแล้วไม่ค้างอยู่บนจอ"], en:["Other players no longer stand frozen and then warp in crowds, and players who logged out no longer leave a body on screen"]}
+ ]},
 {v:"1.1.499", date:"2026-12-08", items:[
  {t:"fix", c:{th:"อัปเดต",en:"Updates"}, th:["แถบแจ้งเวอร์ชันใหม่: ข้อความสั้นลงและย่อให้พอดี ไม่ทับปุ่มอัปเดตอีก"], en:["New-version notice: shorter text that always fits and no longer runs under the update button"]}
  ]},
