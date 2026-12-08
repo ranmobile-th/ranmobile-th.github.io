@@ -1,5 +1,9 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.489", date:"2026-12-08", items:[
+ {t:"fix", c:{th:"สงคราม",en:"War"}, th:["แก้ศพผู้เล่นที่เกิดใหม่แล้วยังยืนค้างที่จุดตายบนจอคนอื่น และการล็อคเป้าที่ไปติดศพเก่า","หลอดเลือด/ไอคอนสถาบันของเสาย้ายมาอยู่กลางจอด้านบน ไม่ถูกขอบจอตัด"], en:["A revived player's old body no longer stays standing where he died on other screens, and targeting no longer locks onto it","The tower's school bars now sit at the top centre of the screen, no longer cut off by the edge"]},
+ {t:"fix", c:{th:"หน้าจอ",en:"HUD"}, th:["ไอคอนกิลไม่ทับชื่อแผนที่ใต้มินิแมพ และแถวชื่อแผนที่ไม่ล้นไปทับไอคอนบัพกิจกรรม (ชื่อยาวจะย่อ/ตัดให้พอดี)"], en:["The guild mark no longer covers the map name under the minimap, and the line no longer runs into the event buff icons (long names shrink or are cut)"]}
+ ]},
  {v:"1.1.488", date:"2026-12-07", items:[
  {t:"imp", c:{th:"ลดความร้อน",en:"Cooler phone"}, th:["เครื่องร้อนช้าลง แบตอยู่นานขึ้น โดยภาพคมชัดเท่าเดิม: เปิดหน้าต่างเต็มจอ (ร้านค้า กระเป๋า กาชา เติมเงิน) หรือไม่ได้แตะจอสักพัก เกมจะวาดภาพถี่น้อยลง แตะจอแล้วกลับมาลื่นเต็มที่ทันที"], en:["Phones run cooler and the battery lasts longer with the same sharp picture: full-screen windows and a while without touching the screen draw fewer frames; the next touch brings the full frame rate back"]},
  {t:"fix", c:{th:"กระเป๋า",en:"Bag"}, th:["แก้ error ที่อาจเกิดตอนกระเป๋ารีเฟรช"], en:["Fixed a rare error when the bag refreshed"]}
