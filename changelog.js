@@ -1,5 +1,9 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+ {v:"1.1.495", date:"2026-12-08", items:[
+ {t:"imp", c:{th:"ความลื่น",en:"Performance"}, th:["ระบบอุ่นเชเดอร์ใหม่: เกมจดว่าเครื่องวาดเอฟเฟค/ชุด/วัสดุแบบไหนจริง แล้ววาดอุ่นไว้หลังจอโหลดแมพ ลดอาการกระตุกตอนเจอของใหม่ (ระบบเดิมใช้ไม่ได้ในแอปที่แจกจริง)","เครื่องที่ไม่ร้อนจะไม่ถูกล็อคเฟรมต่ำกว่า 60 อีก การกระตุกครั้งเดียวไม่ทำให้เกมลดเฟรมหรือลดภาระ","iPhone ProMotion อ่านรอบจอ 120Hz ได้ถูกต้อง"], en:["New shader warm-up: the game notes which effects, outfits and materials this phone really draws and draws them once behind the map loading screen, so new things no longer hitch the first time (the old warm-up did not work in release builds)","A phone that is not hot is no longer locked under 60 FPS; a single hitch no longer lowers the frame rate or the load level","iPhone ProMotion panels are read correctly as 120 Hz"]},
+ {t:"imp", c:{th:"อัปเดต",en:"Updates"}, th:["แถบแจ้งเวอร์ชันใหม่ย้ายลงใต้แถบเมนู ไม่ทับปุ่ม ข้อความบรรทัดเดียว กรอบเหมือนหน้าต่างในเกม","Android มีปุ่มอัปเดต: กดแล้วยืนยัน เกมจะไปโหลดแพตช์แล้วกลับเข้าตัวละครเดิมให้เอง"], en:["The new-version notice now sits under the top menu bar without covering buttons, on one line, in the game window style","Android gets an update button: confirm, the game patches and signs you back in to the same character"]}
+ ]},
  {v:"1.1.494", date:"2026-12-08", items:[
  {t:"fix", c:{th:"ควบคุม",en:"Controls"}, th:["ลากเล็งสกิล: ลูกศรชี้ตามทิศที่ลากออกจากปุ่มสกิลตลอด ลากไกลแล้วไม่เด้งกลับมาทางนิ้ว และไม่หมุนตามตัวละครหรือกล้องที่กำลังตามตัว"], en:["Skill drag aim: the arrow always follows the drag from the skill button, no longer swings back toward the thumb on long drags, and does not turn with the character or the following camera"]}
  ]},
