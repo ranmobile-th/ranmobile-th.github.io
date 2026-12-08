@@ -1,5 +1,10 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+{v:"1.1.502", date:"2026-12-08", items:[
+ {t:"fix", c:{th:"ตัวละคร",en:"Characters"}, th:["ผู้เล่นที่โจมตีเราหรือเป้าของเรา จะโผล่บนจอก่อนคนอื่นทันที ไม่โดนดาเมจจากคนที่ยังมองไม่เห็นอีก"], en:["Players who attack you or your target now appear on screen first, so you are no longer hit by someone you cannot see yet"]},
+ {t:"fix", c:{th:"ดาเมจ",en:"Damage"}, th:["ตอนคนเยอะ ตัวเลขดาเมจของเราไม่โดนดาเมจคนอื่นเบียดหายอีก"], en:["In crowds, your own damage numbers are no longer pushed off screen by other players' numbers"]},
+ {t:"imp", c:{th:"เน็ต",en:"Network"}, th:["รายงานปัญหาเก็บข้อมูลเน็ตสะดุด เพื่อแยกว่าอาการหน่วงมาจากเน็ตหรือจากเครื่อง"], en:["Problem reports now record network stalls, to tell network lag apart from device lag"]}
+ ]},
 {v:"1.1.501", date:"2026-12-08", items:[
  {t:"fix", c:{th:"ท่าวิ่ง",en:"Running"}, th:["ขาของผู้เล่นคนอื่นก้าวตามความเร็วจริงของตัว เท้าไม่ไถล เหมือนบน PC แม้ตอนวิ่งเร็วในกิจกรรมที่คนเยอะ"], en:["Other players' legs now keep pace with how fast they really move, so feet no longer slide, like on PC, even when running fast in crowded events"]},
  {t:"fix", c:{th:"ท่าวิ่ง",en:"Running"}, th:["คนที่วิ่งเร็วกว่าปกติขยับท่าทุกเฟรม ไม่กระตุกเป็นจังหวะ และขาตัวเราเองก้าวพอดีกับความเร็วตัวตลอด"], en:["Fast runners animate every frame instead of in steps, and your own legs always match your speed"]}
