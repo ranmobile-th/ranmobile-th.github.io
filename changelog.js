@@ -1,5 +1,10 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+{v:"1.1.507", date:"2026-12-09", items:[
+ {t:"fix", c:{th:"เอฟเฟคชุดและอาวุธ",en:"Gear effects"}, th:["เอฟเฟคประกายแสงที่วิ่งตามแขน มือ และตัวของชุด/อาวุธ (เช่น หมัดเหล็กไหล) กลับมาแสดงเหมือน PC แล้ว (หายไปตั้งแต่ 1.1.482)"], en:["Sparkle effects that run along the arms, hands and body of gear (e.g. the iron fist) show again as on PC (missing since 1.1.482)"]},
+ {t:"fix", c:{th:"หน้าจอ",en:"Interface"}, th:["สีและตัวหนาของข้อความในหน้าตั้งค่า และชื่อเล่นชมรมบนหัวตัวละคร แสดงถูกต้องอีกครั้ง"], en:["Text colours and bold in the options window, and the club nickname above characters, show correctly again"]},
+ {t:"fix", c:{th:"รายงานปัญหา",en:"Problem reports"}, th:["การนับเน็ตหลุดไม่นับตอนเกมเปลี่ยนการเชื่อมต่อเองระหว่างเข้าเกม และวันที่ในรายการแครชแสดงถูกบนเครื่องที่ตั้งปฏิทินไทย"], en:["Disconnect counts no longer include the game's own reconnects while entering, and crash list dates show correctly on phones set to the Thai calendar"]},
+]},
 {v:"1.1.506", date:"2026-12-09", items:[
  {t:"imp", c:{th:"รายงานปัญหา",en:"Problem reports"}, th:["รายงานที่ส่งถึงทีมงานละเอียดขึ้น: จุดที่เกมเด้ง/ค้าง, ปิงและการหลุดของเน็ต, แบตและความร้อน, ไทม์ไลน์ก่อนเกิดปัญหา และไอดี/ตัวละครที่แจ้ง ทำให้แก้ปัญหาได้ตรงจุดขึ้น"], en:["Reports reaching the team are more detailed: where the game crashed or froze, ping and disconnects, battery and heat, a timeline before the problem and the reporting account/character, so issues can be fixed at the source"]},
  {t:"imp", c:{th:"ความลื่น",en:"Smoothness"}, th:["เกมเก็บข้อมูลว่าภาพสะดุดเพราะส่วนไหน (UI เอฟเฟค ชุด/อาวุธ แผนที่ ตัวละคร) และแรมแต่ละส่วน โดยไม่ทำให้เกมกระตุก เพื่อใช้ปรับให้ลื่นขึ้นในเวอร์ชันถัดไป"], en:["The game now records what causes stutters (UI, effects, worn sets, maps, characters) and how RAM is split, without causing stutters itself, to make the next versions smoother"]},
