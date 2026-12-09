@@ -1,5 +1,10 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+{v:"1.1.506", date:"2026-12-09", items:[
+ {t:"imp", c:{th:"รายงานปัญหา",en:"Problem reports"}, th:["รายงานที่ส่งถึงทีมงานละเอียดขึ้น: จุดที่เกมเด้ง/ค้าง, ปิงและการหลุดของเน็ต, แบตและความร้อน, ไทม์ไลน์ก่อนเกิดปัญหา และไอดี/ตัวละครที่แจ้ง ทำให้แก้ปัญหาได้ตรงจุดขึ้น"], en:["Reports reaching the team are more detailed: where the game crashed or froze, ping and disconnects, battery and heat, a timeline before the problem and the reporting account/character, so issues can be fixed at the source"]},
+ {t:"imp", c:{th:"ความลื่น",en:"Smoothness"}, th:["เกมเก็บข้อมูลว่าภาพสะดุดเพราะส่วนไหน (UI เอฟเฟค ชุด/อาวุธ แผนที่ ตัวละคร) และแรมแต่ละส่วน โดยไม่ทำให้เกมกระตุก เพื่อใช้ปรับให้ลื่นขึ้นในเวอร์ชันถัดไป"], en:["The game now records what causes stutters (UI, effects, worn sets, maps, characters) and how RAM is split, without causing stutters itself, to make the next versions smoother"]},
+ {t:"imp", c:{th:"iPhone",en:"iPhone"}, th:["รับรายงานสาเหตุที่ iOS ปิดเกม (แรมเต็ม ค้าง แครช) จาก Apple โดยตรง"], en:["Receives Apple's own reports on why iOS closed the game (memory, hang, crash)"]},
+]},
 {v:"1.1.505", date:"2026-12-09", items:[
  {t:"imp", c:{th:"การต่อสู้",en:"Combat"}, th:["เห็นเลขดาเมจของผู้เล่นอื่นที่ตีกันในระยะ 30 เมตรบนจอ (จำกัดจำนวนพร้อมกันเพื่อไม่ให้กระตุก)"], en:["See damage numbers of other players fighting within 30 m on screen (capped so it never stutters)"]},
  {t:"imp", c:{th:"แผนที่กิจกรรม",en:"Event maps"}, th:["ออโต้สกิลใช้ไม่ได้ในแผนที่ Tyranny, Club War และ Emperium (ถ้าเปิดค้างไว้ จะปิดให้เองเมื่อเข้าแผนที่)"], en:["Auto skill is disabled in Tyranny, Club War and Emperium (it switches off by itself on entering)"]},
