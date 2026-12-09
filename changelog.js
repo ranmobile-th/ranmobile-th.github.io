@@ -1,5 +1,8 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+{v:"1.1.509", date:"2026-12-09", items:[
+ {t:"fix", c:{th:"Tyranny",en:"Tyranny"}, th:["ผู้เล่นที่ไม่มีกิลด์นับเป็นฝ่ายของตัวเอง ตีผู้เล่นไม่มีกิลด์คนอื่นได้แล้ว (คนในปาร์ตี้เดียวกันยังตีกันไม่ได้ กิลด์เดียวกันยังเป็นพวกเดียวกัน)"], en:["Players without a guild are now each their own side and can fight other guildless players (party members and guild mates are still allies)"]},
+]},
 {v:"1.1.508", date:"2026-12-09", items:[
  {t:"imp", c:{th:"ความลื่น",en:"Smoothness"}, th:["ถ้าเครื่องทำ 60 FPS ไม่ไหว เกมจะล็อกเฟรมให้นิ่งตามจอ (40/45/30) ทุกเฟรมยาวเท่ากัน ภาพตอนวิ่ง/เดินนิ่งขึ้น แล้วลองกลับ 60 เองเป็นระยะ ภาพไม่ลด"], en:["When a phone cannot hold 60 FPS the game holds a steady rate that fits the screen (40/45/30), so running and walking look steady; it tries 60 again from time to time. Graphics are not lowered"]},
  {t:"imp", c:{th:"ความลื่น",en:"Smoothness"}, th:["ลดอาการภาพค้างเป็นช่วง ๆ ตอนอยู่ในที่คนเยอะ (เก็บกวาดหน่วยความจำทีละน้อยเร็วขึ้น)"], en:["Fewer short freezes in crowded places (memory is cleaned up in smaller steps, earlier)"]},
