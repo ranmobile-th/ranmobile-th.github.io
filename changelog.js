@@ -1,5 +1,12 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+{v:"1.1.510", date:"2026-12-09", items:[
+ {t:"imp", c:{th:"สงคราม",en:"Wars"}, th:["หลังจบกิจกรรม หน้าสงครามยังแสดงชื่อและไอคอนกิลด์ที่ชนะ และดูอันดับ/อันดับสดของรอบที่แล้วได้ จนกว่ารอบใหม่จะเริ่ม (ทั้ง 3 กิจกรรม)"], en:["After an event ends the war window keeps the winning guild's name and mark and the last round's rankings until the next round starts (all 3 events)"]},
+ {t:"fix", c:{th:"สงคราม",en:"Wars"}, th:["ป้าย [AUTO BOT] ไม่ค้างบนหัวผู้เล่นในแมพกิจกรรมแล้ว","กดกลับเข้าสนามไม่ได้ จะขึ้นข้อความบอกเหตุผล","Emperium: ผู้เล่นที่ไม่มีกิลด์นับเป็นฝ่ายของตัวเอง ตีกันได้ปกติเหมือน Tyranny"], en:["The [AUTO BOT] tag no longer sticks over players in event maps","If you cannot return to the battlefield the reason is shown","Emperium: players without a guild are each their own side, like Tyranny"]},
+ {t:"imp", c:{th:"ออโต้เควสต์",en:"Quest AUTO"}, th:["ออโต้เควสต์ไม่หยุดตีมอนที่ไล่ตามระหว่างทาง วิ่งไปหามอนเป้าหมายของเควสต์โดยตรง"], en:["Quest AUTO no longer stops to fight monsters chasing it; it goes straight to the quest's monsters"]},
+ {t:"fix", c:{th:"ชื่อผู้เล่น",en:"Name tags"}, th:["ชื่อของผู้เล่นที่วิ่งเร็วอยู่ตรงตัวละครแล้ว ไม่ลอยนำหน้าตัว"], en:["A fast runner's name now stays over the character instead of running ahead"]},
+ {t:"fix", c:{th:"มอนสเตอร์",en:"Monsters"}, th:["หลอดเลือดบอสตัวใหญ่ไม่ลอยหลุดขอบจอด้านบนแล้ว"], en:["Large bosses' HP bars no longer float off the top of the screen"]},
+]},
 {v:"1.1.509", date:"2026-12-09", items:[
  {t:"fix", c:{th:"Tyranny",en:"Tyranny"}, th:["ผู้เล่นที่ไม่มีกิลด์นับเป็นฝ่ายของตัวเอง ตีผู้เล่นไม่มีกิลด์คนอื่นได้แล้ว (คนในปาร์ตี้เดียวกันยังตีกันไม่ได้ กิลด์เดียวกันยังเป็นพวกเดียวกัน)"], en:["Players without a guild are now each their own side and can fight other guildless players (party members and guild mates are still allies)"]},
 ]},
