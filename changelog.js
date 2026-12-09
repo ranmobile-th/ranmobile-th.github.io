@@ -1,5 +1,12 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+{v:"1.1.508", date:"2026-12-09", items:[
+ {t:"imp", c:{th:"ความลื่น",en:"Smoothness"}, th:["ถ้าเครื่องทำ 60 FPS ไม่ไหว เกมจะล็อกเฟรมให้นิ่งตามจอ (40/45/30) ทุกเฟรมยาวเท่ากัน ภาพตอนวิ่ง/เดินนิ่งขึ้น แล้วลองกลับ 60 เองเป็นระยะ ภาพไม่ลด"], en:["When a phone cannot hold 60 FPS the game holds a steady rate that fits the screen (40/45/30), so running and walking look steady; it tries 60 again from time to time. Graphics are not lowered"]},
+ {t:"imp", c:{th:"ความลื่น",en:"Smoothness"}, th:["ลดอาการภาพค้างเป็นช่วง ๆ ตอนอยู่ในที่คนเยอะ (เก็บกวาดหน่วยความจำทีละน้อยเร็วขึ้น)"], en:["Fewer short freezes in crowded places (memory is cleaned up in smaller steps, earlier)"]},
+ {t:"imp", c:{th:"ภาพ",en:"Graphics"}, th:["ระบบกันกระตุกไม่ลดภาพอีกต่อไป: เงา แสงเรือง เอฟเฟค และผู้เล่นรอบตัวแสดงครบเสมอ"], en:["The stutter guard no longer lowers graphics: shadows, glow, effects and nearby players always show in full"]},
+ {t:"imp", c:{th:"ประกาศ",en:"Announcements"}, th:["ประกาศตีบวกของคนเดิมที่เด้งถี่ภายใน 15 วินาที รวมเป็นบรรทัดเดียวในแชท (จำนวนครั้ง สำเร็จ/ไม่สำเร็จ)"], en:["Rapid upgrade notices from the same player within 15 s are grouped into one chat line (count, success/fail)"]},
+ {t:"imp", c:{th:"รายงานปัญหา",en:"Problem reports"}, th:["รายงานบันทึกผลการตีบวกของตัวเอง ช่วยทีมงานตรวจสอบเมื่อแจ้งปัญหา"], en:["Reports include your own upgrade results, to help the team check issues you report"]},
+]},
 {v:"1.1.507", date:"2026-12-09", items:[
  {t:"fix", c:{th:"เอฟเฟคชุดและอาวุธ",en:"Gear effects"}, th:["เอฟเฟคประกายแสงที่วิ่งตามแขน มือ และตัวของชุด/อาวุธ (เช่น หมัดเหล็กไหล) กลับมาแสดงเหมือน PC แล้ว (หายไปตั้งแต่ 1.1.482)"], en:["Sparkle effects that run along the arms, hands and body of gear (e.g. the iron fist) show again as on PC (missing since 1.1.482)"]},
  {t:"fix", c:{th:"หน้าจอ",en:"Interface"}, th:["สีและตัวหนาของข้อความในหน้าตั้งค่า และชื่อเล่นชมรมบนหัวตัวละคร แสดงถูกต้องอีกครั้ง"], en:["Text colours and bold in the options window, and the club nickname above characters, show correctly again"]},
