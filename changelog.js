@@ -1,5 +1,10 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+{v:"1.1.511", date:"2026-12-10", items:[
+ {t:"fix", c:{th:"มอนสเตอร์",en:"Monsters"}, th:["ป้ายชื่อและหลอดเลือดมอนสเตอร์กลับไปอยู่บนหัวตามปกติ","ตีบอสมนุษย์ทดลองและเพชรฆาตขวานไฟ เห็นเลขดาเมจ มิส และคริติคอลแล้ว ไม่หลุดขอบจอด้านบน"], en:["Monster names and HP bars are back over their heads","Damage, miss and critical numbers on the two giant bosses now stay on screen"]},
+ {t:"fix", c:{th:"ภารกิจ",en:"Quests"}, th:["แก้ตัวหนังสือทับกันในหน้าภารกิจ"], en:["Fixed overlapping text on the quest page"]},
+ {t:"imp", c:{th:"ออโต้",en:"AUTO"}, th:["นำหัวข้อ \"เก็บของ\" ออกจากการตั้งค่า AUTO"], en:["Removed the Loot option from the AUTO settings"]},
+]},
 {v:"1.1.510", date:"2026-12-09", items:[
  {t:"imp", c:{th:"สงคราม",en:"Wars"}, th:["หลังจบกิจกรรม หน้าสงครามยังแสดงชื่อและไอคอนกิลด์ที่ชนะ และดูอันดับ/อันดับสดของรอบที่แล้วได้ จนกว่ารอบใหม่จะเริ่ม (ทั้ง 3 กิจกรรม)"], en:["After an event ends the war window keeps the winning guild's name and mark and the last round's rankings until the next round starts (all 3 events)"]},
  {t:"fix", c:{th:"สงคราม",en:"Wars"}, th:["ป้าย [AUTO BOT] ไม่ค้างบนหัวผู้เล่นในแมพกิจกรรมแล้ว","กดกลับเข้าสนามไม่ได้ จะขึ้นข้อความบอกเหตุผล","Emperium: ผู้เล่นที่ไม่มีกิลด์นับเป็นฝ่ายของตัวเอง ตีกันได้ปกติเหมือน Tyranny"], en:["The [AUTO BOT] tag no longer sticks over players in event maps","If you cannot return to the battlefield the reason is shown","Emperium: players without a guild are each their own side, like Tyranny"]},
