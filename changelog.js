@@ -1,5 +1,9 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+{v:"1.1.512", date:"2026-12-10", items:[
+ {t:"new", c:{th:"ออโต้",en:"AUTO"}, th:["ระบบ VIP AUTO (Android และ Windows): กดปุ่ม AUTO แล้วเลือก ทดลองฟรี 3 วัน, 7 วัน 29 พ้อยท์ หรือ 30 วัน 99 พ้อยท์ สิทธิ์ใช้ได้ทุกตัวละครในไอดี","หน้าต่าง BOT AUTO บอกวันเปิดสิทธิ์ วันหมดอายุ และเวลาที่เหลือ"], en:["AUTO VIP (Android and Windows): press AUTO to choose a free 3-day trial, 7 days for 29 points or 30 days for 99 points. It covers every character on your account","The BOT AUTO window shows the start date, expiry date and time left"]},
+ {t:"fix", c:{th:"ไอเทม",en:"Items"}, th:["กล่องข้าวที่ยังมีเวลาเหลือ แสดงไอคอนและกดยกเลิกได้หลังเข้าเกมใหม่"], en:["Lunch boxes still running after you log back in now show their icon and can be cancelled"]},
+]},
 {v:"1.1.511", date:"2026-12-10", items:[
  {t:"fix", c:{th:"มอนสเตอร์",en:"Monsters"}, th:["ป้ายชื่อและหลอดเลือดมอนสเตอร์กลับไปอยู่บนหัวตามปกติ","ตีบอสมนุษย์ทดลองและเพชรฆาตขวานไฟ เห็นเลขดาเมจ มิส และคริติคอลแล้ว ไม่หลุดขอบจอด้านบน"], en:["Monster names and HP bars are back over their heads","Damage, miss and critical numbers on the two giant bosses now stay on screen"]},
  {t:"fix", c:{th:"ภารกิจ",en:"Quests"}, th:["แก้ตัวหนังสือทับกันในหน้าภารกิจ"], en:["Fixed overlapping text on the quest page"]},
