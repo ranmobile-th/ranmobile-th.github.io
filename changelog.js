@@ -1,5 +1,15 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+{v:"1.1.518", date:"2026-12-11", items:[
+ {t:"new", c:{th:"การต่อสู้",en:"Combat"}, th:["ล็อกเป้าอัตโนมัติตอนแตะสกิล เปิดให้ทุกคนตั้งแต่แพตช์นี้ (เป้าใกล้ที่สุด) เลือกได้: ใกล้ที่สุด, HP น้อยที่สุด, HP % น้อยที่สุด (ตั้งค่า > เกม > การต่อสู้)","ลากเล็งสกิลเป็นรูปกรวย เล็งเฉพาะเป้าที่อยู่ในกรวย"], en:["Auto target lock when tapping a skill, on for everyone from this patch (nearest target). Choose nearest, lowest HP or lowest HP % (Settings > Game > Combat)","Dragging a skill now shows a cone and only picks targets inside it"]},
+ {t:"new", c:{th:"ระบบอัตโนมัติ",en:"Automation"}, th:["การ์ดบัฟอัตโนมัติ 2 ช่อง ใช้ให้ทุก 10 วินาทีตอนเปิดกินยาอัตโนมัติ"], en:["Two auto buff-card slots, used every 10 seconds while auto potion is on"]},
+ {t:"new", c:{th:"อินเตอร์เฟซ",en:"Interface"}, th:["กดปุ่ม F มุมขวาล่าง ปุ่ม F1-F4 จะเด้งขึ้นมาค้างให้กดเปลี่ยนหน้าสกิลทันที กดอีกครั้งเพื่อย่อ","หน้าจัดปุ่มปรับได้เกือบทุกอย่างบนจอ: หลอดเลือด บัฟ แผนที่ย่อ เวลาวอร์ และอื่นๆ พร้อมซ่อนปุ่มที่ไม่ใช้"], en:["Tap the F button to open F1-F4 buttons that stay on screen for instant skill pages; tap again to fold them","The button editor now covers almost the whole HUD: HP bars, buffs, minimap, war timers and more, and can hide what you do not use"]},
+ {t:"imp", c:{th:"อินเตอร์เฟซ",en:"Interface"}, th:["ปิดการปัดปุ่มสกิลเพื่อเปลี่ยนหน้า F1-F4 เปลี่ยนหน้าด้วยปุ่ม F อย่างเดียว"], en:["Swiping a skill button no longer changes the F1-F4 page; use the F button instead"]},
+ {t:"fix", c:{th:"ตัวละคร",en:"Characters"}, th:["ผู้เล่นที่ตีเราจากไกลในที่คนเยอะ แสดงตัวทันที ไม่ล่องหนเพราะระบบจำกัดจำนวนคน"], en:["In crowds, a player hitting you from afar is drawn at once instead of staying hidden by the player limit"]},
+ {t:"fix", c:{th:"ร้านค้าส่วนตัว",en:"Private shop"}, th:["ตัวหนังสือในหน้าร้านค้าไม่กระพริบ"], en:["Text in the private shop window no longer flickers"]},
+ {t:"fix", c:{th:"ความเสถียร",en:"Stability"}, th:["แก้แรมรั่วทุกครั้งที่วาร์ป ต้นเหตุที่เกมเด้งออกเองเมื่อเล่นนานๆ","แก้เกมค้างตอนปัดปิดบน iPhone และเกมเด้งเบื้องหลังบนมือถือ OPPO"], en:["Fixed a memory leak on every warp, the cause of the game closing after long play","Fixed hangs when closing the game on iPhone and background crashes on OPPO phones"]},
+ {t:"fix", c:{th:"กราฟิก",en:"Graphics"}, th:["ผู้เล่นที่กำลังโหลดไม่เป็นแคปซูลสีดำอีก"], en:["Players still loading no longer show as a black capsule"]},
+]},
 {v:"1.1.517", date:"2026-12-11", items:[
  {t:"new", c:{th:"การต่อสู้",en:"Combat"}, th:["เลือกวิธีล็อกเป้าตอนลากยิงสกิลได้: ตามทิศนิ้ว, ใกล้ที่สุด, เลือดน้อยที่สุด, % เลือดน้อยที่สุด (ตั้งค่า > เกม > การต่อสู้)"], en:["Choose how dragged skills pick a target: finger direction, nearest, lowest HP or lowest HP % (Settings > Game > Combat)"]},
  {t:"new", c:{th:"อินเตอร์เฟซ",en:"Interface"}, th:["หน้าจัดปุ่มใหม่: ลากมุมกรอบเหลืองเพื่อย่อ/ขยายปุ่ม ปรับความทึบทีละปุ่ม และเก็บชุดปุ่มได้ 3 ชุด A/B/C"], en:["New button editor: drag the corners of the yellow frame to resize a button, set its opacity, and keep three layouts A/B/C"]},
