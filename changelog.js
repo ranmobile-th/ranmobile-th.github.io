@@ -1,5 +1,9 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+{v:"1.1.514", date:"2026-12-11", items:[
+ {t:"fix", c:{th:"ประสิทธิภาพ",en:"Performance"}, th:["มือถือแรม 4 GB ลงมา ใช้หน่วยความจำตอนเข้าเกมน้อยลง ลดการเด้งออกเอง","ลดการกระตุกตอนเจอผู้เล่นคนอื่น ตอนใช้สกิล และในสงครามที่มีคนเยอะ"], en:["Phones with 4 GB of memory or less use less memory when entering the game, so it closes by itself less often","Fewer stutters when meeting other players, when using skills and in crowded wars"]},
+ {t:"imp", c:{th:"หน้าจอ",en:"Interface"}, th:["หน้าร้านไอเทม กิลด์ ร้าน NPC และแถบปาร์ตี้ทำงานลื่นขึ้น","ตัวเลขนับเควสไม่ทับกันแล้ว","กดสมัคร Emperium โดยไม่มีกิลด์จะมีข้อความบอกทันที"], en:["The item shop, guild window, NPC shops and party list run more smoothly","Quest counters no longer overlap","Signing up for Emperium without a guild now tells you why right away"]},
+]},
 {v:"1.1.513", date:"2026-12-10", items:[
  {t:"imp", c:{th:"แลกเปลี่ยน",en:"Trade"}, th:["แตะไอเทมของเราในช่องแลกเปลี่ยนเพื่อดูข้อมูลได้แล้ว ถ้าจะเอาออกให้กดปุ่ม \"นำออกจากช่องแลกเปลี่ยน\""], en:["Tap your own item in a trade to see its details. To take it back, use the button in that window"]},
  {t:"fix", c:{th:"ออโต้",en:"AUTO"}, th:["ปรับปรุงการตรวจสอบสิทธิ์ VIP AUTO"], en:["Improved the AUTO VIP check"]},
