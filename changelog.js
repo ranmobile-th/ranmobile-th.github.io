@@ -1,5 +1,8 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+{v:"1.1.516", date:"2026-12-11", items:[
+ {t:"imp", c:{th:"ประสิทธิภาพ",en:"Performance"}, th:["Android ที่วิ่งสูงกว่า 60 FPS ไม่นิ่ง จะคุมเฟรมไว้ที่ 60 ให้ภาพสม่ำเสมอขึ้น ไม่ลดกราฟิก"], en:["Android phones that cannot hold more than 60 FPS now stay at an even 60 for a steadier picture, with graphics unchanged"]},
+]},
 {v:"1.1.515", date:"2026-12-11", items:[
  {t:"fix", c:{th:"ผู้เล่นคนอื่น",en:"Other players"}, th:["ตำแหน่งผู้เล่นคนอื่นตอนวิ่งตรงกับเซิร์ฟเวอร์มากขึ้น","ผู้เล่นที่เพิ่งเข้ามาใกล้จะเห็นชื่อและตัวแบบย่อทันที ไม่ต้องรอโหลดชุดเสร็จ และกดล็อกเป้าได้เลย"], en:["Running players now stay closer to where the server has them","Players who come near show their name and a simple figure right away, before their outfit finishes loading, and can be targeted at once"]},
 ]},
