@@ -1,5 +1,10 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+{v:"1.1.517", date:"2026-12-11", items:[
+ {t:"new", c:{th:"การต่อสู้",en:"Combat"}, th:["เลือกวิธีล็อกเป้าตอนลากยิงสกิลได้: ตามทิศนิ้ว, ใกล้ที่สุด, เลือดน้อยที่สุด, % เลือดน้อยที่สุด (ตั้งค่า > เกม > การต่อสู้)"], en:["Choose how dragged skills pick a target: finger direction, nearest, lowest HP or lowest HP % (Settings > Game > Combat)"]},
+ {t:"new", c:{th:"อินเตอร์เฟซ",en:"Interface"}, th:["หน้าจัดปุ่มใหม่: ลากมุมกรอบเหลืองเพื่อย่อ/ขยายปุ่ม ปรับความทึบทีละปุ่ม และเก็บชุดปุ่มได้ 3 ชุด A/B/C"], en:["New button editor: drag the corners of the yellow frame to resize a button, set its opacity, and keep three layouts A/B/C"]},
+ {t:"imp", c:{th:"ประสิทธิภาพ",en:"Performance"}, th:["ลดอาการกระตุกตอนเข้าแมพและเมื่อเจอผู้เล่นอาชีพใหม่"], en:["Fewer stutters when entering a map and when meeting players of a new class"]},
+]},
 {v:"1.1.516", date:"2026-12-11", items:[
  {t:"imp", c:{th:"ประสิทธิภาพ",en:"Performance"}, th:["Android ที่วิ่งสูงกว่า 60 FPS ไม่นิ่ง จะคุมเฟรมไว้ที่ 60 ให้ภาพสม่ำเสมอขึ้น ไม่ลดกราฟิก"], en:["Android phones that cannot hold more than 60 FPS now stay at an even 60 for a steadier picture, with graphics unchanged"]},
 ]},
