@@ -1,5 +1,21 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+{v:"1.1.523", date:"2026-12-13", items:[
+ {t:"imp", c:{th:"ความลื่น",en:"Smoothness"}, th:["มือถือที่แรงพอ (เช่น iPhone รุ่นใหม่) ไม่ถูกล็อกไว้ที่ 30 FPS อีก ขึ้น 40-60 ได้ตามแรงเครื่อง ไม่ลดกราฟิก","ผู้เล่นทุกคนที่มองเห็นขยับและเล่นท่าทุกเฟรมแบบ PC ระบบประหยัดจะทำงานเองเฉพาะตอนเครื่องไม่ไหว","กดเดินแล้วตัวละครออกเดินทันทีแบบ PC"], en:["Phones with power to spare (such as recent iPhones) are no longer held at 30 FPS; they run at 40-60 without lowering graphics","Every visible player moves and animates every frame as on PC; savings switch on only when the phone falls behind","Your character starts walking the moment you move, as on PC"]},
+ {t:"fix", c:{th:"ผู้เล่นคนอื่น",en:"Other players"}, th:["ผู้เล่นคนอื่นวิ่งด้วยความเร็วตรงกับเซิร์ฟเวอร์ ไม่เร่ง/ชะลอ และวาร์ปน้อยลงมาก","ไม่ยืนค้างแล้วกระโดดเมื่อเดินไปขอบพื้น","คนหรือมอนที่โดนกระแทกหรือพุ่งเคลื่อนที่ด้วยความเร็วที่ถูกต้อง","คนที่ใช้สกิลหยุดเดินทันที และมอนเข้ามาตีแบบไหลแทนการวาร์ป"], en:["Other players run at the server's speed: less surging and slowing, far fewer warps","No more freezing and jumping at the edge of walkable ground","Knock-backs and dashes move at the right speed","Players stop walking when they cast, and monsters glide into attack range instead of warping"]},
+ {t:"imp", c:{th:"ลดการกระตุก",en:"Fewer stutters"}, th:["หน้าต่างคุย NPC ไม่กระตุกตอนอยู่ในปาร์ตี้หรือทำเควส","ไอคอนสกิลและไอเทมโหลดไว้ล่วงหน้า เปิดหน้าต่างครั้งแรกไม่กระตุก","เปลี่ยนชุดหลายชิ้นพร้อมกันไม่กระตุก"], en:["The NPC talk window no longer stutters while in a party or on quests","Skill and item icons load ahead, so windows open without a stutter","Changing several pieces of equipment at once no longer stutters"]},
+ {t:"fix", c:{th:"การต่อสู้",en:"Combat"}, th:["ความเร็วโจมตีจากไอเทมเท่ากับบน PC ทุกเครื่อง ไม่ขึ้นกับ FPS","ค่าตัวคูณ EXP ในแอปตรงกับเซิร์ฟเวอร์"], en:["Attack speed from items now matches PC on every phone, whatever the FPS","The app's EXP multiplier matches the server"]},
+]},
+{v:"1.1.522", date:"2026-12-13", items:[
+ {t:"fix", c:{th:"ป๊อกเด้ง",en:"Pok Deng"}, th:["เวลาตัดสินใจ 30 วินาทีต่อตา มีวงนับถอยหลัง","ห้องที่ไม่มีเจ้ามือ กดปุ่ม \"นั่งเจ้ามือ\" ได้ทันที","เจ้ามือออกกลางตาหรือไม่อยู่หน้าจอ เงินเดิมพันคืนผู้เล่น"], en:["30 seconds per turn with a countdown ring","Rooms without a dealer show a \"Sit as dealer\" button","If the dealer leaves mid-round or goes idle, players get their bets back"]},
+]},
+{v:"1.1.521", date:"2026-12-12", items:[
+ {t:"new", c:{th:"ป๊อกเด้ง",en:"Pok Deng"}, th:["หน้าล็อบบี้ป๊อกเด้ง เลือกห้องได้"], en:["A Pok Deng lobby to pick a room"]},
+]},
+{v:"1.1.520", date:"2026-12-12", items:[
+ {t:"new", c:{th:"ป๊อกเด้ง",en:"Pok Deng"}, th:["โต๊ะป๊อกเด้งโฉมใหม่"], en:["A redesigned Pok Deng table"]},
+ {t:"fix", c:{th:"ความปลอดภัย",en:"Security"}, th:["ปรับปรุงความปลอดภัย"], en:["Security improvements"]},
+]},
 {v:"1.1.519", date:"2026-12-11", items:[
  {t:"new", c:{th:"ตั้งค่า",en:"Settings"}, th:["เพิ่มตัวเลือก \"เห็นครบ\" ใน ผู้เล่นที่แสดงเต็มตัว (ตั้งค่า > กราฟิก): เห็นทุกคนในจอเต็มตัว พร้อมท่าและเอฟเฟกต์สกิลทุกระยะ เหมาะกับเครื่องแรง ตอนวอร์คนเยอะ FPS จะลดลง"], en:["New \"See all\" choice in the fully-shown-players setting (Settings > Graphics): everyone on screen in full with skill poses and effects at any distance. Best on strong phones; FPS drops in big wars"]},
  {t:"fix", c:{th:"ตัวละครและสกิล",en:"Characters and skills"}, th:["ตอนคนเยอะหรือเน็ตสะดุด สกิลของคนใกล้ตัวไม่หาย และคนร่ายสกิลไม่ยืนแข็ง","ในแมพวอร์เห็นท่าและเอฟเฟกต์สกิลของคนอื่นไกลขึ้นตอนฉากไม่แน่น"], en:["In crowds or on a shaky connection, skills of players near you no longer go missing and casters no longer stand frozen","In war maps other players' skill poses and effects are seen from further away when the scene is not packed"]},
