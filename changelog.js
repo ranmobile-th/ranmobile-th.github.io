@@ -1,5 +1,9 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+{v:"1.1.525", date:"2026-12-13", items:[
+ {t:"fix", c:{th:"PvP",en:"PvP"}, th:["แก้ตีหรือออกสกิลใส่ผู้เล่นแล้วขึ้น MISS รัวๆ ทั้งที่ยืนชิดกัน (ตำแหน่งบนจอไม่ตรงกับเซิร์ฟ)"], en:["Fixed hits and skills on other players showing MISS over and over while standing close (positions on screen did not match the server)"]},
+ {t:"imp", c:{th:"ความลื่น",en:"Smoothness"}, th:["คนเยอะลื่นขึ้น: ระบบรวมร่างตัวละครกลับมาทำงานกับผู้เล่นที่ใส่ชุดแฟชั่น ลดงานวาดลงมาก ภาพเหมือนเดิม"], en:["Smoother in crowds: players in fashion outfits are drawn merged again, far fewer draws, same picture"]},
+]},
 {v:"1.1.524", date:"2026-12-13", items:[
  {t:"imp", c:{th:"โหลดแผนที่",en:"Map loading"}, th:["โหลดแผนที่แบบ PC: อ่านและเตรียมแผนที่เบื้องหลังระหว่างหน้าโหลด เกมไม่ค้างตอนเข้าแมพ","โหลดรอบตัวก่อน ส่วนที่ไกลหลังหมอกทยอยตามมาระหว่างเล่น เริ่มจากทางที่เดินไป"], en:["Maps load the PC way: read and prepared in the background behind the loading screen, so entering a map no longer freezes","The area around you loads first; far scenery behind the fog follows while you play, starting where you are heading"]},
 ]},
