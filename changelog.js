@@ -1,5 +1,10 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+{v:"1.1.526", date:"2026-12-14", items:[
+ {t:"imp", c:{th:"ความลื่น",en:"Smoothness"}, th:["FPS นิ่งแบบ PC: แต่ละเครื่องอยู่ที่ค่าที่ทำได้จริงค่าเดียว ไม่กระโดด 120 → 30 → 120 อีก ภาพไม่ลด"], en:["PC-like steady FPS: each phone stays at one rate it can really hold, no more 120 → 30 → 120 jumps; picture unchanged"]},
+ {t:"fix", c:{th:"ความลื่น",en:"Smoothness"}, th:["แก้พับจอนานแล้วกลับมา FPS ค้างที่ 30 จนต้องเข้าเกมใหม่"], en:["Fixed FPS staying at 30 after the app was in the background for a while"]},
+ {t:"fix", c:{th:"เน็ต",en:"Network"}, th:["แก้ปิงขึ้นสูงผิดปกติตอนเปิดจอกลับมา"], en:["Fixed the ping showing very high right after returning to the app"]},
+]},
 {v:"1.1.525", date:"2026-12-13", items:[
  {t:"fix", c:{th:"PvP",en:"PvP"}, th:["แก้ตีหรือออกสกิลใส่ผู้เล่นแล้วขึ้น MISS รัวๆ ทั้งที่ยืนชิดกัน (ตำแหน่งบนจอไม่ตรงกับเซิร์ฟ)"], en:["Fixed hits and skills on other players showing MISS over and over while standing close (positions on screen did not match the server)"]},
  {t:"imp", c:{th:"ความลื่น",en:"Smoothness"}, th:["คนเยอะลื่นขึ้น: ระบบรวมร่างตัวละครกลับมาทำงานกับผู้เล่นที่ใส่ชุดแฟชั่น ลดงานวาดลงมาก ภาพเหมือนเดิม"], en:["Smoother in crowds: players in fashion outfits are drawn merged again, far fewer draws, same picture"]},
