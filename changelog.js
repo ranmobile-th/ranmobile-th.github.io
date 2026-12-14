@@ -1,5 +1,10 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+{v:"1.1.532", date:"2026-12-14", items:[
+ {t:"imp", c:{th:"ผู้เล่นรอบตัว",en:"Nearby players"}, th:["ตอนผู้เล่นวาปลงพร้อมกันเยอะๆ โหลดตัวละครเร็วขึ้นมาก และไม่เห็นตัวสีฟ้าเทาอีก ระหว่างรอจะเห็นรูปร่างที่มีสีชุดจริง"], en:["When many players warp in together they load much faster, and the blue-grey figures are gone: while loading you see their shape in their real colours"]},
+ {t:"imp", c:{th:"ความลื่น",en:"Smoothness"}, th:["ส่วนของหน้าจอที่ขยับบ่อยแยกวาดเอง ลดกระตุกจากหน้าจอ","ยืนเฉยไม่แตะจอ 60 วินาที (ไม่เปิดออโต้) ลดเหลือ 30 FPS เครื่องเย็นลง แตะจอแล้วกลับทันที"], en:["Busy parts of the screen redraw on their own, fewer interface hitches","After 60 s idle with no touch (AUTO off) the game drops to 30 FPS to keep the phone cool; one touch brings it back"]},
+ {t:"fix", c:{th:"เซิร์ฟเวอร์",en:"Server"}, th:["แก้ปัญหาเข้าเกมไม่ได้ (ค้างที่ กำลังเชื่อมต่อเซิร์ฟเวอร์เกม) จากการสแกนพอร์ตของบอทภายนอก"], en:["Fixed players being unable to enter the game (stuck on connecting to game server) after outside port scans"]}
+]},
 {v:"1.1.531", date:"2026-12-14", items:[
  {t:"new", c:{th:"ตั้งค่า",en:"Settings"}, th:["จำกัด FPS เพิ่มตัวเลือก \"อัตโนมัติ\": เริ่มที่ค่าสูงสุดของจอทุกครั้ง ถ้าเครื่องไม่ไหวค่อยลดลง แล้วลองขึ้นใหม่เมื่อพร้อม"], en:["FPS limit gets an \"Auto\" option: starts at the screen's top rate every time, steps down only when the phone can't keep up, and tries again later"]},
  {t:"imp", c:{th:"ความลื่น",en:"Smoothness"}, th:["เอฟเฟคสกิลนำกลับมาใช้ซ้ำ (รวมเอฟเฟคหาง) ลดกระตุกตอนออกสกิล","ลดงานวาดหน้าต่างกระเป๋า ช่องลัด ป้ายชื่อ และหน้าจอสถานะ","ล้างแรมล่วงหน้าตอนจอนิ่ง ลดการค้างกลางการเล่น"], en:["Skill effects (including trails) are reused, fewer hitches when casting","Less redraw work for the bag, quick slots, name tags and status screen","Memory is cleaned early while the screen is still, fewer freezes mid-play"]},
