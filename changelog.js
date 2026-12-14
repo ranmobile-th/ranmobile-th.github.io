@@ -1,5 +1,10 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+{v:"1.1.527", date:"2026-12-14", items:[
+ {t:"fix", c:{th:"PvP",en:"PvP"}, th:["ลด MISS ติดกันใน PvP: ถ้าตีผู้เล่นพลาดติดกันตอนยืนนิ่ง เกมจะแจ้งตำแหน่งตัวเราให้เซิร์ฟใหม่ ระยะตรงกันทันที"], en:["Fewer MISS streaks in PvP: after repeated misses while standing still, the game re-sends your position so the server measures from the right spot"]},
+ {t:"imp", c:{th:"ความลื่น",en:"Smoothness"}, th:["ฉากไกลที่ทยอยโหลดหลังเข้าแมพ แบ่งทำทีละน้อย ลดการสะดุดหลังเข้าแมพ"], en:["Far scenery that loads after entering a map is prepared in smaller pieces, fewer hitches after a map change"]},
+ {t:"imp", c:{th:"ระบบ",en:"System"}, th:["รายงานแอปเด้งบอกจุดที่เด้งชัดขึ้น ช่วยแก้ได้เร็วขึ้น"], en:["Crash reports now show where the crash happened, so fixes come faster"]},
+]},
 {v:"1.1.526", date:"2026-12-14", items:[
  {t:"imp", c:{th:"ความลื่น",en:"Smoothness"}, th:["FPS นิ่งแบบ PC: แต่ละเครื่องอยู่ที่ค่าที่ทำได้จริงค่าเดียว ไม่กระโดด 120 → 30 → 120 อีก ภาพไม่ลด"], en:["PC-like steady FPS: each phone stays at one rate it can really hold, no more 120 → 30 → 120 jumps; picture unchanged"]},
  {t:"fix", c:{th:"ความลื่น",en:"Smoothness"}, th:["แก้พับจอนานแล้วกลับมา FPS ค้างที่ 30 จนต้องเข้าเกมใหม่"], en:["Fixed FPS staying at 30 after the app was in the background for a while"]},
