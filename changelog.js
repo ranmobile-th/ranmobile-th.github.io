@@ -1,5 +1,8 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+{v:"1.1.529", date:"2026-12-14", items:[
+ {t:"fix", c:{th:"ความลื่น",en:"Smoothness"}, th:["แก้กดปุ่มไมค์/ลำโพง/AFK แล้วเกมสะดุด โดยเฉพาะในที่คนเยอะ"], en:["Fixed a hitch when tapping the mic, speaker or AFK button, especially in crowded places"]},
+]},
 {v:"1.1.528", date:"2026-12-14", items:[
  {t:"imp", c:{th:"ความลื่น",en:"Smoothness"}, th:["ตอนเครื่องร้อน FPS ลงไปนิ่งค่าเดียว (60 หรือ 40) ไม่ลอยลงไป 30 แล้วกระโดดไปมา ทั้ง iOS และ Android"], en:["When the phone is hot the frame rate settles on one even rate (60 or 40) instead of drifting down to 30 and jumping around, on iOS and Android"]},
  {t:"imp", c:{th:"ระบบ",en:"System"}, th:["เพิ่มการวัดว่าแต่ละจอวาดอะไรบ้าง เพื่อลดงานวาดให้เครื่องเย็นลงในรุ่นถัดไป"], en:["Measures what each screen draws, to cut drawing work and keep phones cooler in coming versions"]},
