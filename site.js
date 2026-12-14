@@ -1,4 +1,4 @@
-﻿// Edited with every game release: the newest version and where its APK is.
+// Edited with every game release: the newest version and where its APK is.
 window.SITE = {
   latest: "1.1.529",
   date: "2026-12-13",
