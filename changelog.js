@@ -1,5 +1,22 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+{v:"1.1.535", date:"2026-12-15", items:[
+ {t:"new", c:{th:"กระเป๋า",en:"Bag"}, th:["ปุ่ม \"ซ่อนเอฟเฟคและแฟชั่น\" ซ่อนแฟชั่นที่เราใส่ทับทุกชิ้นพร้อมเอฟเฟคในกดเดียว (เห็นผลเฉพาะในเครื่องเรา คนอื่นยังเห็นแฟชั่นเราตามปกติ)"], en:["The \"Hide effects and fashion\" button also hides every fashion piece you wear over your gear (only on your own device; others still see your fashion)"]},
+ {t:"fix", c:{th:"เอฟเฟคชุด",en:"Gear effects"}, th:["แก้กดซ่อนเอฟเฟคแล้วเปิดกลับไม่ได้","ซ่อนออร่าของชุดและเครื่องประดับได้แล้ว เช่น วงแสงใต้เท้า"], en:["Fixed gear effects that could not be turned back on after hiding them","Auras from gear and accessories, such as the ring of light at your feet, can now be hidden"]},
+ {t:"fix", c:{th:"สกิล",en:"Skills"}, th:["แก้คำอธิบายสกิล Power Kick"], en:["Corrected the Power Kick description"]},
+]},
+{v:"1.1.534", date:"2026-12-15", items:[
+ {t:"new", c:{th:"บอส",en:"Bosses"}, th:["หน้าต่างบอสเพิ่มแท็บ \"เกิดแล้ว\" ปักหมุดบอสที่สนใจ และตั้งแจ้งเตือนเวลาบอสเกิด","ปุ่ม \"ไปล่าบอส\" เดินทางไปหาบอสให้"], en:["The boss window has a list of bosses that are up now, pins for your favourites and spawn alerts","A \"hunt boss\" button takes you to the boss"]},
+ {t:"new", c:{th:"กระเป๋า",en:"Bag"}, th:["รูปตาที่ช่องสวมใส่: เลือกซ่อนเอฟเฟคชุดทีละชิ้น หรือซ่อนทั้งหมด รวมแสงบวก"], en:["An eye on each worn slot hides that piece's effects, upgrade shine included, or hide them all at once"]},
+ {t:"new", c:{th:"ตั้งค่า",en:"Settings"}, th:["จำกัด FPS เพิ่มตัวเลือก \"ลื่นนิ่ง 60\": คุมไว้ที่ 60 FPS โดยไม่ลดภาพ"], en:["New \"Steady 60\" FPS option: holds 60 FPS without lowering the picture"]},
+ {t:"imp", c:{th:"ความลื่น",en:"Smoothness"}, th:["ทยอยโหลดท่าทางและชุดตอนเข้าแมพ ลดอาการกระตุก","เอฟเฟคที่ใช้บ่อยและแสงไอเทมตกเตรียมไว้ล่วงหน้า"], en:["Animations and gear load step by step when entering a map, fewer hitches","Common effects and dropped-item markers are prepared in advance"]},
+]},
+{v:"1.1.533", date:"2026-12-15", items:[
+ {t:"fix", c:{th:"มอนสเตอร์",en:"Monsters"}, th:["มอนสเตอร์และบอสไม่ขาวหรือกะพริบสว่างเกินไปแล้ว แสงเงาบนผิวคำนวณแบบเดียวกับเกม PC"], en:["Monsters and bosses no longer look washed out or flash too brightly; skin shine is worked out the same way as on PC"]},
+ {t:"new", c:{th:"ยานพาหนะ",en:"Vehicles"}, th:["เพิ่มเปลวไฟตอนเร่งบูสต์ของรถ"], en:["Added flames when a vehicle boosts"]},
+ {t:"imp", c:{th:"เข้าเกม",en:"Joining"}, th:["ถ้าเข้าเกมไม่ได้ จะบอกสาเหตุชัดเจนพร้อมรหัส"], en:["If you cannot enter the game, the reason is now shown clearly with a code"]},
+ {t:"imp", c:{th:"สงคราม",en:"War"}, th:["ลดงานวาดตัวละครตอนคนเยอะ ให้วอร์ลื่นขึ้น"], en:["Less character drawing work in crowds for smoother wars"]},
+]},
 {v:"1.1.532", date:"2026-12-14", items:[
  {t:"imp", c:{th:"ผู้เล่นรอบตัว",en:"Nearby players"}, th:["ตอนผู้เล่นวาปลงพร้อมกันเยอะๆ โหลดตัวละครเร็วขึ้นมาก และไม่เห็นตัวสีฟ้าเทาอีก ระหว่างรอจะเห็นรูปร่างที่มีสีชุดจริง"], en:["When many players warp in together they load much faster, and the blue-grey figures are gone: while loading you see their shape in their real colours"]},
  {t:"imp", c:{th:"ความลื่น",en:"Smoothness"}, th:["ส่วนของหน้าจอที่ขยับบ่อยแยกวาดเอง ลดกระตุกจากหน้าจอ","ยืนเฉยไม่แตะจอ 60 วินาที (ไม่เปิดออโต้) ลดเหลือ 30 FPS เครื่องเย็นลง แตะจอแล้วกลับทันที"], en:["Busy parts of the screen redraw on their own, fewer interface hitches","After 60 s idle with no touch (AUTO off) the game drops to 30 FPS to keep the phone cool; one touch brings it back"]},
