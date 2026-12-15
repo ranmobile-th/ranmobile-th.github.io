@@ -1,5 +1,8 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+{v:"1.1.536", date:"2026-12-16", items:[
+ {t:"fix", c:{th:"กระเป๋า",en:"Bag"}, th:["ปุ่ม \"ซ่อนเอฟเฟคและแฟชั่น\" และรูปตา ซ่อนแฟชั่นที่ใส่ลงช่องโดยตรงได้แล้ว เช่น แว่น หมวก ปีก และสัตว์เกาะเข็มขัด"], en:["The hide effects and fashion button and the eyes now also hide fashion worn directly in a slot, such as glasses, hats, wings and belt pets"]},
+]},
 {v:"1.1.535", date:"2026-12-15", items:[
  {t:"new", c:{th:"กระเป๋า",en:"Bag"}, th:["ปุ่ม \"ซ่อนเอฟเฟคและแฟชั่น\" ซ่อนแฟชั่นที่เราใส่ทับทุกชิ้นพร้อมเอฟเฟคในกดเดียว (เห็นผลเฉพาะในเครื่องเรา คนอื่นยังเห็นแฟชั่นเราตามปกติ)"], en:["The \"Hide effects and fashion\" button also hides every fashion piece you wear over your gear (only on your own device; others still see your fashion)"]},
  {t:"fix", c:{th:"เอฟเฟคชุด",en:"Gear effects"}, th:["แก้กดซ่อนเอฟเฟคแล้วเปิดกลับไม่ได้","ซ่อนออร่าของชุดและเครื่องประดับได้แล้ว เช่น วงแสงใต้เท้า"], en:["Fixed gear effects that could not be turned back on after hiding them","Auras from gear and accessories, such as the ring of light at your feet, can now be hidden"]},
