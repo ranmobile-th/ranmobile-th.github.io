@@ -1,5 +1,9 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+{v:"1.1.537", date:"2026-12-16", items:[
+ {t:"fix", c:{th:"ความลื่น",en:"Smoothness"}, th:["แก้ iPhone ถูกล็อคเหลือ 30 FPS ตอนเครื่องอุ่น","ไม่นับอาการกระตุกตอนวาปเป็นเครื่องช้า FPS จึงไม่ถูกลดหลังวาป","ถ้าโดนลด FPS แล้วเครื่องยังเหลือแรง เกมจะลองกลับขึ้น 60 เองเร็วขึ้น"], en:["Fixed iPhones being held at 30 FPS when warm","Stutter right after a warp no longer counts as a slow phone, so it no longer lowers the FPS","After the FPS is lowered, the game goes back to 60 sooner when the phone has power to spare"]},
+ {t:"imp", c:{th:"กระเป๋า",en:"Bag"}, th:["ปุ่ม \"ซ่อนเอฟเฟคและแฟชั่น\" และรูปตา ซ่อนแฟชั่นของผู้เล่นคนอื่นในจอเราด้วย ทั้งเสื้อ กางเกง ถุงมือ รองเท้า และอาวุธ"], en:["The hide effects and fashion button and the eyes now also hide other players' fashion on your screen: top, pants, gloves, shoes and weapon"]},
+]},
 {v:"1.1.536", date:"2026-12-16", items:[
  {t:"fix", c:{th:"กระเป๋า",en:"Bag"}, th:["ปุ่ม \"ซ่อนเอฟเฟคและแฟชั่น\" และรูปตา ซ่อนแฟชั่นที่ใส่ลงช่องโดยตรงได้แล้ว เช่น แว่น หมวก ปีก และสัตว์เกาะเข็มขัด"], en:["The hide effects and fashion button and the eyes now also hide fashion worn directly in a slot, such as glasses, hats, wings and belt pets"]},
 ]},
