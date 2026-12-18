@@ -1,5 +1,8 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+{v:"1.1.539", date:"2026-12-19", items:[
+ {t:"fix", c:{th:"กิจกรรม",en:"Events"}, th:["แก้ตายในวอร์แล้วลุกยืนตรงที่ตาย: ตอนโดนสกิลสตันฆ่า หลอดเกิดใหม่สีเหลืองจะนับจนครบ แล้วเกิดที่จุดเกิดโรงเรียนตามปกติ"], en:["Fixed dead players standing up on the spot in wars: after a killing stun the yellow revive gauge now runs out and you revive at your school's spawn point"]},
+]},
 {v:"1.1.538", date:"2026-12-19", items:[
  {t:"fix", c:{th:"PvP",en:"PvP"}, th:["แก้ตัวละครวาปหนีตอนสู้กัน: โดนสกิลผลัก ดึง หรือพุ่ง ตัวละครจะไถลไปตามแรงสกิลเหมือนเกม PC ทั้งตัวเราและคนอื่น"], en:["Fixed characters warping away in fights: push, pull and dash skills now slide characters along like the PC game, for you and for others"]},
  {t:"fix", c:{th:"ยานพาหนะ",en:"Vehicles"}, th:["แก้คนซ้อนท้ายหายตัว หลังคนขับออกจากระยะมองเห็นแล้วกลับมา"], en:["Fixed passengers turning invisible after the driver left view and came back"]},
