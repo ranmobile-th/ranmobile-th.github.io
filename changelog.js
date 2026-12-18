@@ -1,5 +1,10 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+{v:"1.1.538", date:"2026-12-19", items:[
+ {t:"fix", c:{th:"PvP",en:"PvP"}, th:["แก้ตัวละครวาปหนีตอนสู้กัน: โดนสกิลผลัก ดึง หรือพุ่ง ตัวละครจะไถลไปตามแรงสกิลเหมือนเกม PC ทั้งตัวเราและคนอื่น"], en:["Fixed characters warping away in fights: push, pull and dash skills now slide characters along like the PC game, for you and for others"]},
+ {t:"fix", c:{th:"ยานพาหนะ",en:"Vehicles"}, th:["แก้คนซ้อนท้ายหายตัว หลังคนขับออกจากระยะมองเห็นแล้วกลับมา"], en:["Fixed passengers turning invisible after the driver left view and came back"]},
+ {t:"fix", c:{th:"บอส",en:"Bosses"}, th:["หลอดเลือดและเลขดาเมจของบอสราฟาเอลไม่ล้นพ้นจอแล้ว แสดงแบบเดียวกับบอสมนุษย์ทดลอง"], en:["Raphael's HP bar and damage numbers no longer go off screen; they show like the Test Subject boss"]},
+]},
 {v:"1.1.537", date:"2026-12-16", items:[
  {t:"fix", c:{th:"ความลื่น",en:"Smoothness"}, th:["แก้ iPhone ถูกล็อคเหลือ 30 FPS ตอนเครื่องอุ่น","ไม่นับอาการกระตุกตอนวาปเป็นเครื่องช้า FPS จึงไม่ถูกลดหลังวาป","ถ้าโดนลด FPS แล้วเครื่องยังเหลือแรง เกมจะลองกลับขึ้น 60 เองเร็วขึ้น"], en:["Fixed iPhones being held at 30 FPS when warm","Stutter right after a warp no longer counts as a slow phone, so it no longer lowers the FPS","After the FPS is lowered, the game goes back to 60 sooner when the phone has power to spare"]},
  {t:"imp", c:{th:"กระเป๋า",en:"Bag"}, th:["ปุ่ม \"ซ่อนเอฟเฟคและแฟชั่น\" และรูปตา ซ่อนแฟชั่นของผู้เล่นคนอื่นในจอเราด้วย ทั้งเสื้อ กางเกง ถุงมือ รองเท้า และอาวุธ"], en:["The hide effects and fashion button and the eyes now also hide other players' fashion on your screen: top, pants, gloves, shoes and weapon"]},
