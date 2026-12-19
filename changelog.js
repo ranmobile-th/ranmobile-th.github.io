@@ -1,5 +1,8 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+{v:"1.1.540", date:"2026-12-19", items:[
+ {t:"imp", c:{th:"ภาพ",en:"Graphics"}, th:["แมพทุกแมพสว่างขึ้นประมาณ 10%: ที่ร่มและเงาไม่มืดเท่าเดิม ส่วนที่โดนแดดสีเท่าเดิม"], en:["Every map is about 10% brighter: shaded areas and shadows are less dark, sunlit areas keep their colours"]},
+]},
 {v:"1.1.539", date:"2026-12-19", items:[
  {t:"fix", c:{th:"กิจกรรม",en:"Events"}, th:["แก้ตายในวอร์แล้วลุกยืนตรงที่ตาย: ตอนโดนสกิลสตันฆ่า หลอดเกิดใหม่สีเหลืองจะนับจนครบ แล้วเกิดที่จุดเกิดโรงเรียนตามปกติ"], en:["Fixed dead players standing up on the spot in wars: after a killing stun the yellow revive gauge now runs out and you revive at your school's spawn point"]},
 ]},
