@@ -99,7 +99,7 @@
     document.getElementById("entries").innerHTML = order.map(function (g) {
       return '<div class="group"><h4><span>' + esc(g) + "</span><span>" + groups[g].length + "</span></h4>" + groups[g].map(function (x) {
         var a = itemText(x);
-        return '<div class="entry"><span class="t ' + x.t + '">' + esc(label[x.t]) + "</span><div><b>" + esc(a.h) + "</b><span>" + esc(a.p) + "</span></div></div>";
+        return '<div class="entry"><span class="t ' + x.t + '">' + esc(label[x.t]) + "</span><div><b>" + esc(a.h) + "</b><span>" + esc(a.p || "") + "</span></div></div>";
       }).join("") + "</div>";
     }).join("");
   }
