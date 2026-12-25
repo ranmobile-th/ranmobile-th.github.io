@@ -1,5 +1,8 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+{v:"1.1.542", date:"2026-12-25", items:[
+ {t:"fix", c:{th:"สกิล",en:"Skills"}, th:["คำอธิบายสกิลตรงกับเซิร์ฟแล้ว: นักธนู เร็วเหนือเสียง และ Arrow of Destructive มีโอกาสทำให้ศัตรูกระเด็นถอยหลัง 50% ทุกเลเวลสกิล"], en:["Skill details now match the server: the archer skills Supersonic Shot and Arrow of Destructive knock enemies back 50% of the time at every skill level"]},
+]},
 {v:"1.1.541", date:"2026-12-25", items:[
  {t:"new", c:{th:"พาหนะ",en:"Vehicles"}, th:["รถใหม่ D-Max ซิ่ง: กระบะซิ่งเครื่องเทอร์โบ นั่งได้ 2 คน ขายในไอเท็มมอล หมวดไอเท็มพิเศษ"], en:["New car D-Max Sing: a turbo street pickup for 2 riders, sold in the Item Mall (Special items)"]},
  {t:"fix", c:{th:"ตัวละคร",en:"Characters"}, th:["แก้ผู้เล่นคนอื่นยืนค้างอยู่ที่เดิม: ตอนตีโดนคนที่อยู่ไกลเกินระยะ เกมจะดึงตำแหน่งจริงของคนนั้นมาให้"], en:["Fixed other players appearing stuck in place: hitting a player who is out of range now fetches their real position"]},
