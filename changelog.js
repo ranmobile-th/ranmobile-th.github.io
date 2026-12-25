@@ -1,5 +1,8 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+{v:"1.1.543", date:"2026-12-25", items:[
+ {t:"fix", c:{th:"สกิล",en:"Skills"}, th:["นักเวทย์สาย Pow: Wing Piece (เลเวล 117) และ Energy Booster (เลเวล 147) มีโอกาสโจมตีรุนแรง (Crushing Blow) 50% ทุกเลเวลสกิล เหมือนสกิลอื่นในสาย"], en:["Shaman Pow skills Wing Piece (level 117) and Energy Booster (level 147) now have a 50% Crushing Blow chance at every skill level, like the other skills of the tab"]},
+]},
 {v:"1.1.542", date:"2026-12-25", items:[
  {t:"fix", c:{th:"สกิล",en:"Skills"}, th:["คำอธิบายสกิลตรงกับเซิร์ฟแล้ว: นักธนู เร็วเหนือเสียง และ Arrow of Destructive มีโอกาสทำให้ศัตรูกระเด็นถอยหลัง 50% ทุกเลเวลสกิล"], en:["Skill details now match the server: the archer skills Supersonic Shot and Arrow of Destructive knock enemies back 50% of the time at every skill level"]},
 ]},
