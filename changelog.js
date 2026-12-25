@@ -1,5 +1,9 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+{v:"1.1.546", date:"2026-12-25", items:[
+ {t:"fix", c:{th:"GM",en:"GM"}, th:["แก้คำสั่ง GM อีเวนต์ EXP / ดรอปไอเทม / ดรอปเงิน, Free PK, เวลา, สภาพอากาศ และหยุดดรอปไอเทม ให้ทำงานทั้งเซิฟเหมือน PC และแสดงผลของคำสั่งดูเวลาเกิดบอสกับ PCID"], en:["Fixed the GM commands for EXP, item drop and money drop events, free PK, time, weather and item hold so they work server-wide like on PC; the boss spawn time and PCID commands now show their answers"]},
+ {t:"imp", c:{th:"ของดรอป",en:"Drops"}, th:["บอส มนุษย์ทดลอง ไม่ดรอปอาวุธแล้ว (ยกเว้นอาวุธ Faint) ชุดเลเวล 195 และวัตถุดิบดรอปบ่อยขึ้น"], en:["The Experiment Human boss no longer drops weapons (except Faint weapons); level 195 armour and materials drop more often"]},
+]},
 {v:"1.1.545", date:"2026-12-25", items:[
  {t:"imp", c:{th:"หน้าจอ",en:"HUD"}, th:["หลอดโบนัสไทม์และตัวหนังสือ Bonus Time Gauge จะแสดงเฉพาะตอนที่ GM เปิดกิจกรรมโบนัสไทม์ ตอนไม่มีกิจกรรมจะซ่อนไว้"], en:["The Bonus Time Gauge and its title only show while a GM has the bonus time event running, and stay hidden otherwise"]},
  {t:"imp", c:{th:"ของดรอป",en:"Drops"}, th:["บอส มนุษย์ทดลอง ไม่ดรอปอาวุธกลุ่มรุนแรง (ดาบเทพ มีดดอกบัวขาว ถุงมือเสือขาว ธนู ฯลฯ) และชุดเลเวล 197-200 แล้ว ของที่เหลือดรอปบ่อยขึ้น"], en:["The Experiment Human boss no longer drops the strong-element weapons (God Sword, White Lotus Knife, White Tiger gloves, bows and more) or the level 197-200 armour; its other drops come more often"]},
