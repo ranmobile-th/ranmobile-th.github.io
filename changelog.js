@@ -1,5 +1,9 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+{v:"1.1.541", date:"2026-12-25", items:[
+ {t:"new", c:{th:"พาหนะ",en:"Vehicles"}, th:["รถใหม่ D-Max ซิ่ง: กระบะซิ่งเครื่องเทอร์โบ นั่งได้ 2 คน ขายในไอเท็มมอล หมวดไอเท็มพิเศษ"], en:["New car D-Max Sing: a turbo street pickup for 2 riders, sold in the Item Mall (Special items)"]},
+ {t:"fix", c:{th:"ตัวละคร",en:"Characters"}, th:["แก้ผู้เล่นคนอื่นยืนค้างอยู่ที่เดิม: ตอนตีโดนคนที่อยู่ไกลเกินระยะ เกมจะดึงตำแหน่งจริงของคนนั้นมาให้"], en:["Fixed other players appearing stuck in place: hitting a player who is out of range now fetches their real position"]},
+]},
 {v:"1.1.540", date:"2026-12-19", items:[
  {t:"imp", c:{th:"ภาพ",en:"Graphics"}, th:["แมพทุกแมพสว่างขึ้นประมาณ 10%: ที่ร่มและเงาไม่มืดเท่าเดิม ส่วนที่โดนแดดสีเท่าเดิม"], en:["Every map is about 10% brighter: shaded areas and shadows are less dark, sunlit areas keep their colours"]},
 ]},
