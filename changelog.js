@@ -1,5 +1,9 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+{v:"1.1.547", date:"2026-12-25", items:[
+ {t:"fix", c:{th:"ผู้เล่น",en:"Players"}, th:["แก้ศพผู้เล่นยืนค้างตอนคนเยอะ (เช่นกิจกรรม Tyranny) ตีแล้วขึ้น MISS ตอนนี้ผู้เล่นที่ตายจะล้มทันที"], en:["Fixed killed players staying on their feet in crowds (such as Tyranny), where hitting them showed MISS; they now fall at once"]},
+ {t:"fix", c:{th:"มอนสเตอร์",en:"Monsters"}, th:["แก้ชื่อมอนบางตัวลอยสูงเกินหัวมาก เช่น Stone Man ในคุกเอกชน"], en:["Fixed some monsters' names floating far above their heads, such as Stone Man in the private prison"]},
+]},
 {v:"1.1.546", date:"2026-12-25", items:[
  {t:"fix", c:{th:"GM",en:"GM"}, th:["แก้คำสั่ง GM อีเวนต์ EXP / ดรอปไอเทม / ดรอปเงิน, Free PK, เวลา, สภาพอากาศ และหยุดดรอปไอเทม ให้ทำงานทั้งเซิฟเหมือน PC และแสดงผลของคำสั่งดูเวลาเกิดบอสกับ PCID"], en:["Fixed the GM commands for EXP, item drop and money drop events, free PK, time, weather and item hold so they work server-wide like on PC; the boss spawn time and PCID commands now show their answers"]},
  {t:"imp", c:{th:"ของดรอป",en:"Drops"}, th:["บอส มนุษย์ทดลอง ไม่ดรอปอาวุธแล้ว (ยกเว้นอาวุธ Faint) ชุดเลเวล 195 และวัตถุดิบดรอปบ่อยขึ้น"], en:["The Experiment Human boss no longer drops weapons (except Faint weapons); level 195 armour and materials drop more often"]},
