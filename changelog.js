@@ -1,5 +1,9 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+{v:"1.1.545", date:"2026-12-25", items:[
+ {t:"imp", c:{th:"หน้าจอ",en:"HUD"}, th:["หลอดโบนัสไทม์และตัวหนังสือ Bonus Time Gauge จะแสดงเฉพาะตอนที่ GM เปิดกิจกรรมโบนัสไทม์ ตอนไม่มีกิจกรรมจะซ่อนไว้"], en:["The Bonus Time Gauge and its title only show while a GM has the bonus time event running, and stay hidden otherwise"]},
+ {t:"imp", c:{th:"ของดรอป",en:"Drops"}, th:["บอส มนุษย์ทดลอง ไม่ดรอปอาวุธกลุ่มรุนแรง (ดาบเทพ มีดดอกบัวขาว ถุงมือเสือขาว ธนู ฯลฯ) และชุดเลเวล 197-200 แล้ว ของที่เหลือดรอปบ่อยขึ้น"], en:["The Experiment Human boss no longer drops the strong-element weapons (God Sword, White Lotus Knife, White Tiger gloves, bows and more) or the level 197-200 armour; its other drops come more often"]},
+]},
 {v:"1.1.544", date:"2026-12-25", items:[
  {t:"fix", c:{th:"ยานพาหนะ",en:"Vehicles"}, th:["แก้คนซ้อนรถค้างอยู่ที่จุดขึ้นรถ: คนซ้อนไปกับคนขับทั้งจอตัวเอง จอคนขับ และจอคนอื่น ตำแหน่งและกล้องของคนซ้อนตามรถไปตลอดเหมือน PC"], en:["Fixed vehicle passengers staying where they got on: the passenger now rides along with the driver on their own screen, the driver's screen and everyone else's, and the passenger's position and camera follow the vehicle like on PC"]}
 ]},
