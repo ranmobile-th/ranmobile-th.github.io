@@ -1,5 +1,8 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+{v:"1.1.544", date:"2026-12-25", items:[
+ {t:"fix", c:{th:"ยานพาหนะ",en:"Vehicles"}, th:["แก้คนซ้อนรถค้างอยู่ที่จุดขึ้นรถ: คนซ้อนไปกับคนขับทั้งจอตัวเอง จอคนขับ และจอคนอื่น ตำแหน่งและกล้องของคนซ้อนตามรถไปตลอดเหมือน PC"], en:["Fixed vehicle passengers staying where they got on: the passenger now rides along with the driver on their own screen, the driver's screen and everyone else's, and the passenger's position and camera follow the vehicle like on PC"]}
+]},
 {v:"1.1.543", date:"2026-12-25", items:[
  {t:"fix", c:{th:"สกิล",en:"Skills"}, th:["นักเวทย์สาย Pow: Wing Piece (เลเวล 117) และ Energy Booster (เลเวล 147) มีโอกาสโจมตีรุนแรง (Crushing Blow) 50% ทุกเลเวลสกิล เหมือนสกิลอื่นในสาย"], en:["Shaman Pow skills Wing Piece (level 117) and Energy Booster (level 147) now have a 50% Crushing Blow chance at every skill level, like the other skills of the tab"]},
 ]},
