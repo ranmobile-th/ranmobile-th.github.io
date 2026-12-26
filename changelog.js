@@ -1,5 +1,9 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+{v:"1.1.548", date:"2026-12-26", items:[
+ {t:"fix", c:{th:"ออโต้",en:"AUTO"}, th:["แก้ออโต้ ติดตามหัวตี้ ไม่เดินตาม ตอนนี้ถ้าห่างหัวตี้จะเดินไปหาหัวตี้ แล้วตีมอนรอบๆ หัวตี้ต่อ"], en:["Fixed AUTO follow party leader not walking after the leader; it now walks back to the leader and fights around him"]},
+ {t:"imp", c:{th:"สกิล",en:"Skills"}, th:["สกิลสาย Pow ได้ Crushing Blow 30%: หมัด 107, ดาบ 117, ธนู 107 / 117 / 127 / 147 / 157"], en:["Pow skills gain 30% Crushing Blow: brawler 107, swordsman 117, archer 107 / 117 / 127 / 147 / 157"]},
+]},
 {v:"1.1.547", date:"2026-12-25", items:[
  {t:"fix", c:{th:"ผู้เล่น",en:"Players"}, th:["แก้ศพผู้เล่นยืนค้างตอนคนเยอะ (เช่นกิจกรรม Tyranny) ตีแล้วขึ้น MISS ตอนนี้ผู้เล่นที่ตายจะล้มทันที"], en:["Fixed killed players staying on their feet in crowds (such as Tyranny), where hitting them showed MISS; they now fall at once"]},
  {t:"fix", c:{th:"มอนสเตอร์",en:"Monsters"}, th:["แก้ชื่อมอนบางตัวลอยสูงเกินหัวมาก เช่น Stone Man ในคุกเอกชน"], en:["Fixed some monsters' names floating far above their heads, such as Stone Man in the private prison"]},
